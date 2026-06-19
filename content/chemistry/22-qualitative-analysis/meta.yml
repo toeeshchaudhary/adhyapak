@@ -1,0 +1,6 @@
+title: "Principles of Qualitative Analysis"
+subject: chemistry
+prereqs: ["chem-07-ionic-equilibrium"]
+links: ["chem-07-ionic-equilibrium", "chem-20-coordination", "chem-08-redox", "chem-03-atomic-structure", "phy-26-atoms"]
+est_minutes: 55
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Kinematics"
+subject: physics
+prereqs: ["phy-01-units-errors", "found-09-intro-coordinate"]
+links: ["math-18-vectors", "phy-03-laws-of-motion", "math-14-differentiation-aod"]
+est_minutes: 75
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Straight Lines"
+subject: maths
+prereqs: ["found-09-intro-coordinate"]
+links: ["found-09-intro-coordinate", "found-01-arithmetic", "found-06-basic-algebra", "found-10-intro-trig", "math-03-quadratic-equations", "math-07-matrices-determinants", "math-08-trigonometry", "math-12-conics", "phy-23-ray-optics"]
+est_minutes: 70
+difficulty: medium

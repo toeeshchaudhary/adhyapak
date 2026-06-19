@@ -1,0 +1,6 @@
+title: "Sequences & Series"
+subject: maths
+prereqs: ["found-04-exponents-roots"]
+links: ["found-04-exponents-roots", "math-01-sets-relations-functions", "found-01-arithmetic", "math-03-quadratic-equations"]
+est_minutes: 70
+difficulty: medium

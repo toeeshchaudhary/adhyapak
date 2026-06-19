@@ -1,0 +1,6 @@
+title: "Thermal Properties of Matter"
+subject: physics
+prereqs: ["phy-01-units-errors"]
+links: ["phy-01-units-errors", "phy-04-work-energy-power", "phy-08-elasticity", "phy-09-fluids", "phy-11-thermodynamics", "phy-12-kinetic-theory", "phy-17-current-electricity", "phy-22-em-waves", "math-17-differential-equations", "found-05-logarithms"]
+est_minutes: 70
+difficulty: medium

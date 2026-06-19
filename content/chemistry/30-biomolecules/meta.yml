@@ -1,0 +1,6 @@
+title: "Biomolecules"
+subject: chemistry
+prereqs: ["chem-28-aldehydes-ketones-acids"]
+links: ["chem-28-aldehydes-ketones-acids", "chem-24-goc", "chem-07-ionic-equilibrium", "chem-29-amines", "chem-10-kinetics"]
+est_minutes: 60
+difficulty: medium

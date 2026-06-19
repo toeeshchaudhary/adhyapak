@@ -1,0 +1,6 @@
+title: "Kinetic Theory of Gases"
+subject: physics
+prereqs: ["phy-11-thermodynamics"]
+links: ["phy-11-thermodynamics", "phy-10-thermal-properties", "phy-05-com-momentum-collisions", "phy-13-shm", "phy-08-elasticity", "chem-02-states-of-matter"]
+est_minutes: 65
+difficulty: medium

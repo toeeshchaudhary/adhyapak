@@ -1,0 +1,6 @@
+title: "Hydrogen"
+subject: chemistry
+prereqs: ["chem-14-periodicity"]
+links: ["chem-14-periodicity", "chem-04-bonding", "chem-05-thermodynamics", "chem-06-equilibrium", "chem-07-ionic-equilibrium", "chem-08-redox", "chem-09-electrochemistry", "chem-01-mole-concept", "chem-11-solid-state", "chem-16-s-block", "chem-21-metallurgy", "chem-25-hydrocarbons", "phy-27-nuclei"]
+est_minutes: 55
+difficulty: medium

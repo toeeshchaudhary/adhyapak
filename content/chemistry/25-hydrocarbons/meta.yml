@@ -1,0 +1,6 @@
+title: "Hydrocarbons"
+subject: chemistry
+prereqs: ["chem-24-goc"]
+links: ["chem-24-goc", "chem-05-thermodynamics", "chem-15-hydrogen", "chem-04-bonding", "chem-26-haloalkanes-haloarenes", "chem-28-aldehydes-ketones-acids", "chem-31-polymers", "chem-23-environmental"]
+est_minutes: 75
+difficulty: medium

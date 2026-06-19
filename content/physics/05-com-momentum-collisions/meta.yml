@@ -1,0 +1,6 @@
+title: "Centre of Mass, Momentum & Collisions"
+subject: physics
+prereqs: ["phy-04-work-energy-power"]
+links: ["phy-02-kinematics", "phy-03-laws-of-motion", "phy-04-work-energy-power", "math-04-sequences-series", "math-15-integrals", "found-05-logarithms", "found-08-geometry-mensuration", "found-10-intro-trig"]
+est_minutes: 70
+difficulty: medium

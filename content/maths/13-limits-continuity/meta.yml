@@ -1,0 +1,6 @@
+title: "Limits, Continuity & Differentiability"
+subject: maths
+prereqs: ["math-01-sets-relations-functions"]
+links: ["math-01-sets-relations-functions", "math-08-trigonometry", "math-09-inverse-trig", "found-05-logarithms", "math-14-differentiation-aod"]
+est_minutes: 70
+difficulty: hard

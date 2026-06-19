@@ -1,0 +1,6 @@
+title: "Statistics"
+subject: maths
+prereqs: ["found-03-ratio-percent"]
+links: ["found-03-ratio-percent", "math-20-probability"]
+est_minutes: 55
+difficulty: medium

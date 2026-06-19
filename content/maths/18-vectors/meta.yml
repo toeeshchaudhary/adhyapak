@@ -1,0 +1,6 @@
+title: "Vectors"
+subject: maths
+prereqs: ["found-10-intro-trig"]
+links: ["found-09-intro-coordinate", "found-01-arithmetic", "found-10-intro-trig", "math-07-matrices-determinants", "math-19-three-d-geometry", "phy-02-kinematics", "phy-03-laws-of-motion", "phy-04-work-energy-power", "phy-06-rotation", "phy-18-moving-charges-magnetism"]
+est_minutes: 70
+difficulty: medium

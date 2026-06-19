@@ -1,0 +1,6 @@
+title: "Intro Coordinate Geometry"
+subject: foundations
+prereqs: ["found-06-basic-algebra"]
+links: ["math-10-straight-lines", "phy-02-kinematics", "found-08-geometry-mensuration"]
+est_minutes: 45
+difficulty: medium

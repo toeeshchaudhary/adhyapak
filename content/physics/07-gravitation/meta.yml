@@ -1,0 +1,6 @@
+title: "Gravitation"
+subject: physics
+prereqs: ["phy-04-work-energy-power"]
+links: ["phy-04-work-energy-power", "phy-15-electrostatics", "phy-03-laws-of-motion", "math-18-vectors", "math-15-integrals", "math-06-binomial", "phy-06-rotation", "math-12-conics"]
+est_minutes: 70
+difficulty: medium

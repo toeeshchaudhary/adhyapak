@@ -1,0 +1,6 @@
+title: "Permutations & Combinations"
+subject: maths
+prereqs: ["found-01-arithmetic"]
+links: ["found-01-arithmetic", "math-01-sets-relations-functions", "math-04-sequences-series", "math-06-binomial", "math-20-probability"]
+est_minutes: 70
+difficulty: medium

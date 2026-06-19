@@ -1,0 +1,6 @@
+title: "Chemical Equilibrium"
+subject: chemistry
+prereqs: ["chem-05-thermodynamics"]
+links: ["chem-05-thermodynamics", "chem-02-states-of-matter", "chem-07-ionic-equilibrium", "chem-09-electrochemistry", "chem-10-kinetics", "chem-12-solutions", "math-03-quadratic-equations"]
+est_minutes: 70
+difficulty: medium

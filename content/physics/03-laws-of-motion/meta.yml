@@ -1,0 +1,6 @@
+title: "Laws of Motion & Friction"
+subject: physics
+prereqs: ["phy-02-kinematics"]
+links: ["phy-02-kinematics", "phy-05-com-momentum-collisions", "phy-07-gravitation", "phy-13-shm", "found-10-intro-trig", "math-18-vectors"]
+est_minutes: 70
+difficulty: medium

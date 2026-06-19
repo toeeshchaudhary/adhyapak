@@ -1,0 +1,6 @@
+title: "Chemistry in Everyday Life"
+subject: chemistry
+prereqs: ["chem-30-biomolecules"]
+links: ["chem-30-biomolecules", "chem-10-kinetics", "chem-07-ionic-equilibrium", "chem-28-aldehydes-ketones-acids", "chem-08-redox", "chem-13-surface-chemistry", "chem-23-environmental"]
+est_minutes: 55
+difficulty: easy

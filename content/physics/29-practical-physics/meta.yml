@@ -1,0 +1,6 @@
+title: "Practical Physics & Experimental Skills"
+subject: physics
+prereqs: ["phy-01-units-errors"]
+links: ["phy-01-units-errors", "phy-08-elasticity", "phy-09-fluids", "phy-10-thermal-properties", "phy-13-shm", "phy-14-waves", "phy-17-current-electricity", "phy-23-ray-optics", "phy-28-semiconductors"]
+est_minutes: 60
+difficulty: medium

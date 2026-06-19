@@ -1,0 +1,6 @@
+title: "Classification of Elements & Periodicity"
+subject: chemistry
+prereqs: ["chem-03-atomic-structure"]
+links: ["chem-03-atomic-structure", "chem-15-hydrogen", "chem-04-bonding", "chem-08-redox", "chem-07-ionic-equilibrium", "chem-24-goc", "chem-16-s-block", "chem-17-p-block-13-14", "chem-18-p-block-15-18", "chem-19-d-f-block"]
+est_minutes: 65
+difficulty: medium

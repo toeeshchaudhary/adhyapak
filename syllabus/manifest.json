@@ -1,0 +1,1156 @@
+{
+  "meta": {
+    "project": "adhyapak",
+    "target": "JEE 2027",
+    "generated_from": [
+      "jee-advanced-2026",
+      "jee-main-2026",
+      "ncert-class-11-12"
+    ],
+    "counts": {
+      "total": 94,
+      "foundations": 10,
+      "physics": 29,
+      "chemistry": 33,
+      "maths": 22
+    }
+  },
+  "statuses": [
+    "planned",
+    "drafted",
+    "reviewed",
+    "taught"
+  ],
+  "chapters": [
+    {
+      "id": "found-01-arithmetic",
+      "subject": "foundations",
+      "title": "Numbers & Arithmetic",
+      "class": "foundation",
+      "order": 1,
+      "prereqs": [],
+      "status": "taught",
+      "dir": "content/foundations/01-arithmetic"
+    },
+    {
+      "id": "found-02-fractions-decimals",
+      "subject": "foundations",
+      "title": "Fractions & Decimals",
+      "class": "foundation",
+      "order": 2,
+      "prereqs": [
+        "found-01-arithmetic"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/02-fractions-decimals"
+    },
+    {
+      "id": "found-03-ratio-percent",
+      "subject": "foundations",
+      "title": "Ratio, Proportion & Percentage",
+      "class": "foundation",
+      "order": 3,
+      "prereqs": [
+        "found-02-fractions-decimals"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/03-ratio-percent"
+    },
+    {
+      "id": "found-04-exponents-roots",
+      "subject": "foundations",
+      "title": "Exponents & Roots",
+      "class": "foundation",
+      "order": 4,
+      "prereqs": [
+        "found-01-arithmetic"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/04-exponents-roots"
+    },
+    {
+      "id": "found-05-logarithms",
+      "subject": "foundations",
+      "title": "Logarithms",
+      "class": "foundation",
+      "order": 5,
+      "prereqs": [
+        "found-04-exponents-roots"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/05-logarithms"
+    },
+    {
+      "id": "found-06-basic-algebra",
+      "subject": "foundations",
+      "title": "Basic Algebra (Expressions & Linear Equations)",
+      "class": "foundation",
+      "order": 6,
+      "prereqs": [
+        "found-02-fractions-decimals"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/06-basic-algebra"
+    },
+    {
+      "id": "found-07-quadratics-intuition",
+      "subject": "foundations",
+      "title": "Quadratics — Intuition",
+      "class": "foundation",
+      "order": 7,
+      "prereqs": [
+        "found-06-basic-algebra"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/07-quadratics-intuition"
+    },
+    {
+      "id": "found-08-geometry-mensuration",
+      "subject": "foundations",
+      "title": "Basic Geometry & Mensuration",
+      "class": "foundation",
+      "order": 8,
+      "prereqs": [
+        "found-03-ratio-percent"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/08-geometry-mensuration"
+    },
+    {
+      "id": "found-09-intro-coordinate",
+      "subject": "foundations",
+      "title": "Intro Coordinate Geometry",
+      "class": "foundation",
+      "order": 9,
+      "prereqs": [
+        "found-06-basic-algebra"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/09-intro-coordinate"
+    },
+    {
+      "id": "found-10-intro-trig",
+      "subject": "foundations",
+      "title": "Intro Trigonometry",
+      "class": "foundation",
+      "order": 10,
+      "prereqs": [
+        "found-08-geometry-mensuration"
+      ],
+      "status": "taught",
+      "dir": "content/foundations/10-intro-trig"
+    },
+    {
+      "id": "phy-01-units-errors",
+      "subject": "physics",
+      "title": "Units, Dimensions & Errors",
+      "class": "11-12",
+      "order": 1,
+      "prereqs": [
+        "found-05-logarithms"
+      ],
+      "status": "taught",
+      "dir": "content/physics/01-units-errors"
+    },
+    {
+      "id": "phy-02-kinematics",
+      "subject": "physics",
+      "title": "Kinematics",
+      "class": "11-12",
+      "order": 2,
+      "prereqs": [
+        "found-09-intro-coordinate"
+      ],
+      "status": "taught",
+      "dir": "content/physics/02-kinematics"
+    },
+    {
+      "id": "phy-03-laws-of-motion",
+      "subject": "physics",
+      "title": "Laws of Motion & Friction",
+      "class": "11-12",
+      "order": 3,
+      "prereqs": [
+        "phy-02-kinematics"
+      ],
+      "status": "taught",
+      "dir": "content/physics/03-laws-of-motion"
+    },
+    {
+      "id": "phy-04-work-energy-power",
+      "subject": "physics",
+      "title": "Work, Energy & Power",
+      "class": "11-12",
+      "order": 4,
+      "prereqs": [
+        "phy-03-laws-of-motion"
+      ],
+      "status": "taught",
+      "dir": "content/physics/04-work-energy-power"
+    },
+    {
+      "id": "phy-05-com-momentum-collisions",
+      "subject": "physics",
+      "title": "Centre of Mass, Momentum & Collisions",
+      "class": "11-12",
+      "order": 5,
+      "prereqs": [
+        "phy-04-work-energy-power"
+      ],
+      "status": "taught",
+      "dir": "content/physics/05-com-momentum-collisions"
+    },
+    {
+      "id": "phy-06-rotation",
+      "subject": "physics",
+      "title": "Rotational Motion",
+      "class": "11-12",
+      "order": 6,
+      "prereqs": [
+        "phy-05-com-momentum-collisions"
+      ],
+      "status": "taught",
+      "dir": "content/physics/06-rotation"
+    },
+    {
+      "id": "phy-07-gravitation",
+      "subject": "physics",
+      "title": "Gravitation",
+      "class": "11-12",
+      "order": 7,
+      "prereqs": [
+        "phy-04-work-energy-power"
+      ],
+      "status": "taught",
+      "dir": "content/physics/07-gravitation"
+    },
+    {
+      "id": "phy-08-elasticity",
+      "subject": "physics",
+      "title": "Mechanical Properties of Solids",
+      "class": "11-12",
+      "order": 8,
+      "prereqs": [
+        "phy-03-laws-of-motion"
+      ],
+      "status": "taught",
+      "dir": "content/physics/08-elasticity"
+    },
+    {
+      "id": "phy-09-fluids",
+      "subject": "physics",
+      "title": "Mechanical Properties of Fluids",
+      "class": "11-12",
+      "order": 9,
+      "prereqs": [
+        "phy-04-work-energy-power"
+      ],
+      "status": "taught",
+      "dir": "content/physics/09-fluids"
+    },
+    {
+      "id": "phy-10-thermal-properties",
+      "subject": "physics",
+      "title": "Thermal Properties of Matter",
+      "class": "11-12",
+      "order": 10,
+      "prereqs": [
+        "phy-01-units-errors"
+      ],
+      "status": "taught",
+      "dir": "content/physics/10-thermal-properties"
+    },
+    {
+      "id": "phy-11-thermodynamics",
+      "subject": "physics",
+      "title": "Thermodynamics",
+      "class": "11-12",
+      "order": 11,
+      "prereqs": [
+        "phy-10-thermal-properties"
+      ],
+      "status": "taught",
+      "dir": "content/physics/11-thermodynamics"
+    },
+    {
+      "id": "phy-12-kinetic-theory",
+      "subject": "physics",
+      "title": "Kinetic Theory of Gases",
+      "class": "11-12",
+      "order": 12,
+      "prereqs": [
+        "phy-11-thermodynamics"
+      ],
+      "status": "taught",
+      "dir": "content/physics/12-kinetic-theory"
+    },
+    {
+      "id": "phy-13-shm",
+      "subject": "physics",
+      "title": "Oscillations (SHM)",
+      "class": "11-12",
+      "order": 13,
+      "prereqs": [
+        "phy-04-work-energy-power"
+      ],
+      "status": "taught",
+      "dir": "content/physics/13-shm"
+    },
+    {
+      "id": "phy-14-waves",
+      "subject": "physics",
+      "title": "Waves",
+      "class": "11-12",
+      "order": 14,
+      "prereqs": [
+        "phy-13-shm"
+      ],
+      "status": "taught",
+      "dir": "content/physics/14-waves"
+    },
+    {
+      "id": "phy-15-electrostatics",
+      "subject": "physics",
+      "title": "Electrostatics",
+      "class": "11-12",
+      "order": 15,
+      "prereqs": [
+        "phy-04-work-energy-power"
+      ],
+      "status": "taught",
+      "dir": "content/physics/15-electrostatics"
+    },
+    {
+      "id": "phy-16-capacitance",
+      "subject": "physics",
+      "title": "Capacitance",
+      "class": "11-12",
+      "order": 16,
+      "prereqs": [
+        "phy-15-electrostatics"
+      ],
+      "status": "taught",
+      "dir": "content/physics/16-capacitance"
+    },
+    {
+      "id": "phy-17-current-electricity",
+      "subject": "physics",
+      "title": "Current Electricity",
+      "class": "11-12",
+      "order": 17,
+      "prereqs": [
+        "phy-16-capacitance"
+      ],
+      "status": "taught",
+      "dir": "content/physics/17-current-electricity"
+    },
+    {
+      "id": "phy-18-moving-charges-magnetism",
+      "subject": "physics",
+      "title": "Moving Charges & Magnetism",
+      "class": "11-12",
+      "order": 18,
+      "prereqs": [
+        "phy-17-current-electricity"
+      ],
+      "status": "taught",
+      "dir": "content/physics/18-moving-charges-magnetism"
+    },
+    {
+      "id": "phy-19-magnetism-matter",
+      "subject": "physics",
+      "title": "Magnetism & Matter",
+      "class": "11-12",
+      "order": 19,
+      "prereqs": [
+        "phy-18-moving-charges-magnetism"
+      ],
+      "status": "taught",
+      "dir": "content/physics/19-magnetism-matter"
+    },
+    {
+      "id": "phy-20-emi",
+      "subject": "physics",
+      "title": "Electromagnetic Induction",
+      "class": "11-12",
+      "order": 20,
+      "prereqs": [
+        "phy-18-moving-charges-magnetism"
+      ],
+      "status": "taught",
+      "dir": "content/physics/20-emi"
+    },
+    {
+      "id": "phy-21-ac",
+      "subject": "physics",
+      "title": "Alternating Current",
+      "class": "11-12",
+      "order": 21,
+      "prereqs": [
+        "phy-20-emi",
+        "phy-13-shm"
+      ],
+      "status": "taught",
+      "dir": "content/physics/21-ac"
+    },
+    {
+      "id": "phy-22-em-waves",
+      "subject": "physics",
+      "title": "Electromagnetic Waves",
+      "class": "11-12",
+      "order": 22,
+      "prereqs": [
+        "phy-21-ac"
+      ],
+      "status": "taught",
+      "dir": "content/physics/22-em-waves"
+    },
+    {
+      "id": "phy-23-ray-optics",
+      "subject": "physics",
+      "title": "Ray Optics",
+      "class": "11-12",
+      "order": 23,
+      "prereqs": [
+        "phy-02-kinematics"
+      ],
+      "status": "taught",
+      "dir": "content/physics/23-ray-optics"
+    },
+    {
+      "id": "phy-24-wave-optics",
+      "subject": "physics",
+      "title": "Wave Optics",
+      "class": "11-12",
+      "order": 24,
+      "prereqs": [
+        "phy-14-waves",
+        "phy-23-ray-optics"
+      ],
+      "status": "taught",
+      "dir": "content/physics/24-wave-optics"
+    },
+    {
+      "id": "phy-25-dual-nature",
+      "subject": "physics",
+      "title": "Dual Nature of Radiation & Matter",
+      "class": "11-12",
+      "order": 25,
+      "prereqs": [
+        "phy-22-em-waves"
+      ],
+      "status": "taught",
+      "dir": "content/physics/25-dual-nature"
+    },
+    {
+      "id": "phy-26-atoms",
+      "subject": "physics",
+      "title": "Atoms",
+      "class": "11-12",
+      "order": 26,
+      "prereqs": [
+        "phy-25-dual-nature"
+      ],
+      "status": "taught",
+      "dir": "content/physics/26-atoms"
+    },
+    {
+      "id": "phy-27-nuclei",
+      "subject": "physics",
+      "title": "Nuclei",
+      "class": "11-12",
+      "order": 27,
+      "prereqs": [
+        "phy-26-atoms"
+      ],
+      "status": "taught",
+      "dir": "content/physics/27-nuclei"
+    },
+    {
+      "id": "phy-28-semiconductors",
+      "subject": "physics",
+      "title": "Semiconductor Electronics",
+      "class": "11-12",
+      "order": 28,
+      "prereqs": [
+        "phy-26-atoms"
+      ],
+      "status": "taught",
+      "dir": "content/physics/28-semiconductors"
+    },
+    {
+      "id": "phy-29-practical-physics",
+      "subject": "physics",
+      "title": "Practical Physics & Experimental Skills",
+      "class": "11-12",
+      "order": 29,
+      "prereqs": [
+        "phy-01-units-errors"
+      ],
+      "status": "taught",
+      "dir": "content/physics/29-practical-physics"
+    },
+    {
+      "id": "chem-01-mole-concept",
+      "subject": "chemistry",
+      "title": "Some Basic Concepts (Mole Concept)",
+      "class": "11-12",
+      "order": 1,
+      "prereqs": [
+        "found-03-ratio-percent"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/01-mole-concept"
+    },
+    {
+      "id": "chem-02-states-of-matter",
+      "subject": "chemistry",
+      "title": "States of Matter: Gases & Liquids",
+      "class": "11-12",
+      "order": 2,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/02-states-of-matter"
+    },
+    {
+      "id": "chem-03-atomic-structure",
+      "subject": "chemistry",
+      "title": "Atomic Structure",
+      "class": "11-12",
+      "order": 3,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/03-atomic-structure"
+    },
+    {
+      "id": "chem-04-bonding",
+      "subject": "chemistry",
+      "title": "Chemical Bonding & Molecular Structure",
+      "class": "11-12",
+      "order": 4,
+      "prereqs": [
+        "chem-03-atomic-structure"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/04-bonding"
+    },
+    {
+      "id": "chem-05-thermodynamics",
+      "subject": "chemistry",
+      "title": "Chemical Thermodynamics",
+      "class": "11-12",
+      "order": 5,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/05-thermodynamics"
+    },
+    {
+      "id": "chem-06-equilibrium",
+      "subject": "chemistry",
+      "title": "Chemical Equilibrium",
+      "class": "11-12",
+      "order": 6,
+      "prereqs": [
+        "chem-05-thermodynamics"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/06-equilibrium"
+    },
+    {
+      "id": "chem-07-ionic-equilibrium",
+      "subject": "chemistry",
+      "title": "Ionic Equilibrium",
+      "class": "11-12",
+      "order": 7,
+      "prereqs": [
+        "chem-06-equilibrium"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/07-ionic-equilibrium"
+    },
+    {
+      "id": "chem-08-redox",
+      "subject": "chemistry",
+      "title": "Redox Reactions",
+      "class": "11-12",
+      "order": 8,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/08-redox"
+    },
+    {
+      "id": "chem-09-electrochemistry",
+      "subject": "chemistry",
+      "title": "Electrochemistry",
+      "class": "11-12",
+      "order": 9,
+      "prereqs": [
+        "chem-08-redox",
+        "chem-05-thermodynamics"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/09-electrochemistry"
+    },
+    {
+      "id": "chem-10-kinetics",
+      "subject": "chemistry",
+      "title": "Chemical Kinetics",
+      "class": "11-12",
+      "order": 10,
+      "prereqs": [
+        "chem-06-equilibrium"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/10-kinetics"
+    },
+    {
+      "id": "chem-11-solid-state",
+      "subject": "chemistry",
+      "title": "Solid State",
+      "class": "11-12",
+      "order": 11,
+      "prereqs": [
+        "chem-04-bonding"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/11-solid-state"
+    },
+    {
+      "id": "chem-12-solutions",
+      "subject": "chemistry",
+      "title": "Solutions",
+      "class": "11-12",
+      "order": 12,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/12-solutions"
+    },
+    {
+      "id": "chem-13-surface-chemistry",
+      "subject": "chemistry",
+      "title": "Surface Chemistry",
+      "class": "11-12",
+      "order": 13,
+      "prereqs": [
+        "chem-02-states-of-matter"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/13-surface-chemistry"
+    },
+    {
+      "id": "chem-14-periodicity",
+      "subject": "chemistry",
+      "title": "Classification of Elements & Periodicity",
+      "class": "11-12",
+      "order": 14,
+      "prereqs": [
+        "chem-03-atomic-structure"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/14-periodicity"
+    },
+    {
+      "id": "chem-15-hydrogen",
+      "subject": "chemistry",
+      "title": "Hydrogen",
+      "class": "11-12",
+      "order": 15,
+      "prereqs": [
+        "chem-14-periodicity"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/15-hydrogen"
+    },
+    {
+      "id": "chem-16-s-block",
+      "subject": "chemistry",
+      "title": "s-Block Elements",
+      "class": "11-12",
+      "order": 16,
+      "prereqs": [
+        "chem-14-periodicity"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/16-s-block"
+    },
+    {
+      "id": "chem-17-p-block-13-14",
+      "subject": "chemistry",
+      "title": "p-Block Elements (Groups 13–14)",
+      "class": "11-12",
+      "order": 17,
+      "prereqs": [
+        "chem-14-periodicity"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/17-p-block-13-14"
+    },
+    {
+      "id": "chem-18-p-block-15-18",
+      "subject": "chemistry",
+      "title": "p-Block Elements (Groups 15–18)",
+      "class": "11-12",
+      "order": 18,
+      "prereqs": [
+        "chem-17-p-block-13-14"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/18-p-block-15-18"
+    },
+    {
+      "id": "chem-19-d-f-block",
+      "subject": "chemistry",
+      "title": "d- & f-Block Elements",
+      "class": "11-12",
+      "order": 19,
+      "prereqs": [
+        "chem-14-periodicity"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/19-d-f-block"
+    },
+    {
+      "id": "chem-20-coordination",
+      "subject": "chemistry",
+      "title": "Coordination Compounds",
+      "class": "11-12",
+      "order": 20,
+      "prereqs": [
+        "chem-19-d-f-block",
+        "chem-04-bonding"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/20-coordination"
+    },
+    {
+      "id": "chem-21-metallurgy",
+      "subject": "chemistry",
+      "title": "Isolation of Metals (Metallurgy)",
+      "class": "11-12",
+      "order": 21,
+      "prereqs": [
+        "chem-09-electrochemistry"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/21-metallurgy"
+    },
+    {
+      "id": "chem-22-qualitative-analysis",
+      "subject": "chemistry",
+      "title": "Principles of Qualitative Analysis",
+      "class": "11-12",
+      "order": 22,
+      "prereqs": [
+        "chem-07-ionic-equilibrium"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/22-qualitative-analysis"
+    },
+    {
+      "id": "chem-23-environmental",
+      "subject": "chemistry",
+      "title": "Environmental Chemistry",
+      "class": "11-12",
+      "order": 23,
+      "prereqs": [
+        "chem-01-mole-concept"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/23-environmental"
+    },
+    {
+      "id": "chem-24-goc",
+      "subject": "chemistry",
+      "title": "Basic Principles of Organic Chemistry (GOC)",
+      "class": "11-12",
+      "order": 24,
+      "prereqs": [
+        "chem-04-bonding"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/24-goc"
+    },
+    {
+      "id": "chem-25-hydrocarbons",
+      "subject": "chemistry",
+      "title": "Hydrocarbons",
+      "class": "11-12",
+      "order": 25,
+      "prereqs": [
+        "chem-24-goc"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/25-hydrocarbons"
+    },
+    {
+      "id": "chem-26-haloalkanes-haloarenes",
+      "subject": "chemistry",
+      "title": "Haloalkanes & Haloarenes",
+      "class": "11-12",
+      "order": 26,
+      "prereqs": [
+        "chem-25-hydrocarbons"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/26-haloalkanes-haloarenes"
+    },
+    {
+      "id": "chem-27-alcohols-phenols-ethers",
+      "subject": "chemistry",
+      "title": "Alcohols, Phenols & Ethers",
+      "class": "11-12",
+      "order": 27,
+      "prereqs": [
+        "chem-26-haloalkanes-haloarenes"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/27-alcohols-phenols-ethers"
+    },
+    {
+      "id": "chem-28-aldehydes-ketones-acids",
+      "subject": "chemistry",
+      "title": "Aldehydes, Ketones & Carboxylic Acids",
+      "class": "11-12",
+      "order": 28,
+      "prereqs": [
+        "chem-27-alcohols-phenols-ethers"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/28-aldehydes-ketones-acids"
+    },
+    {
+      "id": "chem-29-amines",
+      "subject": "chemistry",
+      "title": "Amines",
+      "class": "11-12",
+      "order": 29,
+      "prereqs": [
+        "chem-28-aldehydes-ketones-acids"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/29-amines"
+    },
+    {
+      "id": "chem-30-biomolecules",
+      "subject": "chemistry",
+      "title": "Biomolecules",
+      "class": "11-12",
+      "order": 30,
+      "prereqs": [
+        "chem-28-aldehydes-ketones-acids"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/30-biomolecules"
+    },
+    {
+      "id": "chem-31-polymers",
+      "subject": "chemistry",
+      "title": "Polymers",
+      "class": "11-12",
+      "order": 31,
+      "prereqs": [
+        "chem-25-hydrocarbons"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/31-polymers"
+    },
+    {
+      "id": "chem-32-everyday-life",
+      "subject": "chemistry",
+      "title": "Chemistry in Everyday Life",
+      "class": "11-12",
+      "order": 32,
+      "prereqs": [
+        "chem-30-biomolecules"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/32-everyday-life"
+    },
+    {
+      "id": "chem-33-practical-organic",
+      "subject": "chemistry",
+      "title": "Practical Organic Chemistry",
+      "class": "11-12",
+      "order": 33,
+      "prereqs": [
+        "chem-24-goc"
+      ],
+      "status": "taught",
+      "dir": "content/chemistry/33-practical-organic"
+    },
+    {
+      "id": "math-01-sets-relations-functions",
+      "subject": "maths",
+      "title": "Sets, Relations & Functions",
+      "class": "11-12",
+      "order": 1,
+      "prereqs": [
+        "found-06-basic-algebra"
+      ],
+      "status": "taught",
+      "dir": "content/maths/01-sets-relations-functions"
+    },
+    {
+      "id": "math-02-complex-numbers",
+      "subject": "maths",
+      "title": "Complex Numbers",
+      "class": "11-12",
+      "order": 2,
+      "prereqs": [
+        "found-07-quadratics-intuition"
+      ],
+      "status": "taught",
+      "dir": "content/maths/02-complex-numbers"
+    },
+    {
+      "id": "math-03-quadratic-equations",
+      "subject": "maths",
+      "title": "Quadratic Equations",
+      "class": "11-12",
+      "order": 3,
+      "prereqs": [
+        "found-07-quadratics-intuition"
+      ],
+      "status": "taught",
+      "dir": "content/maths/03-quadratic-equations"
+    },
+    {
+      "id": "math-04-sequences-series",
+      "subject": "maths",
+      "title": "Sequences & Series",
+      "class": "11-12",
+      "order": 4,
+      "prereqs": [
+        "found-04-exponents-roots"
+      ],
+      "status": "taught",
+      "dir": "content/maths/04-sequences-series"
+    },
+    {
+      "id": "math-05-permutations-combinations",
+      "subject": "maths",
+      "title": "Permutations & Combinations",
+      "class": "11-12",
+      "order": 5,
+      "prereqs": [
+        "found-01-arithmetic"
+      ],
+      "status": "taught",
+      "dir": "content/maths/05-permutations-combinations"
+    },
+    {
+      "id": "math-06-binomial",
+      "subject": "maths",
+      "title": "Binomial Theorem",
+      "class": "11-12",
+      "order": 6,
+      "prereqs": [
+        "math-05-permutations-combinations"
+      ],
+      "status": "taught",
+      "dir": "content/maths/06-binomial"
+    },
+    {
+      "id": "math-07-matrices-determinants",
+      "subject": "maths",
+      "title": "Matrices & Determinants",
+      "class": "11-12",
+      "order": 7,
+      "prereqs": [
+        "found-06-basic-algebra"
+      ],
+      "status": "taught",
+      "dir": "content/maths/07-matrices-determinants"
+    },
+    {
+      "id": "math-08-trigonometry",
+      "subject": "maths",
+      "title": "Trigonometry",
+      "class": "11-12",
+      "order": 8,
+      "prereqs": [
+        "found-10-intro-trig"
+      ],
+      "status": "taught",
+      "dir": "content/maths/08-trigonometry"
+    },
+    {
+      "id": "math-09-inverse-trig",
+      "subject": "maths",
+      "title": "Inverse Trigonometric Functions",
+      "class": "11-12",
+      "order": 9,
+      "prereqs": [
+        "math-08-trigonometry"
+      ],
+      "status": "taught",
+      "dir": "content/maths/09-inverse-trig"
+    },
+    {
+      "id": "math-10-straight-lines",
+      "subject": "maths",
+      "title": "Straight Lines",
+      "class": "11-12",
+      "order": 10,
+      "prereqs": [
+        "found-09-intro-coordinate"
+      ],
+      "status": "taught",
+      "dir": "content/maths/10-straight-lines"
+    },
+    {
+      "id": "math-11-circles",
+      "subject": "maths",
+      "title": "Circles",
+      "class": "11-12",
+      "order": 11,
+      "prereqs": [
+        "math-10-straight-lines"
+      ],
+      "status": "taught",
+      "dir": "content/maths/11-circles"
+    },
+    {
+      "id": "math-12-conics",
+      "subject": "maths",
+      "title": "Conic Sections",
+      "class": "11-12",
+      "order": 12,
+      "prereqs": [
+        "math-11-circles"
+      ],
+      "status": "taught",
+      "dir": "content/maths/12-conics"
+    },
+    {
+      "id": "math-13-limits-continuity",
+      "subject": "maths",
+      "title": "Limits, Continuity & Differentiability",
+      "class": "11-12",
+      "order": 13,
+      "prereqs": [
+        "math-01-sets-relations-functions"
+      ],
+      "status": "taught",
+      "dir": "content/maths/13-limits-continuity"
+    },
+    {
+      "id": "math-14-differentiation-aod",
+      "subject": "maths",
+      "title": "Differentiation & Applications",
+      "class": "11-12",
+      "order": 14,
+      "prereqs": [
+        "math-13-limits-continuity"
+      ],
+      "status": "taught",
+      "dir": "content/maths/14-differentiation-aod"
+    },
+    {
+      "id": "math-15-integrals",
+      "subject": "maths",
+      "title": "Integrals",
+      "class": "11-12",
+      "order": 15,
+      "prereqs": [
+        "math-14-differentiation-aod"
+      ],
+      "status": "taught",
+      "dir": "content/maths/15-integrals"
+    },
+    {
+      "id": "math-16-area-under-curves",
+      "subject": "maths",
+      "title": "Area Under Curves",
+      "class": "11-12",
+      "order": 16,
+      "prereqs": [
+        "math-15-integrals"
+      ],
+      "status": "taught",
+      "dir": "content/maths/16-area-under-curves"
+    },
+    {
+      "id": "math-17-differential-equations",
+      "subject": "maths",
+      "title": "Differential Equations",
+      "class": "11-12",
+      "order": 17,
+      "prereqs": [
+        "math-15-integrals"
+      ],
+      "status": "taught",
+      "dir": "content/maths/17-differential-equations"
+    },
+    {
+      "id": "math-18-vectors",
+      "subject": "maths",
+      "title": "Vectors",
+      "class": "11-12",
+      "order": 18,
+      "prereqs": [
+        "found-10-intro-trig"
+      ],
+      "status": "taught",
+      "dir": "content/maths/18-vectors"
+    },
+    {
+      "id": "math-19-three-d-geometry",
+      "subject": "maths",
+      "title": "3D Geometry",
+      "class": "11-12",
+      "order": 19,
+      "prereqs": [
+        "math-18-vectors"
+      ],
+      "status": "taught",
+      "dir": "content/maths/19-three-d-geometry"
+    },
+    {
+      "id": "math-20-probability",
+      "subject": "maths",
+      "title": "Probability",
+      "class": "11-12",
+      "order": 20,
+      "prereqs": [
+        "math-05-permutations-combinations"
+      ],
+      "status": "taught",
+      "dir": "content/maths/20-probability"
+    },
+    {
+      "id": "math-21-statistics",
+      "subject": "maths",
+      "title": "Statistics",
+      "class": "11-12",
+      "order": 21,
+      "prereqs": [
+        "found-03-ratio-percent"
+      ],
+      "status": "taught",
+      "dir": "content/maths/21-statistics"
+    },
+    {
+      "id": "math-22-mathematical-reasoning",
+      "subject": "maths",
+      "title": "Mathematical Reasoning",
+      "class": "11-12",
+      "order": 22,
+      "prereqs": [
+        "math-01-sets-relations-functions"
+      ],
+      "status": "taught",
+      "dir": "content/maths/22-mathematical-reasoning"
+    }
+  ]
+}

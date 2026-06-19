@@ -1,0 +1,6 @@
+title: "Mechanical Properties of Solids"
+subject: physics
+prereqs: ["phy-03-laws-of-motion"]
+links: ["phy-03-laws-of-motion", "phy-06-rotation", "phy-13-shm", "phy-09-fluids", "phy-12-kinetic-theory", "phy-11-thermodynamics", "phy-14-waves", "phy-04-work-energy-power", "phy-07-gravitation"]
+est_minutes: 60
+difficulty: medium

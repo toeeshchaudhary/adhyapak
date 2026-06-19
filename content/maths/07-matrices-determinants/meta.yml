@@ -1,0 +1,6 @@
+title: "Matrices & Determinants"
+subject: maths
+prereqs: ["found-06-basic-algebra"]
+links: ["found-06-basic-algebra", "math-18-vectors", "math-03-quadratic-equations", "math-10-straight-lines", "math-09-intro-coordinate"]
+est_minutes: 70
+difficulty: medium

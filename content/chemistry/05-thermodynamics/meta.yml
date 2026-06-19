@@ -1,0 +1,6 @@
+title: "Chemical Thermodynamics"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "phy-11-thermodynamics", "phy-12-kinetic-theory", "chem-04-bonding", "chem-14-periodicity", "chem-09-electrochemistry", "chem-06-equilibrium", "chem-07-ionic-equilibrium", "chem-10-kinetics", "found-05-logarithms", "math-15-integrals"]
+est_minutes: 70
+difficulty: medium

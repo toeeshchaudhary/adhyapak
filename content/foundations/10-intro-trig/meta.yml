@@ -1,0 +1,6 @@
+title: "Intro Trigonometry"
+subject: foundations
+prereqs: ["found-08-geometry-mensuration"]
+links: ["math-08-trigonometry", "phy-02-kinematics", "math-18-vectors"]
+est_minutes: 50
+difficulty: medium

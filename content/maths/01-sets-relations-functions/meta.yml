@@ -1,0 +1,6 @@
+title: "Sets, Relations & Functions"
+subject: maths
+prereqs: ["found-06-basic-algebra"]
+links: ["math-13-limits-continuity", "math-08-trigonometry", "math-20-probability"]
+est_minutes: 70
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Atomic Structure"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "phy-24-wave-optics", "phy-22-em-waves", "phy-25-dual-nature", "phy-26-atoms", "phy-18-moving-charges-magnetism", "phy-15-electrostatics", "chem-20-coordination", "chem-14-periodicity", "chem-19-d-f-block"]
+est_minutes: 70
+difficulty: medium

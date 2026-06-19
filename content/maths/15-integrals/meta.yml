@@ -1,0 +1,6 @@
+title: "Integrals"
+subject: maths
+prereqs: ["math-14-differentiation-aod"]
+links: ["math-14-differentiation-aod", "found-05-logarithms", "math-08-trigonometry", "math-09-inverse-trig", "math-13-limits-continuity", "math-16-area-under-curves", "math-17-differential-equations", "phy-04-work-energy-power", "phy-05-com-momentum-collisions"]
+est_minutes: 75
+difficulty: hard

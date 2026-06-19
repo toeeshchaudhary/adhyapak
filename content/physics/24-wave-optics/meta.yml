@@ -1,0 +1,6 @@
+title: "Wave Optics"
+subject: physics
+prereqs: ["phy-14-waves", "phy-23-ray-optics"]
+links: ["phy-14-waves", "phy-23-ray-optics", "phy-22-em-waves"]
+est_minutes: 70
+difficulty: hard

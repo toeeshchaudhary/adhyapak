@@ -1,0 +1,6 @@
+title: "Electromagnetic Waves"
+subject: physics
+prereqs: ["phy-21-ac"]
+links: ["phy-21-ac", "phy-20-emi", "phy-18-moving-charges-magnetism", "phy-15-electrostatics", "phy-16-capacitance", "phy-14-waves", "phy-23-ray-optics", "phy-24-wave-optics", "phy-27-nuclei"]
+est_minutes: 55
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Inverse Trigonometric Functions"
+subject: maths
+prereqs: ["math-08-trigonometry"]
+links: ["math-08-trigonometry", "math-01-sets-relations-functions", "found-09-intro-coordinate", "math-14-differentiation-aod", "math-15-integrals"]
+est_minutes: 60
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Quadratic Equations"
+subject: maths
+prereqs: ["found-07-quadratics-intuition"]
+links: ["found-07-quadratics-intuition", "found-06-basic-algebra", "found-04-exponents-roots", "math-02-complex-numbers", "found-09-intro-coordinate", "math-14-differentiation-aod", "math-12-conics", "math-04-sequences-series", "math-07-matrices-determinants"]
+est_minutes: 70
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Units, Dimensions & Errors"
+subject: physics
+prereqs: ["found-05-logarithms"]
+links: ["found-03-ratio-percent", "found-04-exponents-roots", "found-05-logarithms", "phy-02-kinematics", "phy-04-work-energy-power", "phy-07-gravitation", "phy-08-elasticity", "phy-09-fluids", "phy-11-thermodynamics", "phy-13-shm", "phy-14-waves", "phy-17-current-electricity", "phy-29-practical-physics"]
+est_minutes: 65
+difficulty: medium

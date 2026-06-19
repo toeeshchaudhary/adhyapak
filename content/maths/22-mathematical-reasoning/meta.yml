@@ -1,0 +1,6 @@
+title: "Mathematical Reasoning"
+subject: maths
+prereqs: ["math-01-sets-relations-functions"]
+links: ["math-01-sets-relations-functions"]
+est_minutes: 50
+difficulty: easy

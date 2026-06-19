@@ -1,0 +1,6 @@
+title: "Nuclei"
+subject: physics
+prereqs: ["phy-26-atoms"]
+links: ["phy-26-atoms", "found-03-ratio-percent", "chem-01-mole-concept", "phy-15-electrostatics", "phy-25-dual-nature", "phy-22-em-waves", "math-17-differential-equations", "phy-16-capacitance", "found-04-exponents-roots", "chem-08-redox", "phy-05-com-momentum-collisions", "phy-12-kinetic-theory"]
+est_minutes: 65
+difficulty: medium

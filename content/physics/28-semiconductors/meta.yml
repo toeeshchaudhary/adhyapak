@@ -1,0 +1,6 @@
+title: "Semiconductor Electronics"
+subject: physics
+prereqs: ["phy-26-atoms"]
+links: ["phy-26-atoms", "phy-17-current-electricity", "phy-15-electrostatics", "phy-25-dual-nature", "phy-21-ac"]
+est_minutes: 70
+difficulty: medium

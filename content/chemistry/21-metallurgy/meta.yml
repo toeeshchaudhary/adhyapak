@@ -1,0 +1,6 @@
+title: "Isolation of Metals (Metallurgy)"
+subject: chemistry
+prereqs: ["chem-09-electrochemistry"]
+links: ["chem-09-electrochemistry", "chem-05-thermodynamics", "chem-08-redox", "chem-20-coordination", "chem-16-s-block", "phy-28-semiconductors"]
+est_minutes: 65
+difficulty: medium

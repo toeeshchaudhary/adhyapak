@@ -1,0 +1,6 @@
+title: "States of Matter: Gases & Liquids"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "phy-12-kinetic-theory", "phy-09-fluids", "chem-05-thermodynamics", "chem-04-bonding", "chem-11-solid-state", "chem-12-solutions"]
+est_minutes: 70
+difficulty: medium

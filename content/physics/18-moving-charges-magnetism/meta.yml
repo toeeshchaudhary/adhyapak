@@ -1,0 +1,6 @@
+title: "Moving Charges & Magnetism"
+subject: physics
+prereqs: ["phy-17-current-electricity"]
+links: ["phy-17-current-electricity", "phy-15-electrostatics", "phy-13-shm", "phy-19-magnetism-matter", "phy-22-em-waves", "phy-26-atoms", "math-18-vectors"]
+est_minutes: 70
+difficulty: medium

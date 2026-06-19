@@ -1,0 +1,68 @@
+[
+ {
+  "id": "found-arith-1",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "numerical",
+  "question": "Compute $-7 + 12 - 4 - (-5)$.",
+  "options": [],
+  "answer": "6",
+  "solution": "Turn subtractions into adding the opposite: $-7+12-4+5 = 17-11 = 6$."
+ },
+ {
+  "id": "found-arith-2",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "mcq",
+  "question": "Evaluate $2 + 3 \\times 4$ using BODMAS.",
+  "options": ["$14$", "$20$", "$24$", "$9$"],
+  "answer": 0,
+  "solution": "Multiplication before addition: $3\\times4=12$, then $2+12=14$."
+ },
+ {
+  "id": "found-arith-3",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "mcq",
+  "question": "Which equals $-3^2$?",
+  "options": ["$9$", "$-9$", "$6$", "$-6$"],
+  "answer": 1,
+  "solution": "Power first (BODMAS): $3^2=9$, then the minus gives $-9$. Contrast $(-3)^2=9$."
+ },
+ {
+  "id": "found-arith-4",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "numerical",
+  "question": "Evaluate $20 - 2 \\times (3+4) + 6 \\div 3$.",
+  "options": [],
+  "answer": "8",
+  "solution": "Brackets $3+4=7$; $2\\times7=14$, $6\\div3=2$; then $20-14+2=8$."
+ },
+ {
+  "id": "found-arith-5",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "mcq",
+  "question": "What is $(-2)\\times(-3)\\times(-1)$?",
+  "options": ["$6$", "$-6$", "$5$", "$-5$"],
+  "answer": 1,
+  "solution": "Three negative factors → product is negative: $(-2)(-3)=6$, $6\\times(-1)=-6$."
+ },
+ {
+  "id": "found-arith-6",
+  "exam": "Practice",
+  "year": null,
+  "difficulty": "easy",
+  "type": "numerical",
+  "question": "Use pairing to add quickly: $48 + 27 + 52 + 73$.",
+  "options": [],
+  "answer": "200",
+  "solution": "$(48+52)+(27+73)=100+100=200$."
+ }
+]

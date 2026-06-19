@@ -1,0 +1,6 @@
+title: "Chemical Kinetics"
+subject: chemistry
+prereqs: ["chem-06-equilibrium"]
+links: ["chem-06-equilibrium", "math-13-limits-continuity", "chem-02-states-of-matter", "found-05-logarithms", "math-17-differential-equations", "phy-27-nuclei", "chem-05-thermodynamics", "phy-12-kinetic-theory", "chem-13-surface-chemistry"]
+est_minutes: 70
+difficulty: medium

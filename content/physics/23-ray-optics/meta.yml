@@ -1,0 +1,6 @@
+title: "Ray Optics"
+subject: physics
+prereqs: ["phy-02-kinematics"]
+links: ["phy-02-kinematics", "phy-24-wave-optics"]
+est_minutes: 70
+difficulty: medium

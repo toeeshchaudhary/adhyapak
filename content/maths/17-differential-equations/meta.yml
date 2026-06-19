@@ -1,0 +1,6 @@
+title: "Differential Equations"
+subject: maths
+prereqs: ["math-15-integrals"]
+links: ["math-15-integrals", "math-09-inverse-trig", "math-10-straight-lines", "math-11-circles", "math-14-differentiation-aod", "phy-13-shm", "phy-27-nuclei"]
+est_minutes: 70
+difficulty: medium

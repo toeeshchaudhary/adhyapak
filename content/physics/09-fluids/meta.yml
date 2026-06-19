@@ -1,0 +1,6 @@
+title: "Mechanical Properties of Fluids"
+subject: physics
+prereqs: ["phy-04-work-energy-power"]
+links: ["phy-04-work-energy-power", "phy-03-laws-of-motion", "phy-01-units-errors", "phy-02-kinematics"]
+est_minutes: 70
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Work, Energy & Power"
+subject: physics
+prereqs: ["phy-03-laws-of-motion"]
+links: ["phy-03-laws-of-motion", "math-18-vectors", "math-15-integrals", "phy-07-gravitation", "phy-13-shm", "phy-08-elasticity", "phy-11-thermodynamics", "phy-05-com-momentum-collisions", "math-03-quadratic-equations"]
+est_minutes: 70
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Magnetism & Matter"
+subject: physics
+prereqs: ["phy-18-moving-charges-magnetism"]
+links: ["phy-18-moving-charges-magnetism", "phy-15-electrostatics", "phy-13-shm", "phy-06-rotation", "phy-16-capacitance", "phy-20-emi", "phy-12-kinetic-theory", "phy-21-ac"]
+est_minutes: 60
+difficulty: medium

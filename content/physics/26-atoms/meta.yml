@@ -1,0 +1,6 @@
+title: "Atoms"
+subject: physics
+prereqs: ["phy-25-dual-nature"]
+links: ["phy-25-dual-nature", "phy-22-em-waves", "phy-15-electrostatics", "phy-04-work-energy-power", "phy-03-laws-of-motion", "phy-06-rotation", "phy-07-gravitation", "phy-14-waves", "chem-14-periodicity", "chem-03-atomic-structure", "chem-04-bonding"]
+est_minutes: 65
+difficulty: medium

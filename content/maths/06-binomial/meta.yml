@@ -1,0 +1,6 @@
+title: "Binomial Theorem"
+subject: maths
+prereqs: ["math-05-permutations-combinations"]
+links: ["math-05-permutations-combinations", "math-04-sequences-series", "math-14-differentiation-aod", "math-15-integrals", "phy-01-units-errors"]
+est_minutes: 70
+difficulty: medium

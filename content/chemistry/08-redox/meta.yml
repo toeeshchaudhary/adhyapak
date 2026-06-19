@@ -1,0 +1,6 @@
+title: "Redox Reactions"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "chem-04-bonding", "chem-14-periodicity", "chem-07-ionic-equilibrium", "chem-12-solutions", "chem-22-qualitative-analysis", "chem-09-electrochemistry", "chem-05-thermodynamics"]
+est_minutes: 70
+difficulty: medium

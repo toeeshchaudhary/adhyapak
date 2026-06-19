@@ -1,0 +1,6 @@
+title: "Area Under Curves"
+subject: maths
+prereqs: ["math-15-integrals"]
+links: ["math-15-integrals", "math-11-circles", "math-12-conics"]
+est_minutes: 55
+difficulty: medium

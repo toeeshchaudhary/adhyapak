@@ -1,0 +1,6 @@
+title: "Solutions"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "chem-06-equilibrium", "chem-02-states-of-matter", "chem-04-bonding", "chem-05-thermodynamics", "chem-07-ionic-equilibrium", "chem-08-redox", "chem-09-electrochemistry"]
+est_minutes: 70
+difficulty: medium

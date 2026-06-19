@@ -1,0 +1,6 @@
+title: "Trigonometry"
+subject: maths
+prereqs: ["found-10-intro-trig"]
+links: ["found-10-intro-trig", "phy-06-rotation", "phy-13-shm", "phy-14-waves", "phy-21-ac", "math-02-complex-numbers", "math-03-quadratic-equations", "math-09-inverse-trig", "math-15-integrals"]
+est_minutes: 75
+difficulty: hard

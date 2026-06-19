@@ -1,0 +1,6 @@
+title: "Oscillations (SHM)"
+subject: physics
+prereqs: ["phy-04-work-energy-power"]
+links: ["phy-04-work-energy-power", "phy-02-kinematics", "phy-03-laws-of-motion", "phy-06-rotation", "phy-07-gravitation", "phy-08-elasticity", "phy-09-fluids", "phy-12-kinetic-theory", "phy-14-waves", "phy-21-ac", "phy-24-wave-optics", "math-08-trigonometry", "math-14-differentiation-aod"]
+est_minutes: 70
+difficulty: medium

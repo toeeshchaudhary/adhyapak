@@ -1,0 +1,6 @@
+title: "Alternating Current"
+subject: physics
+prereqs: ["phy-20-emi", "phy-13-shm"]
+links: ["phy-20-emi", "phy-13-shm", "phy-17-current-electricity", "phy-16-capacitance", "phy-19-magnetism-matter"]
+est_minutes: 70
+difficulty: hard

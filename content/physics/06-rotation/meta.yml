@@ -1,0 +1,6 @@
+title: "Rotational Motion"
+subject: physics
+prereqs: ["phy-05-com-momentum-collisions"]
+links: ["phy-05-com-momentum-collisions", "phy-02-kinematics", "phy-04-work-energy-power", "math-18-vectors"]
+est_minutes: 75
+difficulty: hard

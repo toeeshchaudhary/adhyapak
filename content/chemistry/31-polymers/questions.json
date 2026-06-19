@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "mp9ylxgy",
+  "exam": "JEE ADVANCED",
+  "year": 2026,
+  "paper": "JEE Advanced 2026 Paper 2 Online",
+  "difficulty": "hard",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "numerical",
+  "marks": 4,
+  "neg": 0,
+  "question": "In the following reaction sequence, major products $\\mathbf{X}$ and $\\mathbf{Y}$ are acyclic monomers.\n\n![](https://app-content.cdn.examgoal.net/image/6y3zli1mp9ykwdo/e141fe39-67c1-4ddf-ac57-07671ce6f9b8/1980a2c0-5209-11f1-af7d-734b282814df/file-6y3zli1mp9ykwdp.png)\n\n500 mol of $\\mathbf{X}$ completely reacts with 500 mol of $\\mathbf{Y}$ to give 1 mol of a single biodegradable acyclic copolymer $\\mathbf{Z}$ as the only product. The amount of $\\mathbf{Z}$ formed in grams is $\\_\\_\\_\\_$ .\n\nGiven :\n\nAtomic mass (in amu): $\\mathrm{H}: 1, \\mathrm{C}: 12, \\mathrm{~N}: 14, \\mathrm{O}: 16, \\mathrm{Br}: 80$",
+  "options": [],
+  "answer": "85018TO85138.02",
+  "solution": "![](https://app-content.cdn.examgoal.net/image/6y3zli1mpbes404/bba439c2-bfdc-49e9-a0a3-d400b6c70b5d/3cc57040-52d5-11f1-ba56-5d473a95b0e5/file-6y3zli1mpbes405.png)\n\n![](https://app-content.cdn.examgoal.net/image/6y3zli1mpbes9d9/f360ad9c-11f5-4cd0-8214-622bba9b0408/40ea61d0-52d5-11f1-ba56-5d473a95b0e5/file-6y3zli1mpbes9da.png)\n\n**Calculation of water molecules lost**\n\nEach monomer of $X$ and $Y$ combines by losing $2$ moles of water per linkage. When $500$ moles of each react, total possible water molecules lost will be:\n\n$$ 500 \\times 2 - 1 = 999 $$\n\n**Mass of water lost**\n\nMass of water lost = (number of moles of water) × (molar mass of water)\n\n$$ = 999 \\times 18 = 17982 \\text{ g} $$\n\n** Mass of polymer formed**\n\nTotal mass of reactants = (mass of 500 mol of X) + (mass of 500 mol of Y)\n\n$$ = 75 \\times 500 + 131 \\times 500 = 37500 + 65500 = 103000 \\text{ g} $$\n\nTherefore, mass of polymer formed, $Z$, after losing water is:\n\n$$ 103000 - 17982 = 85018 \\text{ g} $$\n\n**Hence, the mass of polymer $Z$ formed is 85,018 g.**"
+ },
+ {
+  "id": "mb1ns43f",
+  "exam": "JEE ADVANCED",
+  "year": 2025,
+  "paper": "JEE Advanced 2025 Paper 1 Online",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "numerical",
+  "marks": 4,
+  "neg": 0,
+  "question": "The monomer (X) involved in the synthesis of Nylon 6,6 gives positive carbylamine test. If 10 moles of X are analyzed using Dumas method, the amount (in grams) of nitrogen gas evolved is ______.\n\n**Use:** Atomic mass of N (in amu) = 14",
+  "options": [],
+  "answer": "280",
+  "solution": "Monomer $(X) \\rightarrow$ positive carbylamine test\n\nThe monomer used in the synthesis of Nylon -6,6 are hexamethylene diamine and adipic acid.\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mbryl0o3/55e7f0bd-1035-4d3e-a5c7-92e2d3b60307/31338640-46c4-11f0-a627-6570b0590e29/file-jaoe38c1mbryl0o4.png)\n\nPositive carbylamine test is given by primary amine compounds. Hexamethylene diamine is a primary amine compound and can give positive carbylamine test.\n\nSo, the monomer $X$ is hoxamethylene diamine.\n\n$$\n\\begin{aligned}\n&\\begin{aligned}\nx \\rightarrow \\mathrm{H_2N}-\\left(\\mathrm{CH}_2\\right)_6-\\mathrm{NH}_2 \\quad & \\text { Molarmars } & \\\\\n= & 6 \\times 12 \\mathrm{~g} / \\mathrm{mol}+2 \\times 14 \\mathrm{~g} / \\mathrm{mol} +16 \\times 1 \\mathrm{~g} / \\mathrm{mol} & \\\\\n= & 116 \\mathrm{~g} / \\mathrm{mol} &\n\\end{aligned}\\\\\n&\\text { Moles of } X \\text { analyzed using Dumas method }=10 \\mathrm{~mol}\n\\end{aligned}\n$$\n\nAccording to Dumas method, the nitrogen present in the compound is released as nitrogen gas $\\left(\\mathrm{N}_2\\right)$,\n\nThe general chemical equation fol Dumas method can be written as\n\n$$\n\\mathrm{C}_x \\mathrm{H}_y \\mathrm{~N}_z+\\left(2 x+\\frac{y}{2}\\right) \\mathrm{CuO}(\\mathrm{~s}) \\xrightarrow{}\n$$\n\n(organic\nCompound)\n\n$$\nx \\mathrm{CO}_2(g)+\\frac{y}{2} H_2 \\mathrm{O}(gold )+\\frac{z}{2} \\mathrm{~N}_2(g)+\\left(2 x+\\frac{y}{2}\\right) \\mathrm{Cu}(s)\n$$\n\nThe compound used in Dumas method is hexamethylene diamine. Its formula is $\\mathrm{C}_6 \\mathrm{H}_{16} \\mathrm{~N}_2$\n\n$$\n\\text { So, the equation can be written as, }\n$$\n\n$$\n\\mathrm{C}_6 \\mathrm{H}_{16} \\mathrm{~N}_2+20 \\mathrm{CuO} \\rightarrow\n$$\n\n$$\n6 \\mathrm{CO}_2+8 \\mathrm{H}_2 \\mathrm{O}+1 \\mathrm{~N}_2+20 \\mathrm{Cu}\n$$\n\n$$\n\\text { So, } 1 \\text { mole of } \\mathrm{C}_6 \\mathrm{H}_{16} \\mathrm{~N}_2 \\text { gives. } 1 \\text { mole of } \\mathrm{N}_2 \\text {. }\n$$\n\nGiven 10, moles of  $\\mathrm{C}_{6}\\mathrm{H}_{16} \\mathrm{~N}_2$ (hexamethylene diamine) gives 10 moles of $\\mathrm{N}_2$ gas.\n\nMoles of $\\mathrm{N}_2$ gas evolved $=10$ \n\nmol Mass can be calculated as, \\begin{aligned}\n&\\text { Moles }=\\frac{\\text { mass }}{\\text { molarmass }}\\\\\n&\\text { Moloumass of } \\mathrm{N}_2=28 \\mathrm{~g} / \\mathrm{mol}\n\\end{aligned}\n\nmass $=$ moles $\\times$ molar mass\n\n$$\n\\begin{aligned}\n&\\begin{aligned}\n& =10 \\text { mol } x 28 \\mathrm{~g} / \\mathrm{mol} \\\\\n& =280 \\mathrm{~g}\n\\end{aligned}\\\\\n&\\text { Answer: } 280 \\%\n\\end{aligned}\n$$"
+ },
+ {
+  "id": "lgo03g3a",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 15th April Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match **List I** with **List II**:\n\n.tg  {border-collapse:collapse;border-spacing:0;width:100%}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    List I - (Monomer)\n    List II - (Polymer)\n  \n\n  \n    (A) Tetrafluoroethene\n    (I) Orlon\n  \n  \n    (B) Acrylonitrile\n    (II) Natural rubber\n  \n  \n    (C) Caprolactam\n    (III) Teflon\n  \n  \n    (D) Isoprene\n    (IV) Nylon-6\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+   "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+   "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+   "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)"
+  ],
+  "answer": 0,
+  "solution": "The correct match between List I (Monomer) and List II (Polymer) is as follows:\n\n(A) Tetrafluoroethene → (III) Teflon\n\n(B) Acrylonitrile → (I) Orlon\n\n(C) Caprolactam → (IV) Nylon-6\n\n(D) Isoprene → (II) Natural rubber\n\nSo, the correct answer is:\n\nA-III, B-I, C-IV, D-II"
+ },
+ {
+  "id": "1lgp278cc",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 13th April Evening Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-baqh{text-align:center;vertical-align:top}\n.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    LIST I\n    \n    LIST II\n  \n\n  \n    A.\n    Weak intermolecular forces of attraction\n    I.\n    Hexamethylenediamine + adipic acid\n  \n  \n    B.\n    Hydrogen bonding\n    II.\n    $$\\mathrm{AlEt_3+TiCl_4}$$\n  \n  \n    C.\n    Heavily branched polymer\n    III.\n    2 - chloro - 1, 3 - butadiene\n  \n  \n    D.\n    High density polymer\n    IV.\n    Phenol + formaldehyde\n  \n\nChoose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": 0,
+  "solution": "(A) Weak Intermolecular Forces are present in polymer of 2-chloro, 1, 3-butadiene\n\n(B) Hydrogen Bonding is present in NYLON-66 which is a polymer of Hexamethylenediamine and adipic acid\n\n(C) Heavily branched polymer is Bakelite which is polymer of phenol and formaldehyde\n\n(D) High density polymer prepration requires $\\mathrm{AL}(\\mathrm{Et})_3$ and $\\mathrm{TiCl}_4$ as a catalyst (Ziegler Natta Catalyst)"
+ },
+ {
+  "id": "1lgq4dln7",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 13th April Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match the following\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-baqh{text-align:center;vertical-align:top}\n.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    Column A\n    \n    Column B\n  \n\n  \n    (a)\n    Nylon 6\n    (I)\n    Natural Rubber\n  \n  \n    (b)\n    Vulcanized Rubber\n    (II)\n    Cross Linked\n  \n  \n    (c)\n    cis-1, 4-polyisoprene\n    (III)\n    Caprolactam\n  \n  \n    (d)\n    Polychloroprene\n    (IV)\n    Neoprene\n  \n\nChoose the correct answer from options given below:",
+  "options": [
+   "$$\\mathrm{a} \\rightarrow \\mathrm{III}, \\mathrm{b} \\rightarrow \\mathrm{II}, \\mathrm{c} \\rightarrow \\mathrm{I}, \\mathrm{d} \\rightarrow \\mathrm{IV}$$",
+   "$$\\mathrm{a} \\rightarrow \\mathrm{II}, \\mathrm{b} \\rightarrow \\mathrm{III}, \\mathrm{c} \\rightarrow \\mathrm{IV}, \\mathrm{d} \\rightarrow \\mathrm{I}$$",
+   "$$\\mathrm{a} \\rightarrow \\mathrm{IV}, \\mathrm{b} \\rightarrow \\mathrm{III}, \\mathrm{c} \\rightarrow \\mathrm{I}, \\mathrm{d} \\rightarrow \\mathrm{II}$$",
+   "$$\\mathrm{a} \\rightarrow \\mathrm{III}, \\mathrm{b} \\rightarrow \\mathrm{IV}, \\mathrm{c} \\rightarrow \\mathrm{I}, \\mathrm{d} \\rightarrow \\mathrm{II}$$"
+  ],
+  "answer": 0,
+  "solution": "Nylon 6 is a synthetic polymer made from caprolactam, so it corresponds to Column A, option (c), which matches with Column B, option (I).\n\nVulcanized rubber is rubber that has been treated with sulfur or other additives to make it more durable, so it corresponds to Column A, option (b), which matches with Column B, option (II).\n\nCis-1,4-polyisoprene is a naturally occurring polymer found in natural rubber, so it corresponds to Column A, option (a), which matches with Column B, option (III).\n\nPolychloroprene is a synthetic polymer used to make neoprene, a type of synthetic rubber, so it corresponds to Column A, option (d), which matches with Column B, option (IV).\n\nTherefore, the correct matching is:\n\n$$\\mathrm{a} \\rightarrow \\mathrm{III}, \\mathrm{b} \\rightarrow \\mathrm{II}, \\mathrm{c} \\rightarrow \\mathrm{I}, \\mathrm{d} \\rightarrow \\mathrm{IV}$$\n\nOption A is the correct answer."
+ },
+ {
+  "id": "1lgrkw6du",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 12th April Morning Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    LIST I\n(Examples)\n    \n    LIST II\n(Type)\n  \n\n  \n    A.\n    2-chloro-1,3- butadiene\n    I.\n    Biodegradable polymer\n  \n  \n    B.\n    Nylon 2-nylon 6\n    II.\n    Synthetic Rubber\n  \n  \n    C.\n    Polyacrylonitrile\n    III.\n    Polyester\n  \n  \n    D.\n    Dacron\n    IV.\n    Addition Polymer\n  \n\nChoose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": 2,
+  "solution": "Let's look at each example in List I and try to identify its type:\n\nA. 2-chloro-1,3-butadiene: This is an example of a synthetic rubber, which is a type of polymer.\n\nB. Nylon 2-nylon 6: This is a type of nylon polymer, which is a type of polyester.\n\nC. Polyacrylonitrile: This is an example of a biodegradable polymer, which can be broken down by microorganisms.\n\nD. Dacron: This is an example of an addition polymer, which is a polymer formed by the addition of monomers.\n\nNow, let's look at the types in List II and match them with their corresponding examples:\n\nI. Biodegradable polymer: This matches with example C, which is Polyacrylonitrile.\n\nII. Synthetic Rubber: This matches with example A, which is 2-chloro-1,3-butadiene.\n\nIII. Polyester: This matches with example B, which is Nylon 2-nylon 6.\n\nIV. Addition polymer: This matches with example D, which is Dacron.\n\nTherefore, the correct matching of List I with List II is:\n\nA - II (Synthetic rubber)\n\nB - III (Polyester)\n\nC - I (Biodegradable polymer)\n\nD - IV (Addition polymer)\n\nHence, the correct answer is A-II, B-I, C-IV, D-III."
+ },
+ {
+  "id": "1lgsyobzp",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 11th April Evening Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Given below are two statements :\n\nStatement I : Ethene at 333 to $$343 \\mathrm{~K}$$ and $$6$$-$$7$$ atm pressure in the presence of $$\\mathrm{AlEt}_{3}$$ and $$\\mathrm{TiCl}_{4}$$ undergoes addition polymerization to give LDP.\n\nStatement II : Caprolactam at $$533$$-$$543 \\mathrm{~K}$$ in $$\\mathrm{H}_{2} \\mathrm{O}$$ through step growth polymerizes to give Nylon 6.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+  "options": [
+   "Both Statement I and Statement II are true",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true",
+   "Both Statement I and Statement II are false"
+  ],
+  "answer": 2,
+  "solution": "**Statement I is false.** Ethene (ethylene) under certain conditions (high pressure, high temperature) in the presence of catalysts does undergo addition polymerization, but it forms polyethylene, not LDP (Low-Density Polyethylene) specifically. The formation of low-density polyethylene (LDPE) vs high-density polyethylene (HDPE) depends on the specific conditions and catalysts used. The catalysts mentioned (AlEt_{3} and TiCl_{4}) are associated with the production of HDPE through the Ziegler-Natta process, not LDPE.\n\n**Statement II is true.** Caprolactam polymerizes to form Nylon 6 via a ring-opening polymerization mechanism, which is a type of step-growth polymerization. The process is often carried out at high temperatures, and water is a byproduct of the reaction, so the description in Statement II is accurate.\n\nTherefore, Option C (Statement I is false but Statement II is true) is the correct answer."
+ },
+ {
+  "id": "1lguz063i",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 11th April Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The polymer $$\\mathrm{X}$$ - consists of linear molecules and is closely packed. It is prepared in the presence of triethylaluminium and titanium tetrachloride under low pressure. The polymer $$\\mathrm{X}$$ is-",
+  "options": [
+   "High density polythene",
+   "Polytetrafluoroethane",
+   "Low density polythene",
+   "Polyacrylonitrile"
+  ],
+  "answer": 0,
+  "solution": "The polymer X described in the question is synthesized using triethylaluminium and titanium tetrachloride under low pressure. This is a clear indication that the Ziegler-Natta catalyst is used, which is typically employed in the synthesis of high-density polyethylene (HDPE).\n\nHigh-density polyethylene is made up of linear molecules that pack closely together, giving the material its high density. This is in contrast to low-density polyethylene (LDPE), which has a branched structure that prevents the chains from packing closely together.\n\nSo, the polymer X is :\n\nOption A: High-density polyethylene."
+ },
+ {
+  "id": "1lgvttobo",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 10th April Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Buna-S can be represented as:",
+  "options": [
+   "![](https://app-content.cdn.examgoal.net/image/1lgx3b208/00c44510-22d7-4f66-9d2b-0b8499c92141/e049f680-e3db-11ed-baaf-253646c1f54e/file-1lgx3b209.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1lgx3bd39/7704ec06-4e37-4dd7-a3b6-0198576925ce/e8d9e350-e3db-11ed-baaf-253646c1f54e/file-1lgx3bd3a.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1lgx3bmvx/c09f9a80-9fd5-4fed-8148-8ef460d83a6b/f06b24d0-e3db-11ed-baaf-253646c1f54e/file-1lgx3bmvy.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1lgx3bw05/bd395b96-163e-49a6-8d0d-95b481741844/f7761f50-e3db-11ed-baaf-253646c1f54e/file-1lgx3bw06.png)"
+  ],
+  "answer": 0,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/6y3zli1lixpntsd/2d7b499f-3249-439b-910f-6b4665353c13/bb0eccc0-0bcb-11ee-acbf-7f9d4e788425/file-6y3zli1lixpntse.png)"
+ },
+ {
+  "id": "1lgyhdhmk",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 10th April Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-baqh{text-align:center;vertical-align:top}\n.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    List I\nPolymer\n    \n    List II\nType/Class\n  \n\n  \n    (A)\n    Nylon-2-Nylon-6\n    (I)\n    Thermosetting polymer\n  \n  \n    (B)\n    Buna-N\n    (II)\n    Biodegradable polymer\n  \n  \n    (C)\n    Urea-formaldehyde resin\n    (III)\n    Synthetic rubber\n  \n  \n    (D)\n    Dacron\n    (IV)\n    Polyester\n  \n\nChoose the correct answer from the options given below:",
+  "options": [
+   "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)",
+   "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+   "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+   "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)"
+  ],
+  "answer": 2,
+  "solution": "- **Nylon-2-Nylon-6** is a biodegradable polymer. It is made from two monomers, hexamethylenediamine and adipic acid. The polymer is strong and durable, but it can also be broken down by bacteria and other microorganisms. This makes it a good choice for use in products that are designed to be biodegradable, such as food packaging and medical implants.\n\n- **Buna N** is a synthetic rubber. It is made from a mixture of 1,3-butadiene and acrylonitrile. The polymer is strong and flexible, and it is resistant to wear and tear. Buna N is used in a variety of applications, including tires, hoses, and belts.\n\n- **Urea-formaldehyde** is a thermosetting resin. It is made from a mixture of urea and formaldehyde. The polymer is hard and strong, and it is resistant to heat, water, and chemicals. Urea-formaldehyde is used in a variety of applications, including adhesives, coatings, and foams.\n\n- **Dacron** is a polyester. It is made from a mixture of terephthalic acid and ethylene glycol. The polymer is strong, durable, and lightweight. Dacron is used in a variety of applications, including clothing, fabrics, and bottles."
+ },
+ {
+  "id": "1lh27c4zz",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 6th April Morning Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Polymer used in orlon is :",
+  "options": [
+   "Polyethene",
+   "Polyacrylonitrile",
+   "Polycarbonate",
+   "Polyamide"
+  ],
+  "answer": 1,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/6y3zli1llm75dpr/0c4151c2-d806-42d5-bc45-48002ba2c9e1/5cbf23f0-40db-11ee-bd5e-2b8611743c66/file-6y3zli1llm75dps.png)"
+ },
+ {
+  "id": "1ldr3aqxm",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 30th January Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Caprolactam when heated at high temperature in presence of water, gives",
+  "options": [
+   "Dacron",
+   "Nylon 6",
+   "Teflon",
+   "Nylon 6,6"
+  ],
+  "answer": 1,
+  "solution": "Caprolactum $$\\buildrel \\Delta  \\over\n \\longrightarrow $$ Nylon $$-$$ 6\n\n![](https://app-content.cdn.examgoal.net/image/1lepyxnh0/cc84f27c-752d-4920-96e1-3069f57ba68e/dbb8fd40-b858-11ed-8195-4f3c56fa1eb5/file-1lepyxnh1.png)"
+ },
+ {
+  "id": "1ldsdegdx",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 29th January Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    List I\n    \n    List II\n  \n\n  \n    A.\n    Elastomeric polymer\n    I.\n    Urea formaldehyde resin\n  \n  \n    B.\n    Fibre Polymer\n    II.\n    Polystyrene\n  \n  \n    C.\n    Thermosetting Polymer\n    III.\n    Polyester\n  \n  \n    D.\n    Thermoplastic Polymer\n    IV.\n    Neoprene\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": 2,
+  "solution": ".tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    \n    \n    \n  \n\n  \n    A.\n    Elastomeric fibre\n    (IV)\n    Neoprene\n  \n  \n    B.\n    Fibre polymer\n    (III)\n    Polyester\n  \n  \n    C.\n    Thermosetting polymer\n    (I)\n    Urea Formaldehyde Resin\n  \n  \n    D.\n    Thermoplastic polymer\n    (II)\n    Polystyrene"
+ },
+ {
+  "id": "1ldu0ix5b",
+  "exam": "JEE MAIN",
+  "year": 2023,
+  "paper": "JEE Main 2023 (Online) 25th January Evening Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    List I (Name of polymer)\n    \n    List II (Uses)\n  \n\n  \n    A.\n    Glyptal\n    I.\n    Flexible pipes\n  \n  \n    B.\n    Neoprene\n    II.\n    Synthetic wool\n  \n  \n    C.\n    Acrilan\n    III.\n    Paints and Lacquers\n  \n  \n    D.\n    LDP\n    IV.\n    Gaskets\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": 3,
+  "solution": "(A) Glyptal - (III) Paints and Lacquers\n\n(B) Neoprene - (IV) Gaskets\n\n(C) Acrilan - (II) Synthetic wool\n\n(D) LDP - (I) Flexible pipes"
+ },
+ {
+  "id": "1l6rky5ms",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 29th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is NOT a natural polymer?",
+  "options": [
+   "Protein",
+   "Starch",
+   "Rubber",
+   "Rayon"
+  ],
+  "answer": 3,
+  "solution": "Starch, Protein, Rubber are natural polymer.\n\nRayon is a semi-synthetic fiber, made from natural sources of regenerated cellulose, such as wood and\nrelated agricultural products."
+ },
+ {
+  "id": "1l6nx1uxw",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 28th July Evening Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-fymr{border-color:inherit;font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    List - I (Polymer)\n    \n    List - II (Nature)\n  \n\n  \n    (A)\n    ![](https://app-content.cdn.examgoal.net/image/1l6s989oc/2fbf2682-781b-4983-85fd-7e38e2956f2e/f48663c0-1b38-11ed-91de-637bbeffe542/file-1l6s989od.png)\n    (I)\n    Thermosetting polymer\n  \n  \n    (B)\n    ![](https://app-content.cdn.examgoal.net/image/1l6s99dk2/6432163c-160d-4de0-89c7-0752ca6c968c/13550c20-1b39-11ed-91de-637bbeffe542/file-1l6s99dk3.png)\n    (II)\n    Fibers\n  \n  \n    (C)\n    ![](https://app-content.cdn.examgoal.net/image/1l6s9acux/6b870cef-4236-4f0b-a98f-774387509773/2e9a1890-1b39-11ed-91de-637bbeffe542/file-1l6s9acuy.png)\n    (III)\n    Elastomer\n  \n  \n    (D)\n    ![](https://app-content.cdn.examgoal.net/image/1l6s9avx1/9cb1dad9-2660-4dc5-8635-67559945f0d2/3d530450-1b39-11ed-91de-637bbeffe542/file-1l6s9avx2.png)\n    (IV)\n    Thermoplastic polymer\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "answer": 1,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l7vy1rcg/e0d47ad7-ab33-4be5-9d07-fc70fad85415/9510fb00-310c-11ed-9c98-ad39d53b642b/file-1l7vy1rch.png)"
+ },
+ {
+  "id": "1l6mdmsag",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 28th July Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Terylene polymer is obtained by condensation of :",
+  "options": [
+   "Ethane-1,2-diol and Benzene-1,3 dicarboxylic acid",
+   "Propane-1, 2-diol and Benzene-1, 4 dicarboxylic acid",
+   "Ethane-1,2-diol and Benzene-1, 4 dicarboxylic acid",
+   "Ethane-1,2-diol and Benzene-1, 2 dicarboxylic acid"
+  ],
+  "answer": 2,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l7oxb78z/e90c99af-1bba-4f8e-b25e-601bd5c91566/35f56c30-2d30-11ed-b144-5949e1cb6ba8/file-1l7oxb790.png)"
+ },
+ {
+  "id": "1l6kq9u25",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 27th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List - I with List - II.\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-1wig{font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    List - I\n(Polymer)\n    \n    List - II\n(Monomer)\n  \n\n  \n    (A)\n    Neoprene\n    (I)\n    Acrylonitrile\n  \n  \n    (B)\n    Teflon\n    (II)\n    Chloroprene\n  \n  \n    (C)\n    Acrilan\n    (III)\n    Tetrafluoroethene\n  \n  \n    (D)\n    Natural rubber\n    (IV)\n    Isoprene\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "$$(\\mathrm{A})-(\\mathrm{II}),(\\mathrm{B})-(\\mathrm{III}),(\\mathrm{C})-(\\mathrm{I}),(\\mathrm{D})-(\\mathrm{IV})$$",
+   "$$(\\mathrm{A})-(\\mathrm{II}),(\\mathrm{B})-(\\mathrm{I}),(\\mathrm{C})-(\\mathrm{III}),(\\mathrm{D})-(\\mathrm{IV})$$",
+   "$$(\\mathrm{A})-(\\mathrm{II}),(\\mathrm{B})-(\\mathrm{I}),(\\mathrm{C})-(\\mathrm{IV}),(\\mathrm{D})-(\\mathrm{III})$$",
+   "$$(\\mathrm{A})-(\\mathrm{I}),(\\mathrm{B})-(\\mathrm{II}),(\\mathrm{C})-(\\mathrm{III}),(\\mathrm{D})-(\\mathrm{IV})$$"
+  ],
+  "answer": 0,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l7oiygm9/8fedd130-941f-4d10-800e-b561c96d79f8/13de9820-2cf8-11ed-a627-29822045a51b/file-1l7oiygma.png)"
+ },
+ {
+  "id": "1l6jlzhn2",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 27th July Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II.\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    List I\n\nPolymers\n    \n    List II\n\nCommercial names\n  \n\n  \n    (A)\n    Phenol-formaldehyde resin\n    (I)\n    Glyptal\n  \n  \n    (B)\n    Copolymer of 1,3-butadiene and sterene\n    (II)\n    Novolac\n  \n  \n    (C)\n    Polyester of glycol and phthalic acid\n    (III)\n    Buna-S\n  \n  \n    (D)\n    Polyester of glycol and terephthalic acid\n    (IV)\n    Dacron\n  \n\nChoose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": 1,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l7nrr53g/eb9bc6fc-30e9-489c-957d-a6404714a6be/b1d12cc0-2c8d-11ed-a521-1f85f535c206/file-1l7nrr53h.png)\n\n![](https://app-content.cdn.examgoal.net/image/1l7nrrlg0/804cab98-3a5c-4a19-afcb-2288bdbd0522/be723500-2c8d-11ed-a521-1f85f535c206/file-1l7nrrlg1.png)\n\n![](https://app-content.cdn.examgoal.net/image/1l7nrrzsq/65fc7f34-80dd-4c59-8b7d-4fab3698f816/c988a5a0-2c8d-11ed-a521-1f85f535c206/file-1l7nrrzsr.png)\n\n![](https://app-content.cdn.examgoal.net/image/1l7nrsc48/f3e59e2a-eef4-4f49-b771-eb77aa6accc2/d30cdd80-2c8d-11ed-a521-1f85f535c206/file-1l7nrsc49.png)"
+ },
+ {
+  "id": "1l6i5ne6q",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 26th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Vulcanization of rubber is carried out by heating a mixture of",
+  "options": [
+   "isoprene and styrene",
+   "neoprene and sulphur",
+   "isoprene and sulphur",
+   "neoprene and styrene"
+  ],
+  "answer": 2,
+  "solution": "When a mixture of isoprene and sulphur is heated,\nisoprene gets polymerised to natural rubber and\nthen vulcanization of natural rubber with sulphur\ntakes place."
+ },
+ {
+  "id": "1l6f7cmkk",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 25th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List I with List II :\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    List I\n    \n    List II\n  \n\n  \n    (A)\n    Nylon 6, 6\n    (I)\n    Buckets\n  \n  \n    (B)\n    Low density polythene\n    (II)\n    Non-stick utensils\n  \n  \n    (C)\n    High density polythene\n    (III)\n    Bristles of brushes\n  \n  \n    (D)\n    Teflon\n    (IV)\n    Toys\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-I, D-III"
+  ],
+  "answer": 1,
+  "solution": "Nylon $$6,6 \\rightarrow$$ used in making bristles of brushes\n\n Low density polythene $$\\rightarrow$$ used in making Toys\n\n High density polythene $$\\rightarrow$$ used in making Buckets\n\n Teflon $$\\rightarrow$$ used in making non-stick utensils"
+ },
+ {
+  "id": "1l6e1p8ir",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 25th July Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Melamine polymer is formed by the condensation of:",
+  "options": [
+   "![](https://app-content.cdn.examgoal.net/image/1l6er6y32/33d5a91e-02ee-4cbb-8b71-fbc3539371e4/3afeb2e0-13cc-11ed-b12e-0be2f600acf7/file-1l6er6y33.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l6er7nx6/4b05706b-81e2-45dc-aa44-821999bd7f8e/4ef3f3a0-13cc-11ed-b12e-0be2f600acf7/file-1l6er7nx7.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l6er84dc/da42fbb4-5634-46a9-83d1-3a69c19e6461/5ba8d200-13cc-11ed-b12e-0be2f600acf7/file-1l6er84dd.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l6er8o5l/2df8722f-b255-4493-bbe2-a1dbc147ae1d/6af15390-13cc-11ed-b12e-0be2f600acf7/file-1l6er8o5m.png)"
+  ],
+  "answer": 0,
+  "solution": "Melamine polymer is formed by the condensation\npolymerization of melamine and formaldehyde.\n\n![](https://app-content.cdn.examgoal.net/image/1lc5nshyk/d8d17082-7816-4978-8b89-ccd77959b39f/2c4082c0-8595-11ed-a4e1-239777dab634/file-1lc5nshyl.png)"
+ },
+ {
+  "id": "1l5w6dzq2",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 30th June Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List - I with List - II.\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-1wig{font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    List-I\nPolymer\n    \n    List-II\nRepeat Unit\n  \n\n  \n    (a)\n    Acrilan\n    (i)\n    ![](https://app-content.cdn.examgoal.net/image/1l5wjtq9k/6ee38576-1e2a-4328-bc0f-05eb1a26874e/4fd79b80-09c9-11ed-aacd-cd06ee4162a1/file-1l5wjtq9l.png)\n  \n  \n    (b)\n    Neoprene\n    (ii)\n    ![](https://app-content.cdn.examgoal.net/image/1l5wjt2l9/bb2847ee-17eb-4098-a16d-ac5dc878dcc5/3d8de7e0-09c9-11ed-aacd-cd06ee4162a1/file-1l5wjt2la.png)\n  \n  \n    (c)\n    Polystyrene\n    (iii)\n    ![](https://app-content.cdn.examgoal.net/image/1l5wjs6h2/69001151-1c8d-4bb2-8caa-1c501072d047/24be9660-09c9-11ed-aacd-cd06ee4162a1/file-1l5wjs6h3.png)\n  \n  \n    (d)\n    Buna-N\n    (iv)\n    ![](https://app-content.cdn.examgoal.net/image/1l5wjrat6/3ffbf913-0bc2-46d8-8d96-33957c928ccc/0c48fda0-09c9-11ed-aacd-cd06ee4162a1/file-1l5wjrat7.png)\n  \n\nChoose the correct match from the options given below :",
+  "options": [
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+   "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)"
+  ],
+  "answer": 2,
+  "solution": "Neoprene Polymer has structure.\n\n![](https://app-content.cdn.examgoal.net/image/1l8juqm7p/c435e73b-8c73-4be7-a46f-624e1c19cac8/73663b40-3e32-11ed-8849-97e53a4fcf41/file-1l8juqm7q.png)\n\nPolystyrene have the structure ![](https://app-content.cdn.examgoal.net/image/1l8jurtar/e71e81aa-3fe2-43bc-8401-a9683480bcbe/94ae9630-3e32-11ed-94ed-0dbbaaa2b4f0/file-1l8jurtas.png)\n\nAcrilan have: ![](https://app-content.cdn.examgoal.net/image/1l8juu4tf/aeca97e1-a68c-49b2-85d0-830c0467d650/d532b330-3e32-11ed-94ed-0dbbaaa2b4f0/file-1l8juu4tg.png)\n\nBuna-N have :\n\n![](https://app-content.cdn.examgoal.net/image/1l8juv3x9/0e33eac1-2402-464a-8cec-4800ef2dd7aa/f05124d0-3e32-11ed-94ed-0dbbaaa2b4f0/file-1l8juv3xa.png)"
+ },
+ {
+  "id": "1l54yu147",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 29th June Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Given below are two statements : One is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A** : Dacron is an example of polyester polymer.\n\n**Reason R** : Dacron is made up of ethylene glycol and terephthalic acid monomers.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below.",
+  "options": [
+   "Both A and R are correct and R is the correct explanation of A.",
+   "Both A and R are correct but R is NOT the correct explanation of A.",
+   "A is correct but R is not correct.",
+   "A is not correct but R is correct."
+  ],
+  "answer": 0,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l97x048p/0c3fcb5b-cfd1-43b7-9342-58a4616153c8/1d73d690-4b6e-11ed-9399-cda4ba1d6994/file-1l97x048q.png)"
+ },
+ {
+  "id": "1l549paa8",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 29th June Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The polymer, which can be stretched and remains its original status on releasing the force is",
+  "options": [
+   "Bakelite.",
+   "Nylon 6, 6.",
+   "Buna-N.",
+   "Terylene."
+  ],
+  "answer": 2,
+  "solution": "Buna – N is synthetic rubber which can be\nstretched and retains its original status on releasing\nthe force."
+ },
+ {
+  "id": "1l55nog1e",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 28th June Evening Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Given below are two statements, one is Assertion (A) and other is Reason (R).\n\nAssertion (A) : Natural rubber is a linear polymer of isoprene called cis-polyisoprene with elastic properties.\n\nReason (R) : The cis-polyisoprene molecules consist of various chains held together by strong polar interactions with coiled structure.\n\nIn the light of the above statements, choose the correct one from the options given below :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "answer": 2,
+  "solution": "Natural rubber is linear polymer of isoprene (2-\nmethyl-1,3-butadiene) and is also called cis-1,4-\npolyisoprene. The cis-polyisoprene molecules\nconsists of various chains held together by weak\nVander Waal‟s interactions and has a coiled\nstructure."
+ },
+ {
+  "id": "1l56b7da8",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 28th June Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which one of the following is NOT a copolymer?",
+  "options": [
+   "Buna-S",
+   "Neoprene",
+   "PHBV",
+   "Butadiene-styrene"
+  ],
+  "answer": 1,
+  "solution": "A copolymer is a polymer that consists of two or more different types of monomers.\n\nHere are the options examined:\n\n- **Option A: Buna-S** - It's a copolymer of butadiene and styrene.\n\n- **Option B: Neoprene** - It is made from the polymerization of chloroprene, so it is a homopolymer, not a copolymer.\n\n- **Option C: PHBV** - Polyhydroxybutyrate-co-valerate (PHBV) is a copolymer consisting of Polyhydroxybutyrate (PHB) and Polyhydroxyvalerate (PHV).\n\n- **Option D: Butadiene-styrene** - This is another name for SBR, or styrene-butadiene rubber, and it's a copolymer of butadiene and styrene."
+ },
+ {
+  "id": "1l56y6k1k",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 27th June Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which is true about Buna-N?",
+  "options": [
+   "It is a linear polymer of 1, 3-butadiene.",
+   "It is obtained by copolymerization of 1, 3-butadiene and styrene.",
+   "It is obtained by copolymerization of 1, 3-butadiene and acrylonitrile.",
+   "The suffix N in Buna-N stands for its natural occurrence."
+  ],
+  "answer": 2,
+  "solution": "It is copolymerization of 1, 3-butadiene and acrylonitrile."
+ },
+ {
+  "id": "1l57si1mt",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 27th June Morning Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List - I with List - II\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-1wig{font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    List - I \n(Polymer)\n    \n    List - II\n(Used in)\n  \n\n  \n    (A)\n    Bakelite\n    (I)\n    Radio and television cabinets\n  \n  \n    (B)\n    Glyptal\n    (II)\n    Electrical switches\n  \n  \n    (C)\n    PVC\n    (III)\n    Paints and Lacquers\n  \n  \n    (D)\n    Polystyrene\n    (IV)\n    Water pipes\n  \n\nChoose the correct answer from the options given below :",
+  "options": [
+   "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+   "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+   "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+   "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)"
+  ],
+  "answer": 0,
+  "solution": ".tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-1wig{font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    List - I \n(Polymer)\n    \n    List - II\n(Used in)\n  \n\n  \n    (A)\n    Bakelite\n    (II)\n    Electrical switches\n  \n  \n    (B)\n    Glyptal\n    (III)\n    Paints and Lacqures\n  \n  \n    (C)\n    PVC\n    (IV)\n    Water pipes\n  \n  \n    (D)\n    Polystyrene\n    (I)\n    Radio and television Cabinets\n  \n\nTherefore, the correct option is (A)."
+ },
+ {
+  "id": "1l58e8t8z",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 26th June Morning Shift",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following sets are correct regarding polymer?\n\n(A) Copolymer : Buna-S\n\n(B) Condensation polymer : Nylon-6,6\n\n(C) Fibres : Nylon-6,6\n\n(D) Thermosetting polymer : Terylene\n\n(E) Homopolymer : Buna-N\n\nChoose the correct answer from given options below :",
+  "options": [
+   "(A), (B) and (C) are correct",
+   "(B), (C) and (D) are correct",
+   "(A), (C) and (E) are correct",
+   "(A), (B) and (D) are correct"
+  ],
+  "answer": 0,
+  "solution": "(A) Buna-S $\\quad-\\quad$ Copolymer\n\n(B) Nylon-6,6 $\\quad-\\quad$ Condensation polymer\n\n(C) Nylon-6,6 - Fibre\n\n(D) Terylene $\\quad-\\quad$ Thermoplastic\n\n(E) Buna-N $\\quad-\\quad$ Copolymer\n\n$$ \\therefore $$ A, B and C are correct."
+ },
+ {
+  "id": "1l5bdm9ky",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 24th June Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is not an example of a condensation polymer?",
+  "options": [
+   "Nylon 6,6",
+   "Dacron",
+   "Buna-N",
+   "Silicone"
+  ],
+  "answer": 2,
+  "solution": "Nylon 6,6 is a condensation polymer of hexamethylene diamine and adipic acid\n\nDacron is a condensation polymer of terephthalic acid and ethylene glycol.\n\nBuna- $\\mathrm{N}$ is an addition polymer of 1, 3-butadiene and acrylonitrile\n\nSilicone is a condensation polymer of dialkyl silanediol."
+ },
+ {
+  "id": "1l5c6v0eg",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 24th June Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is an example of polyester?",
+  "options": [
+   "Butadiene-styrene copolymer",
+   "Melamine polymer",
+   "Neoprene",
+   "Poly-$$\\beta$$-hydroxybutyrate-co-$$\\beta$$-hydroxyvalerate"
+  ],
+  "answer": 3,
+  "solution": "Polyesters are formed by condensation reaction between alcohols and carboxylic acid.\n\nPoly- $\\beta$-hydroxybutyrate-co- $\\beta$-hydroxy valerate (PHBV) is a polymer obtained by condensation reaction of 3-hydroxybutanoic acid with 3-hydroxypentanoic acid.\n\n![](https://app-content.cdn.examgoal.net/image/1l8jp7ozs/3c515eb7-f164-4c51-885f-bdd36275fdc8/d7870570-3e1c-11ed-9e32-d31ff3c07428/file-1l8jp7ozt.png)\n\nHence, PHBV is a polyester."
+ },
+ {
+  "id": "1l59rpb50",
+  "exam": "JEE MAIN",
+  "year": 2022,
+  "paper": "JEE Main 2022 (Online) 25th June Evening Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "numerical",
+  "marks": 4,
+  "neg": 1,
+  "question": "The Novolac polymer has mass of 963 g. The number of monomer units present in it are",
+  "options": [],
+  "answer": "9",
+  "solution": "Novolac is\n\n![](https://app-content.cdn.examgoal.net/image/1l9xp0php/41e1d148-d2b6-4d17-8d07-cf71e25f04a7/45b81bd0-599b-11ed-bd2e-23af43dbf0d2/file-1l9xp0phq.png)\n\nMolar mass of monomer is $107 \\mathrm{~g} / \\mathrm{mol}$\n\n$$\n\\mathrm{n}=\\frac{963}{107}=9\n$$\n\nThe number of monomer units present in it is 9."
+ },
+ {
+  "id": "l7hm5fm8",
+  "exam": "JEE ADVANCED",
+  "year": 2022,
+  "paper": "JEE Advanced 2022 Paper 2 Online",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 2,
+  "question": "Among the following, the correct statement(s) about polymers is(are)",
+  "options": [
+   "The polymerization of chloroprene gives natural rubber.",
+   "Teflon is prepared from tetrafluoroethene by heating it with persulphate catalyst at high pressures.",
+   "PVC are thermoplastic polymers.",
+   "Ethene at 350-570 K temperature and 1000-2000 atm pressure in the presence of a peroxide initiator yields high density polythene."
+  ],
+  "answer": 1,
+  "solution": "(A) Polymerization of chloroprene gives synthetic rubber.\n\n(B) Teflon is manufactured by heating tetrafluoroethene with a free radical or persulphate catalyst at hight pressure.\n\n(C) Polyvinyl chloride (PVC) is a thermoplastic polymer and used in making hand bags, vinyl flooring and water pipes.\n\n(D) Ethene at 350-570 K temperature and 1000-2000 atm pressure in the presence of a peroxide initiator yields low density polythene."
+ },
+ {
+  "id": "1ktn0labb",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 1st September Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Monomer units of Dacron polymer are :",
+  "options": [
+   "ethylene glycol and phthalic acid",
+   "ethylene glycol and terephthalic acid",
+   "glycerol and terephthalic acid",
+   "glycerol and phthalic acid"
+  ],
+  "answer": 1,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1kwlzwof9/87662fdb-adb2-49c0-82d3-a49bd4478fcc/a25c0d50-51cd-11ec-be54-a1f0ca310b48/file-1kwlzwofa.png)"
+ },
+ {
+  "id": "1ktjvz633",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 31st August Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which among the following is not a polyester?",
+  "options": [
+   "Novolac",
+   "PHBV",
+   "Dacron",
+   "Glyptal"
+  ],
+  "answer": 0,
+  "solution": "Novolac is a linear polymer of [Ph-Oh + HCHO].\n\nSo ester linkage not present.\n\nSo novolac is not a polyester."
+ },
+ {
+  "id": "1ktial1be",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 31st August Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Monomer of Novolac is :",
+  "options": [
+   "3-Hydroxybutanoic acid",
+   "phenol and melamine",
+   "o-Hydroxymethylphenol",
+   "1, 3-Butadiene and styrene"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/1kub5sd1f/aefb5043-ab3d-4509-9c3a-56dcd37f89cd/9333ae20-243f-11ec-947c-8b1b53eea778/file-1kub5sd1g.png)"
+ },
+ {
+  "id": "1ktb3yln3",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 26th August Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The polymer formed on heating Novolac with formaldehyde is :",
+  "options": [
+   "Bakelite",
+   "Polyester",
+   "Melamine",
+   "Nylon 6, 6"
+  ],
+  "answer": 0,
+  "solution": "Novolac + formaldehyde $$\\to$$ Bakelite"
+ },
+ {
+  "id": "1krx4v5by",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 25th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "A biodegradable polyamide can be made from :",
+  "options": [
+   "Glycine and isoprene",
+   "Hexamethylene diamine and adipic acid",
+   "Glycine and aminocaproic acid",
+   "Styrene and caproic acid"
+  ],
+  "answer": 2,
+  "solution": "A biodegradable polyamide nylon-2-Nylon-6 is made from glycine and amino caproic acid"
+ },
+ {
+  "id": "1krurl06m",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 25th July Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "![](https://imagex.cdn.examgoal.net/1krwgpa25/24ec0f88-c45e-40e1-91fd-07e15396c819/11650dd0-f492-11eb-9dc6-a7061d629865/file-1krwgpa26.jpg)\nis a repeating unit for :",
+  "options": [
+   "Novolac",
+   "Buna-N",
+   "Acrilan",
+   "Neoprene"
+  ],
+  "answer": 0,
+  "solution": "![](https://imagex.cdn.examgoal.net/1krwgq9pt/84dd4a23-e5b1-47f8-b055-f64e64b68688/2cf07210-f492-11eb-9dc6-a7061d629865/file-1krwgq9pu.png)"
+ },
+ {
+  "id": "1krt51lq7",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 22th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match List-I with List-II :\n\n![](https://imagex.cdn.examgoal.net/1krtqn0j2/3973acba-8b2b-46aa-8bf8-c7f4d688bd98/93c208e0-f312-11eb-9528-253c7892a47f/file-1krtqn0j3.jpg)\nChoose the correct answer from the options given below :",
+  "options": [
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+  ],
+  "answer": 1,
+  "solution": "![](https://imagex.cdn.examgoal.net/1kruuurgj/0c1d9988-0742-4cc8-b7ed-b8bcc51a77de/d863fd30-f3af-11eb-a605-b34dacb82f1b/file-1kruuurgk.jpeg)"
+ },
+ {
+  "id": "1krrira42",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 20th July Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Bakelite is a cross-linked polymer of formaldehyde and :",
+  "options": [
+   "PHBV",
+   "Buna-S",
+   "Novolac",
+   "Dacron"
+  ],
+  "answer": 2,
+  "solution": "Novolac (phenol formaldehyde Resin) $$\\to$$ Bakelite"
+ },
+ {
+  "id": "1krq5j8cu",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 20th July Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Orlon fibres are made up of :",
+  "options": [
+   "Polyacrylonitrile",
+   "Polyesters",
+   "Polyamide",
+   "Cellulose"
+  ],
+  "answer": 0,
+  "solution": "Orlon fibers are made up of Polyacrylonitrile.\n![](https://imagex.cdn.examgoal.net/1krvsis9o/49f2cada-3672-49c2-b22e-a1b9ae07f5ac/81b27dc0-f433-11eb-87b1-b93d199b54d9/file-1krvsis9p.png)"
+ },
+ {
+  "id": "P51W5qDE01xXE33Lf01kmitscfs",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 16th March Evening Shift",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following polymer is used in the manufacture of wood laminates?",
+  "options": [
+   "Melamine formaldehyde resin",
+   "Urea formaldehyde resin",
+   "cis-poly isoprene",
+   "Phenol and formaldehyde resin"
+  ],
+  "answer": 1,
+  "solution": "Urea-formaldehyde resin is used in wood laminates."
+ },
+ {
+  "id": "I4GLr1CJdSBGJ5alDr1kludpfpx",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 26th February Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The structure of Neoprene is :",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/1kluw2e86/8d8488ad-81bd-4136-aa96-a8f127f56edb/497f7260-7ceb-11eb-8f7b-79760a5d8011/file-1kluw2e87-275w.jpg)",
+   "![](https://imagex.cdn.examgoal.net/1kluw2mp4/804ed42a-047d-4161-9945-2a09c067b33a/500a8e80-7ceb-11eb-8f7b-79760a5d8011/file-1kluw2mp5-390w.jpg)",
+   "![](https://imagex.cdn.examgoal.net/1kluw2twj/69ddaf16-862b-41bf-8faf-38cb1a9192b4/559b9330-7ceb-11eb-8f7b-79760a5d8011/file-1kluw2twk-168w.jpg)",
+   "![](https://imagex.cdn.examgoal.net/1kluw31q3/352ab0ef-bcc0-4b6a-a239-ee24e01f40f1/5ba634b0-7ceb-11eb-8f7b-79760a5d8011/file-1kluw31q4-247w.jpg)"
+  ],
+  "answer": 0,
+  "solution": "Neoprene is a polymer of monomer\nchloroprene.\n![](https://imagex.cdn.examgoal.net/1kqtsx328/3f6a2e9f-bc9c-4bba-b55c-b46e90db9669/46af5c00-df4f-11eb-ae48-d91fd2a7280f/file-1kqtsx329.png)"
+ },
+ {
+  "id": "SoMqm4ToKUcx0J8LuX1klsbnov6",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 25th February Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which statement is correct?",
+  "options": [
+   "Buna-N is a natural polymer.",
+   "Synthesis of Buna-S needs nascent oxygen.",
+   "Buna-S is a synthetic and linear thermosetting polymer.",
+   "Neoprene is an addition copolymer used in plastic bucket manufacturing."
+  ],
+  "answer": 1,
+  "solution": "Buna-S is an elastomer\n\n Buna-N is a synthetic polymer\n\n Buna-S is polymerised by addition\npolymerisation method which needs\nradical initiator for chain propagation step.\nNascent oxygen can be used as an Radical\ninitiator.\n\nNeoprene is a synthetic rubber."
+ },
+ {
+  "id": "b9RT4YAVDThny2AXZx1klrtm24v",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 24th February Evening Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "In polymer Buna-S : 'S' stands for :",
+  "options": [
+   "Sulphur",
+   "Styrene",
+   "Strength",
+   "Sulphonation"
+  ],
+  "answer": 1,
+  "solution": "Buna-S is the co-polymer of but 1, 3-diene and styrene as follows.\n\n![](https://app-content.cdn.examgoal.net/image/1l3qsm016/864ef66c-2270-474c-a5e4-e9c50a43830a/886c00a0-df06-11ec-b17a-f1edf5965e5d/file-1l3qsm017.png)\n Styrene butadiene rubber is also called buna-S, in which ‘Bu’ stands for butadiene, ‘na’ stands for sodium and ‘S’ stands for styrene.\n\nSince, butadiene and styrene is one of the constituent monomer of given polymer."
+ },
+ {
+  "id": "mVNWmmA8w3jSuVLJMb1klrens2x",
+  "exam": "JEE MAIN",
+  "year": 2021,
+  "paper": "JEE Main 2021 (Online) 24th February Morning Shift",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Match **List I** with **List II**.\n\n.tg  {border-collapse:collapse;border-spacing:0;width:100%}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-1wig{font-weight:bold;text-align:left;vertical-align:top}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    List I \n(Monomer Unit)\n    List II\n(Polymer)\n  \n\n  \n    (a) Caprolactum\n    (i) Natural rubber\n  \n  \n    (b) 2-Chloro-1, 3-butadiene\n    (ii) Buna-N\n  \n  \n    (c) Isoprene\n    (iii) Nylon 6\n  \n  \n    (d) Acrylonitrile\n    (iv) Neoprene\n  \n\nChoose the correct answer from the options given below:",
+  "options": [
+   "(a) → (iv), (b) → (iii), (c) → (ii), (d) → (i)",
+   "(a) → (iii), (b) → (iv), (c) → (i), (d) → (ii)",
+   "(a) → (ii), (b) → (i), (c) → (iv), (d) → (iii)",
+   "(a) → (i), (b) → (ii), (c) → (iii), (d) → (iv)"
+  ],
+  "answer": 1,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1kxhcwt4r/8ef53847-3aec-4510-92a1-274be14257cf/c8ceb4b0-630c-11ec-877b-854219a26a55/file-1kxhcwt4s.png)\n![](https://app-content.cdn.examgoal.net/image/1kxhcxov3/8c7eb085-985c-40fc-992c-ebfb13b4ee4a/e15193e0-630c-11ec-ac8c-33f7ae20c5ac/file-1kxhcxov4.png)\n![](https://app-content.cdn.examgoal.net/image/1kxhcyt13/8132a8d0-ca96-4c5a-bdf7-78f31aa0fdd7/0058d870-630d-11ec-ac8c-33f7ae20c5ac/file-1kxhcyt14.png)\n![](https://app-content.cdn.examgoal.net/image/1kxhczsqs/1db0fa83-d1cd-440a-9e2b-d384878d70c6/1bef6040-630d-11ec-ac8c-33f7ae20c5ac/file-1kxhczsqt.png)"
+ },
+ {
+  "id": "4pxrTp0MvVuPb93jNJjgy2xukg0n52mw",
+  "exam": "JEE MAIN",
+  "year": 2020,
+  "paper": "JEE Main 2020 (Online) 6th September Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The correct match between Item - I and Item - II\nis :\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-baqh{text-align:center;vertical-align:top}\n\n  \n    **Item - I**\n    **Item - II**\n  \n\n  \n    (a) Natural rubber\n    (I) 1, 3-butadiene\n+ styrene\n  \n  \n    (b) Neoprene\n    (II) 1, 3-butadiene\n+ acrylonitrile\n  \n  \n    (c) Buna-N\n    (III) Chloroprene\n  \n  \n    (d) Buna-S\n    (IV) Isoprene",
+  "options": [
+   "(a) - (IV), (b) - (III), (c) - (II), (d) - (I)",
+   "(a) - (III), (b) - (IV), (c) - (I), (d) - (II)",
+   "(a) - (III), (b) - (IV), (c) - (II), (d) - (I)",
+   "(a) - (IV), (b) - (III), (c) - (I), (d) - (II)"
+  ],
+  "answer": 0,
+  "solution": "Natural rubber – Polymer of isoprene\n\nNeoprene – Polymer of chloroprene\n\nBuna N – Polymer of 1,3-Butadiene and\nacrylonitrile\n\nBuna S – Polymer of 1,3-Butadiene and\nstyrene"
+ },
+ {
+  "id": "RDgdTViEFKoqMHR4ZSjgy2xukfupb477",
+  "exam": "JEE MAIN",
+  "year": 2020,
+  "paper": "JEE Main 2020 (Online) 6th September Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Consider the Assertion and Reason given\nbelow.\n\nAssertion (A) : Ethene polymerized in the\npresence of Ziegler Natta Catalyst at high\ntemperature and pressure is used to make\nbuckets and dustbins.\n\nReason (R) : High density polymers are closely\npacked and are chemically inert.\n\nChoose the correct answer from the following:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the\ncorrect explanation of (A).",
+   "Both (A) and (R) are correct but (R) is not\nthe correct explanation of (A).",
+   "(A) is correct but (R) is wrong.",
+   "(A) and (R) both are wrong."
+  ],
+  "answer": 0,
+  "solution": "High density polyethene is hard and chemically\ninert thats why used to make buckets and\ndustbins."
+ },
+ {
+  "id": "3Uc01RPfHvBUTEYJ5Gjgy2xukfp2ocze",
+  "exam": "JEE MAIN",
+  "year": 2020,
+  "paper": "JEE Main 2020 (Online) 5th September Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which one of the following polymers is not obtained by condensation polymerisation?",
+  "options": [
+   "Bakelite",
+   "Nylon 6",
+   "Buna-N",
+   "Nylon 6, 6"
+  ],
+  "answer": 2,
+  "solution": "Buna-N : Obtained by addition polymerisation\n\nNylon 6, Bakelite, Nylon 6, 6 : Obtained by\ncondensation polymerisation."
+ },
+ {
+  "id": "B8frC15krJkPnwFBdf7k9k2k5lkxwrs",
+  "exam": "JEE MAIN",
+  "year": 2020,
+  "paper": "JEE Main 2020 (Online) 9th January Evening Slot",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which polymer has 'chiral' monomer(s) ?",
+  "options": [
+   "Nylon 6,6",
+   "Buna-N",
+   "PHBV",
+   "Neoprene"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/7kd4dk5smjksp/7dc0a738-b659-48fb-bce7-b43e3a829a98/04acff90-3ee9-11ea-b62d-51ccc5d4afb6/file-7kd4dk5smjksq-320w.jpg)"
+ },
+ {
+  "id": "W9iW02p231FVoeLQMR7k9k2k5hlu26t",
+  "exam": "JEE MAIN",
+  "year": 2020,
+  "paper": "JEE Main 2020 (Online) 8th January Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Preparation of Bakelite proceeds via reactions.",
+  "options": [
+   "Electrophilic substitution and dehydration",
+   "Condensation and elimination",
+   "Nucleophilic addition and dehydration",
+   "Electrophilic addition and dehydration"
+  ],
+  "answer": 0,
+  "solution": "Formation of Bakelite follows electrophillic substitution of phenol and formaldehyde followed by\ndehydration."
+ },
+ {
+  "id": "LvJgYMAUKkGOF5zBiD3rsa0w2w9jx8xqv63",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 12th April Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The correct name of the following polymer is :\n![](https://imagex.cdn.examgoal.net/3rsa0w2w9jxdx14t4/6dbe4998-7abc-485d-b901-235511e3e5d0/8b68a180-9870-11e9-86c1-73f7f991b766/file-3rsa0w2w9jxdx14t5.png)",
+  "options": [
+   "Polytert-butylene",
+   "Polyisobutane",
+   "Polyisobutylene",
+   "Polyisoprene"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/3rsa0w2w9jxdxy34m/0cddfcdd-c542-4d8a-89ff-e4f77c9ed69c/1fcfef60-9874-11e9-86c1-73f7f991b766/file-3rsa0w2w9jxdxy34n.png)"
+ },
+ {
+  "id": "dWsN3Ze14gktg3rXT63rsa0w2w9jx4r5vl5",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 12th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is a thermosetting polymer?",
+  "options": [
+   "Buna-N",
+   "PVC",
+   "NyIon6",
+   "Bakelite"
+  ],
+  "answer": 3,
+  "solution": "Bakelite is an example of thermosetting\npolymer.\n\nWhen thermosetting\npolymer once heated they change their shape which cannot be brought back to their initial shape."
+ },
+ {
+  "id": "w0uRUdnIaxuWxq6IIu3rsa0w2w9jx0wn5ui",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 10th April Evening Slot",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The correct match between Item-I and Item-II is : \n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}\n.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}\n.tg .tg-s6z2{text-align:center}\n.tg .tg-baqh{text-align:center;vertical-align:top}\n.tg .tg-s268{text-align:left}\n.tg .tg-0lax{text-align:left;vertical-align:top}\n\n  \n    \n    Item - I\n    \n    Item - II\n  \n  \n    (a)\n    High density polythene\n    (I)\n    Peroxide catalyst\n  \n  \n    (b)\n    Polyacrylonitrile\n    (II)\n    Condensation at high\ntemperature & pressure\n  \n  \n    (c)\n    Novolac\n    (III)\n    Ziegler-Natta Catalyst\n  \n  \n    (d)\n    Nylon 6\n    (IV)\n    Acid or base catalyst",
+  "options": [
+   "(a) $$ \\to $$ (IV), (b) $$ \\to $$ (II), (c) $$ \\to $$ (I), (d) $$ \\to $$ (III)",
+   "(a) $$ \\to $$ (III), (b) $$ \\to $$ (I), (c) $$ \\to $$ (IV), (d) $$ \\to $$ (II)",
+   "(a) $$ \\to $$ (II), (b) $$ \\to $$ (IV), (c) $$ \\to $$ (I), (d) $$ \\to $$ (III)",
+   "(a) $$ \\to $$ (III), (b) $$ \\to $$ (I), (c) $$ \\to $$ (II), (d) $$ \\to $$ (IV)"
+  ],
+  "answer": 1,
+  "solution": "High density polythene is obtained by using\nZiegler-Natta Catalyst.\n\nPolyacrylonitrile is obtained by acrylonitrile using peroxide catalyst.\n\nNovalac is obtained by acid\nor base catalyzed polymerization of phenol.\n\nNylon–6 is condensation polymer which is made at higher temperature and pressure."
+ },
+ {
+  "id": "kwwaCPcbNad8FyurI03rsa0w2w9jwwerfzj",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 10th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is a condensation polymer?",
+  "options": [
+   "Neoprene",
+   "Buna-S",
+   "Nylon 6, 6",
+   "Teflon"
+  ],
+  "answer": 2,
+  "solution": "Nylon 6, 6 is obtained by condensation\npolymerisation of hexamethylenediamine and\nadipic acid."
+ },
+ {
+  "id": "aNkWGXORkOhBbtm2GPJ9x",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 9th April Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following compounds is a\nconstituent of the polymer\n![](https://imagex.cdn.examgoal.net/jf76htyjzrofh0b/bf4baf8d-8435-4233-8f4e-c5036ad79d96/4fd91ab0-c79a-11e9-8a74-7f4f47aa0c85/file-jf76htyjzrofh0c-500w.jpg)",
+  "options": [
+   "N-Methyl urea",
+   "Ammonia",
+   "Formaldehyde",
+   "Methylamine"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/jf76htyjzrpt0di/5c4caf17-9015-4494-8c05-ff55c67100e1/b174cc60-c79f-11e9-8a74-7f4f47aa0c85/file-jf76htyjzrpt0dj-1580w.jpg)"
+ },
+ {
+  "id": "qIJ9ZjI7F6Z8xGU4JTnIv",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 8th April Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The structure of Nylon-6 is :",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/18hoxe66ijwcstq19/a43ac297-9e9a-436f-b020-c3375c42e5b7/18c98bd0-8407-11e9-8081-1d558b7f1d26/file-18hoxe66ijwcstq1a.png)",
+   "![](https://imagex.cdn.examgoal.net/18hoxe66ijwcsu9ii/fa4fe1b9-6b92-43d0-b274-95a8672c26ff/27d5a0a0-8407-11e9-8081-1d558b7f1d26/file-18hoxe66ijwcsu9ij.png)",
+   "![](https://imagex.cdn.examgoal.net/18hoxe66ijwcsurft/e299ff9f-a3f3-4762-a8b5-c341053fcc72/35ae6590-8407-11e9-8081-1d558b7f1d26/file-18hoxe66ijwcsurfu.png)",
+   "![](https://imagex.cdn.examgoal.net/18hoxe66ijwcsv6ey/f90083e5-53df-4a63-be72-4dccf52a2c9a/413ff9a0-8407-11e9-8081-1d558b7f1d26/file-18hoxe66ijwcsv6ez.png)"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/7km5fk0ahn7pm/6d035f5b-5aa4-4dcd-b051-e57e157b1b14/ab9302a0-d1f2-11e9-acf6-6d09a288f7f2/file-7km5fk0ahn7pn-500w.jpg)"
+ },
+ {
+  "id": "xz5XA6Uy8Yx5c65wuEqWB",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 12th January Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The two monomers for the synthesis of Nylon 6, 6 are",
+  "options": [
+   "HOOC(CH_{2})_{6}COOH, H_{2}N(CH_{2})_{4}NH_{2}",
+   "HOOC(CH_{2})_{4}COOH, H_{2}N(CH_{2})_{6}NH_{2}",
+   "HOOC(CH_{2})_{4}COOH, H_{2}N(CH_{2})_{4}NH_{2}",
+   "HOOC(CH_{2})_{6}COOH, H_{2}N(CH_{2})_{6}NH_{2}"
+  ],
+  "answer": 1,
+  "solution": "Nylon $$-$$6, 6 is an amide polymer.\n\nAmide polymer is created using the monomer of amine and acid.\n\nNylon $$-$$ 6, 6 is created using 6 carbon amine and 6 carbon acid. \n\nSo, the amine is,\n\n      H_{2}N $$-$$ (CH_{2})_{6} $$-$$ NH_{2}\n\nand the acid is,\n\n      HOOC(CH_{2}_{})_{4}COOH"
+ },
+ {
+  "id": "NmD6Lln5x3n1f3ojnrtoJ",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 12th January Morning Slot",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Poly $$\\beta $$ –hydroxybutyrate-co-$$\\beta $$-hydroxyvalerate (PHBV) is a copolymer of",
+  "options": [
+   "2-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+   "3-hydroxybutanoic acid and 2-hydroxypentanoic acid",
+   "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+   "3-hydroxybutanoic acid and 4-hydroxypentanoic acid"
+  ],
+  "answer": 2,
+  "solution": "PHBV is obtained by copolymerization of 3-Hydroxybutanioic acid and 3-Hydroxypentanoic\nacid."
+ },
+ {
+  "id": "5388TayMCc5WShfkatV3j",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 11th January Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The homopolymer formed from 4-hydroxy-butanoic acid is :",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/31hbAX77vmh0mO9iK/mRr0VLmgriMM0eGbLnfiz3KMSQ5fo/3GwLJhPdtFX3Zim04JdvQk/image.png)",
+   "![](https://imagex.cdn.examgoal.net/sS7fYOaBRyNoI3moY/c3neQUVVvslW38pO8h3bmdhYOFncr/hnx5KQOmfki41V2hFWXBrr/image.png)",
+   "![](https://imagex.cdn.examgoal.net/ihGge4YRZAJQ3e1lg/bhk1Qa3pUJcisHVORA8ai3fqdyp1F/x2Poty2Dq6d2LyVs5S4EZQ/image.png)",
+   "![](https://imagex.cdn.examgoal.net/UK4zo3tGsNHqIZuez/09866DgULYjPJVtF7CVdGZ2sDPi74/nQnl6LSNtM6sHNpFJZCBP2/image.png)"
+  ],
+  "answer": 2,
+  "solution": "![](https://imagex.cdn.examgoal.net/1da9i2ynkeccs89h/2f8f8780-d42b-4404-ac42-c7a0f897025c/42010050-e824-11ea-b796-4745b429ed6f/file-1da9i2ynkeccs89i-1040w.jpg)"
+ },
+ {
+  "id": "eYAroKHt6FfFsKStvJk5k",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 11th January Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The polymer obtained from the following reaction is : \n\n![](https://imagex.cdn.examgoal.net/dAEvfgRcJ8AeTTj9h/2cSkmiwdCqX6dAvA0moFvkVlCksH0/lYJp28uTxaScf79BM2Mun4/image.png)",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/3Y7alCsgI5g2DskBG/40hjGBmVaONNqKQtE7gk2CGWpEoTs/wA1Zdsgedyg7XFxvtymetG/image.png)",
+   "![](https://imagex.cdn.examgoal.net/uzNPVejbgFZIOK2NY/5UEBbqNEgMIEeen3mHtFtWy1WjuZo/nobdZi8Vmi3ZUCpGM5juKc/image.png)",
+   "![](https://imagex.cdn.examgoal.net/U6WaOt1J93TNOP8D2/j1fVWEI5Mk9tWrAqOJnA5geYdUFwn/gtWawkellotITKFydhZvOm/image.png)",
+   "![](https://imagex.cdn.examgoal.net/iHFx7Bf4TuyvXYoaB/6MgEQwO8Qe2oZlk2Zyyclyq3PO5A7/669B87Gr9E5lfpYOeHtZ4o/image.png)"
+  ],
+  "answer": 3,
+  "solution": "![](https://imagex.cdn.examgoal.net/1da9i2ynke044ve7/60a1967b-4a37-4f50-96f6-32f6e702b283/07a067f0-e169-11ea-b796-4745b429ed6f/file-1da9i2ynke044ve8-1580w.jpg)"
+ },
+ {
+  "id": "CCu7Lz2ZPgiZBrWE3984l",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 10th January Evening Slot",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The major product of the following reaction is \n\n![](https://imagex.cdn.examgoal.net/nTEAzrWw7KjNhB99l/bte8k7MBoKZskaf15jnwbbH16QjVv/Sd2kQEUwHJZSwqBKCr2a9S/image.png)",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/AqfOmB1Kd0hXpXqIc/1rdyKAxVfpJXJnmQcgVT0jtBaA5Gq/EbwnBNOWvLQmAkkfpNvtfM/image.png)",
+   "![](https://imagex.cdn.examgoal.net/UzoKOrbrefTOfPCMu/ryVEDCURyMhItVyiBV3SCd34dGISl/6DFArRjM01PAYXunA9WfBX/image.png)",
+   "![](https://imagex.cdn.examgoal.net/NOkWYWweCUmpFpWrp/XTmTh2hxEBpX4avYNyEWij4xOdkrk/UyWVErFI0cj3C5xGrPpnoi/image.png)",
+   "![](https://imagex.cdn.examgoal.net/8tWfycnqLjtfdLYDu/O5tZ8kFhplHa1t0B9wLc9Vm7ZRPPm/scWLKBo3vewmwsv90aOj70/image.png)"
+  ],
+  "answer": 3,
+  "solution": "![](https://imagex.cdn.examgoal.net/1da9i2ynkdlbo6ki/32df8d1f-818e-4b57-89d2-7e0b682a788f/becbd930-d946-11ea-b796-4745b429ed6f/file-1da9i2ynkdlbo6kj-1580w.jpg)"
+ },
+ {
+  "id": "a4Ho9K9YLjgEdhgojkBGq",
+  "exam": "JEE MAIN",
+  "year": 2019,
+  "paper": "JEE Main 2019 (Online) 9th January Morning Slot",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Major product of the following reaction is : \n\n![](https://app-content.cdn.examgoal.net/image/1l8mhmvoh/b38ec583-8686-4b26-b739-9ce5668c2d3e/8ebeb510-3fa5-11ed-835d-8b6c97a43374/file-1l8mhmvoi.png)",
+  "options": [
+   "![](https://app-content.cdn.examgoal.net/image/1l8mhpqdc/53bfe272-ca42-486a-91da-a10e6ccfedf8/de122c00-3fa5-11ed-835d-8b6c97a43374/file-1l8mhpqdd.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l8mhpeve/5b9406be-8381-433f-a819-d1e2e825b6ee/d5304ea0-3fa5-11ed-835d-8b6c97a43374/file-1l8mhpevf.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l8mhoyxm/1183ee9b-33f7-49b6-8be7-c38aef475fa0/c8e073a0-3fa5-11ed-835d-8b6c97a43374/file-1l8mhoyxn.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l8mhomof/f92658e5-6e1d-4925-8660-d35d02b54a1f/bf68e5f0-3fa5-11ed-835d-8b6c97a43374/file-1l8mhomog.png)"
+  ],
+  "answer": 3,
+  "solution": "![](https://app-content.cdn.examgoal.net/image/1l8mhqql8/bf1aa096-4239-44f6-91ee-718763830023/fa0ca5c0-3fa5-11ed-835d-8b6c97a43374/file-1l8mhqql9.png)"
+ },
+ {
+  "id": "DcQ8PecVT3th0hlyc41kjlhjy13",
+  "exam": "JEE ADVANCED",
+  "year": 2019,
+  "paper": "JEE Advanced 2019 Paper 2 Offline",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Choose the correct option(s) from the following.",
+  "options": [
+   "Teflon is prepared by heating tetrafluoroethene in presence of a persulphate catalyst at high pressure.",
+   "Natural rubber is polyisoprene containing trans alkene units",
+   "Cellulose has only $$\\alpha $$-D-glucose units that are joined by glycosidic linkages",
+   "Nylon-6 has amide linkages"
+  ],
+  "answer": 0,
+  "solution": "(a) Teflon is prepared by heating tetrafluoroethene in presence of persulphate catalyst at higher pressure.\n\n ![](https://app-content.cdn.examgoal.net/image/1kwtg4hme/f1aadf69-90f5-4431-abaa-46b31e76c812/8a30b650-55e6-11ec-a3c6-4d00c9fd0779/file-1kwtg4hmf.png) \nThus, option (a) is correct.\n\n(b) Natural rubber is a linear polymer of isoprene (2-methyl-1,3-butadiene) also known as\ncis-1,4-polyisoprene.\n\n ![](https://app-content.cdn.examgoal.net/image/1kwtganlm/693da3c1-d3d6-44ca-93ef-7fee2acdff35/35a9f5a0-55e7-11ec-a3c6-4d00c9fd0779/file-1kwtganln.png) \nThus, option (b) is incorrect.\n\n(c) Cellulose has only $$\\beta $$-D-glucose units that are joined together by glycosidic linkages as shown in the following structure :\n\n ![](https://app-content.cdn.examgoal.net/image/1kwtgeadh/09a63035-3c82-4558-a9b6-4f9a54b626e3/9aaf0350-55e7-11ec-a3c6-4d00c9fd0779/file-1kwtgeadi.png) \nThus, option (c) is incorrect.\n\n(d) Nylon-6 has amide linkages.\n\n ![](https://app-content.cdn.examgoal.net/image/1kwtghd74/a1eed937-9bf5-45c3-af63-3e74a86739e2/f04ae810-55e7-11ec-a3c6-4d00c9fd0779/file-1kwtghd75.png) \nThus, option (d) is correct."
+ },
+ {
+  "id": "FOHd2K8fzioZHEExWmxdW",
+  "exam": "JEE MAIN",
+  "year": 2018,
+  "paper": "JEE Main 2018 (Online) 15th April Evening Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following statements is **not** true ?",
+  "options": [
+   "Step growth polymerisation requires a bifunctional monomer.",
+   "Nylon 6 is an example of step-growth polymerisation.",
+   "Chain growth polymerisation includes both homopolymerisation and copylymerisation.",
+   "Chain growth polymerisation involves homopolymerisation only."
+  ],
+  "answer": 3,
+  "solution": "Chain growth polymerisation is an addition polymerisation which involves homopolymerisation and copolymerisation both."
+ },
+ {
+  "id": "Zqf5Ila71oIS7x4gEtR4M",
+  "exam": "JEE MAIN",
+  "year": 2018,
+  "paper": "JEE Main 2018 (Online) 15th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The copolymer formed by addition polymerization of styrene and acrylonitrile in the presence of peroxide is :",
+  "options": [
+   "![](https://app-content.cdn.examgoal.net/image/1l7u8ivel/a141dae9-7162-4113-9798-a4981a00cb93/faf342d0-301b-11ed-ab58-4f43f7f8c851/file-1l7u8ivem.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l7u8jtpk/62dcc4b5-4330-4a64-8aea-f1c69a6f0e3b/15732a80-301c-11ed-ab58-4f43f7f8c851/file-1l7u8jtpl.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l7u8kazx/156aaefc-ce9e-4c2c-8215-e726bee06067/22cde5d0-301c-11ed-ab58-4f43f7f8c851/file-1l7u8kazy.png)",
+   "![](https://app-content.cdn.examgoal.net/image/1l7u8kuqi/3b4ab5b6-233c-40f3-bf3a-63660911b953/320d3fa0-301c-11ed-ab58-4f43f7f8c851/file-1l7u8kuqj.png)"
+  ],
+  "answer": 3,
+  "solution": "Polymerisation of styrene with acrylonitrile  occurs in presence of peroxide.\n\n![](https://imagex.cdn.examgoal.net/1qpqahkk8bekryp/8e53f574-64c1-4ba6-a90f-d31a57e0d363/3015c720-70d5-11ea-aedc-f1c8d8e0194b/file-1qpqahkk8bekryq-500w.png)"
+ },
+ {
+  "id": "nJGP5xn77QHwf97DVBTur",
+  "exam": "JEE MAIN",
+  "year": 2017,
+  "paper": "JEE Main 2017 (Online) 9th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is a biodegradable polymer ?",
+  "options": [
+   "![](https://imagex.cdn.examgoal.net/9GYwX1x7vKK8kfTgF/qxjKYWEAxT3cYcY0nAfPPiAGVjQsD/TCGjHBv4KfZLvLqAy5S625/image.png)",
+   "![](https://imagex.cdn.examgoal.net/NwuuqmysZgbQQId06/5NyJr3KlankbyQTVAjqpjbqgBswEH/RFTOkFxDE2DlxAfqCxenSa/image.png)",
+   "![](https://imagex.cdn.examgoal.net/Uq00NtJlAdyitK6od/FPt7wME26hVHtNkCKnxBoVaYiu0VM/ftl5g0iU7vPPU3x7guXM9u/image.png)",
+   "![](https://imagex.cdn.examgoal.net/S3GAdvHKRoTXfvd9T/ddrPJtCQHN886bahtdt3FvhLNhWcA/Z5q4BoHOwBGw2KgQtVrg1u/image.png)"
+  ],
+  "answer": 0,
+  "solution": "![](https://imagex.cdn.examgoal.net/9GYwX1x7vKK8kfTgF/qxjKYWEAxT3cYcY0nAfPPiAGVjQsD/TCGjHBv4KfZLvLqAy5S625/image.png)\n                         Nylon-2-nylon-6\n\nIt is a polymer of glycine and aminocaproic acid and is a biodegradable polymer."
+ },
+ {
+  "id": "9jSxvfgu9skxsFOV",
+  "exam": "JEE MAIN",
+  "year": 2017,
+  "paper": "JEE Main 2017 (Offline)",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The formation of which of the following polymers involves hydrolysis reaction?",
+  "options": [
+   "Bakelite",
+   "Nylon 6, 6",
+   "Terylene",
+   "Nylon 6"
+  ],
+  "answer": 3,
+  "solution": "Formation of nylon-6 involves hydrolysis of caprolactum, (its monomer) in initial state.\n\n![](https://imagex.cdn.examgoal.net/7kejek2vnou7w/910bc032-c5d8-42ee-9e0a-2851d1d7aeb4/33f0c3c0-052f-11ea-a7bc-b7b08ce8d541/file-7kejek2vnou7x-320w.jpg)"
+ },
+ {
+  "id": "EvOftvbUZrCOCLi0E1JLf",
+  "exam": "JEE MAIN",
+  "year": 2016,
+  "paper": "JEE Main 2016 (Online) 10th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following polymers is synthesized using a free radical\npolymerization technique ?",
+  "options": [
+   "Teflon",
+   "Terylene",
+   "Melamine polymer",
+   "Nylon 6, 6"
+  ],
+  "answer": 0,
+  "solution": "Terylene, Melamine and Nylon-6, 6 are condensation polymers. Teflon is an addition polymer which is formed by free radical polymerization of its monomer, (CF_{2} = CF_{2})."
+ },
+ {
+  "id": "R4DHlOg4ZAVTTAw644EHm",
+  "exam": "JEE MAIN",
+  "year": 2016,
+  "paper": "JEE Main 2016 (Online) 9th April Morning Slot",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "**Assertion : ** \n\nRayon is a semisynthetic polymer whose properties are better than natural cotton.\n\n**Reason :**\n\nMechanical and aesthetic properties of cellulose can be improved by acetylation.",
+  "options": [
+   "Both assertion and reason are correct, and the reason is the correct explanation for the assertion.",
+   "Both assertion and reason are correct, but the reason is not the correct explanation for the assertion.",
+   "Assertion is incorrect statement, but the reason is correct.",
+   "Both assertion and reason are incorrect."
+  ],
+  "answer": 1,
+  "solution": "The strength of cellulose is improved by acetylation to form rayon, a semisynthetic polymer which is better than natural cotton."
+ },
+ {
+  "id": "l6bdUCEYmVkKcIs2",
+  "exam": "JEE MAIN",
+  "year": 2016,
+  "paper": "JEE Main 2016 (Offline)",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following statements about low density polythene is **FALSE** ?",
+  "options": [
+   "Its synthesis requires high pressure.",
+   "It is a poor conductor of electricity.",
+   "Its synthesis requires dioxygen or a peroxide initiator as a catalyst.",
+   "It is used in the manufacture of buckets, dust-bins etc."
+  ],
+  "answer": 3,
+  "solution": "High density polythene is used in the manufacture of housewares like buckets, dustbins, bottles, pipes etc.  Low density polythene is used for insulating electric wires and in the manufacture of flexible pipes, toys. coats, bottles etc."
+ },
+ {
+  "id": "1l0bvdcf5",
+  "exam": "JEE ADVANCED",
+  "year": 2016,
+  "paper": "JEE Advanced 2016 Paper 1 Offline",
+  "difficulty": "medium",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 3,
+  "neg": 1,
+  "question": "On complete hydrogenation, natural rubber produces",
+  "options": [
+   "ethylene-propylene copolymer.",
+   "vulcanized rubber.",
+   "polypropylene.",
+   "polybutylene."
+  ],
+  "answer": 0,
+  "solution": "Hydrogenation of natural rubber leads to formation of ethylene-propylene copolymer.\n\n![](https://app-content.cdn.examgoal.net/image/1l0ihodid/3e18baa4-d805-4ad0-9e88-b1192924b3e1/dab2d950-9f10-11ec-897e-63b8cb8552c1/file-1l0ihodie.png)"
+ },
+ {
+  "id": "amiGoRZdojHHmnxp",
+  "exam": "JEE MAIN",
+  "year": 2015,
+  "paper": "JEE Main 2015 (Offline)",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which polymer is used in the manufacture of paints and lacquers?",
+  "options": [
+   "Glyptal",
+   "Polypropene",
+   "Poly vinyl chloride",
+   "Bakelite"
+  ],
+  "answer": 0,
+  "solution": "Glyptal is used in the manufacture of paints and lacquers."
+ },
+ {
+  "id": "1l0w0pb9y",
+  "exam": "JEE ADVANCED",
+  "year": 2015,
+  "paper": "JEE Advanced 2015 Paper 2 Offline",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 2,
+  "question": "Under hydrolytic conditions, the compounds used for preparation of linear polymer and for chain termination, respectively, are",
+  "options": [
+   "CH_{3}SiCl_{3} and Si(CH_{3})_{4}.",
+   "(CH_{3})_{2}SiCl_{2} and (CH_{3})_{3}SiCl.",
+   "(CH_{3})_{2}SiCl_{2} and CH_{3}SiCl_{3}.",
+   "SiCl_{4} and (CH_{3})_{3}SiCl."
+  ],
+  "answer": 1,
+  "solution": "The reaction involved in the preparation of liner polymer is\n\n![](https://app-content.cdn.examgoal.net/image/1l0w7s8oy/fe31c3b9-f5fd-4f72-adf7-ed3e42a29a7b/2403ae20-a69d-11ec-8b67-4d9118e5b0bb/file-1l0w7s8oz.png)"
+ },
+ {
+  "id": "TkSb5tPYSS5MarRm",
+  "exam": "JEE MAIN",
+  "year": 2014,
+  "paper": "JEE Main 2014 (Offline)",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which one is classified as a condensation polymer?",
+  "options": [
+   "Teflon",
+   "Acrylonitrile",
+   "Dacron",
+   "Neoprene"
+  ],
+  "answer": 2,
+  "solution": "Except Dacron all are additive polymers. Terephthalic acid condenses with ethylene glycol to give Dacron.\n\n![](https://imagex.cdn.examgoal.net/gjpti7suEtcwwxJas/W0VMzKHR5nMrU3KevgKwH081MwFy1/84QAawqYyleF2KAejULlm5/image.png)"
+ },
+ {
+  "id": "WP3xzSnO7nC81kA7",
+  "exam": "JEE MAIN",
+  "year": 2012,
+  "paper": "AIEEE 2012",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The species which can best serve as an initiator for the cationic polymerization is :",
+  "options": [
+   "LiAlH_{4}",
+   "HNO_{3}",
+   "AlCl_{3}",
+   "BuLi"
+  ],
+  "answer": 2,
+  "solution": "Lewis acids are the most common compounds used for initiation of cationic polymerisation.  The more popular Lewis acids are $$SnC{l_4},\\,\\,AlC{l_3},\\,\\,B{F_3}$$ and $$TiC{l_4}.$$"
+ },
+ {
+  "id": "1l2sp2ova",
+  "exam": "JEE ADVANCED",
+  "year": 2011,
+  "paper": "IIT-JEE 2011 Paper 2 Offline",
+  "difficulty": "hard",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 2,
+  "question": "The correct functional group X and the reagent/reaction condition Y in the following scheme are\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1m3dybip1/a9a421cc-873d-4e56-9610-c3d9e302079b/74e93950-a0ae-11ef-a367-0daced6ae55e/file-jaoe38c1m3dybip2.png)",
+  "options": [
+   "X = COOCH_{3}, Y = H_{2}/Ni/heat",
+   "X = CONH_{2}, Y = H_{2}/Ni/heat",
+   "X = CONH_{2}, Y = Br_{2}/NaOH",
+   "X = CN, Y = H_{2}/Ni/heat"
+  ],
+  "answer": 1,
+  "solution": "(i) (a) Hexa-1, 6-diamide undergoes Hoffmann bromamide degradation to form tetra-1, 4-diammine.\n\nIf $$ \\mathrm{X}=-\\mathrm{CONH}_2 $$\n\n$$ \\mathrm{H}_2 \\mathrm{NOC}-\\left(\\mathrm{CH}_2\\right)_4-\\mathrm{CONH}_2+2 \\mathrm{Br}_2+4 \\mathrm{NaOH}(a q) \\rightarrow $$\n\n$\\mathrm{H}_2 \\mathrm{~N}-\\left(\\mathrm{CH}_2\\right)_4-\\mathrm{NH}_2+2 \\mathrm{Na}_2 \\mathrm{CO}_3+4 \\mathrm{NaBr}(a q)+4 \\mathrm{H}_2 \\mathrm{O}$\n\n(b) Hexa-1, 6-diammine reacts with hexa-1, 6-dioic acid to form an amide with release water.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1m3dytlck/fa147239-ba13-4613-baf9-a5f9b7364613/6b868140-a0b0-11ef-a557-51fc753e3547/file-jaoe38c1m3dytlcl.png)\n\nSince, water is lost during the reaction between amine and carboxylic acid, the reaction is condensation reaction.\n\nOption (C) is correct.\n\n(ii) (a) Hexa-1, 6-dinitrile undergoes reduction to amine in pressure of same hydrogen and nickel as catalyst to form hexane-1, 6-diammine. If $X$ $=\\mathrm{CN}$\n\n$$ \\mathrm{NC}-\\left(\\mathrm{CH}_2\\right)_4-\\mathrm{CN} \\xrightarrow[\\mathrm{Ni}(\\mathrm{~s})]{\\mathrm{H}_2(\\mathrm{~g})} \\quad \\mathrm{H}_2 \\mathrm{~N}-\\left(\\mathrm{CH}_2\\right)_6-\\mathrm{NH}_2\\text { (hexane-1, 6-diammine) } $$\n\n(b) Hexane-1, 6-diammine reacts with hexane-1, 4-dioic acid to form an amide with the loss of water molecule. This reaction is condensation reaction.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1m3dz1r51/50f640d1-f5f5-449f-a468-95c178b1d746/4e78cd50-a0b1-11ef-a557-51fc753e3547/file-jaoe38c1m3dz1r52.png)\n\nSince, water molecule is lost during the reaction between amine and carboxylic acid the reaction is condensation reaction.\n\nOption (D) is correct.\n\n(iii) The compound contains carbonyl functional group of ester and cannot be reduced by hydrogen in presence of nickel. Hence, no condensation reaction is possible between ester and an acid.\n\nIf $\\mathrm{X}=\\mathrm{COOCH}_3$\n\n$$ \\mathrm{H}_3 \\mathrm{COOC}-\\left(\\mathrm{CH}_2\\right)_4-\\mathrm{COOCH}_3+\\mathrm{H}_{2(\\mathrm{~g})} \\xrightarrow{\\mathrm{Ni}(\\mathrm{~s})} $$No reaction\n\n$$ \\mathrm{H}_3 \\mathrm{COOC}-\\left(\\mathrm{CH}_2\\right)_4-\\mathrm{COOCH}_3\\text { (hexan-1, 4-dioic acid) }+\\mathrm{HOOC}-\\left(\\mathrm{CH}_2\\right)_4 $$\n\nOption (A) is not correct.\n\n(iv) Hexan-1, 4-diamide is not affected by the reducing agent hydrogen in presence of catalyst nickel. Reaction between the hexan-1, 4-diamine with basic functional group $\\left(-\\mathrm{NH}_2\\right)$ and acidic proton of hexane-1, 4-dioic acid gives salt.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1m3dzcry3/99c5b214-43b8-4aaf-8ca8-37ffaafbc839/80fef4b0-a0b2-11ef-a557-51fc753e3547/file-jaoe38c1m3dzcry4.png)\n\nOption (B) is correct."
+ },
+ {
+  "id": "q3SJXeeeF6hgjUcR",
+  "exam": "JEE MAIN",
+  "year": 2010,
+  "paper": "AIEEE 2010",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "The polymer containing strong intermolecular forces e.g. hydrogen bonding, is",
+  "options": [
+   "teflon",
+   "nylon 6,6",
+   "polystyrene",
+   "natural rubber"
+  ],
+  "answer": 1,
+  "solution": "Nylon $$6-6$$ has amide linkage capable of forming hydrogen bonding. \n\n![](https://imagex.cdn.examgoal.net/P9h2GiiNQD6thVUxH/iyHOtfVbpJ4lLjePIJml3xPxkPATk/Ip6DPGrOMqDgOAo5oAzKnk/image.png)"
+ },
+ {
+  "id": "FWM2x5VmTTiK6h1z",
+  "exam": "JEE MAIN",
+  "year": 2009,
+  "paper": "AIEEE 2009",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Buna-$$N$$ synthetic rubber is a copolymer of :",
+  "options": [
+   "$${H_2}C = CH - CH = C{H_2}$$ \n\nand $$\\,\\,\\,\\,\\,$$ $${H_5}{C_6} - CH = C{H_2}$$",
+   "$${H_2}C = CH - CN$$ \n\nand $$\\,\\,\\,\\,\\,$$ $${H_2}C = CH - CH = C{H_2}$$",
+   "![](https://imagex.cdn.examgoal.net/Mg2x0nvKmifjuiJ46/do4juUVAksJeAYUaxFCadW7MoICrn/rvHM2ISjndITWQALYMTYeU/image.png)",
+   "![](https://imagex.cdn.examgoal.net/hJrQ4SKZRvc9SfMaV/NaJvK8PDZn1f314klykpiGfusiNvC/CG9OoAGm8xLQnWzbrva45p/image.png)"
+  ],
+  "answer": 1,
+  "solution": "Buna $$-$$ $$N$$ is a copolymer of butadiene $$\\left( {C{H_2} = CH - CH = C{H_2}} \\right)$$ and acrylonitrile $$\\left( {C{H_2} = CHCN} \\right).$$"
+ },
+ {
+  "id": "1lfng98su",
+  "exam": "JEE ADVANCED",
+  "year": 2009,
+  "paper": "IIT-JEE 2009 Paper 1 Offline",
+  "difficulty": "easy",
+  "topic": "properties-of-polymers",
+  "type": "mcq",
+  "marks": 3,
+  "neg": 1,
+  "question": "Among cellulose, poly(vinyl chloride), nylon and natural rubber, the polymer in which the intermolecular force of attraction is weakest is",
+  "options": [
+   "Nylon",
+   "Poly(vinyl chloride)",
+   "Cellulose",
+   "Natural Rubber"
+  ],
+  "answer": 3,
+  "solution": "Natural rubber is an elastomer in which the chains are held together by weak van der Waals forces of attraction. Cellulose and nylon are fibres and PVC is a thermoplastic. Both these classes of polymers have stronger forces of attraction in the order\n\nFibre > Thermoplastic > Elastomer."
+ },
+ {
+  "id": "QwvPIUuSCTHSZtrX",
+  "exam": "JEE MAIN",
+  "year": 2008,
+  "paper": "AIEEE 2008",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Bakelite is obtained from phenol by reacting with",
+  "options": [
+   "(CH_{2}OH)_{2}",
+   "CH_{3}CHO",
+   "CH_{3}COCH_{3}",
+   "HCHO"
+  ],
+  "answer": 3,
+  "solution": "Bakelite is formed by the reaction of formaldehyde $$(HCHO)$$ and phenol so the correct answer is $$(d).$$\n\n![](https://imagex.cdn.examgoal.net/rHdLyQbe22ZgeK3wo/8fmITpapNF5g4UlAU9kPaETCLu8Gu/Bi9y3GIRaZmcVNTEu1JX8z/image.png)"
+ },
+ {
+  "id": "1lg0xv23r",
+  "exam": "JEE ADVANCED",
+  "year": 2007,
+  "paper": "IIT-JEE 2007 Paper 1 Offline",
+  "difficulty": "",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 3,
+  "neg": 1,
+  "question": "Match the chemical substances in Column I with type of polymers/type of bonds in Column II. Indicate your answer by darkening the appropriate bubbles of the 4 $$\\times$$ 4 matrix given in the ORS.\n\n.tg  {border-collapse:collapse;border-spacing:0;}\n.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;\n  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}\n.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}\n.tg .tg-7btt{border-color:inherit;font-weight:bold;text-align:center;vertical-align:top}\n.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}\n\n  \n    \n    Column I\n    \n    Column II\n  \n\n  \n    (A)\n    cellulose\n    (P)\n    natural polymer\n  \n  \n    (B)\n    nylon-6, 6\n    (Q)\n    synthetic polymer\n  \n  \n    (C)\n    protein\n    (R)\n    amide linkage\n  \n  \n    (D)\n    sucrose\n    (S)\n    glycoside linkage",
+  "options": [
+   "A - (p, s); B - (q); C - (p, r); D - (s)",
+   "A - (p, s); B - (q, r); C - (r); D - (s)",
+   "A - (p, s); B - (q, r); C - (p, r); D - (s)",
+   "A - (s); B - (q, r); C - (p, r); D - (s)"
+  ],
+  "answer": 2,
+  "solution": "(A) Cellulose - a natural polymer of $$\\alpha$$-D-glucose, linked by glycoside linkage.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mggooc8c/9c964806-7c64-46da-a3fb-14c8e955e47f/e804f2c0-a38d-11f0-9d8c-33e535796787/file-jaoe38c1mggooc8d.png)\n\n(B) Nylon-6, 6 is a synthetic polymer of adipic acid and 1, 6-diaminohexane. The diacid is linked with diamine through amide linkage.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mggoow1j/7019d430-def6-4c1c-b965-3918988916d0/f752a470-a38d-11f0-9d8c-33e535796787/file-jaoe38c1mggoow1k.png)\n\n(C) Protein- a natural polymer of $$\\alpha$$-amino acids where individual amino acid units are linked by amide linkage.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mggopevh/1a9a7eb1-3a8f-41f8-b9d0-5b34851ed6a2/05deb3d0-a38e-11f0-9d8c-33e535796787/file-jaoe38c1mggopevi.png)\n\n(D) Sucrose- has glycoside linkage, a disaccharide\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mggopwji/6079a7bc-bbff-44e4-8094-c06b845d05be/138481e0-a38e-11f0-9d8c-33e535796787/file-jaoe38c1mggopwjj.png)"
+ },
+ {
+  "id": "vMVc3aRBBP4U9DRt",
+  "exam": "JEE MAIN",
+  "year": 2005,
+  "paper": "AIEEE 2005",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is a polyamide?",
+  "options": [
+   "Teflon",
+   "Nylon – 6, 6",
+   "Terylene",
+   "Bakelite"
+  ],
+  "answer": 1,
+  "solution": "Nylon is a general name for all synthetic fibres forming polyamides."
+ },
+ {
+  "id": "YeX4D66ntKuoZcBd",
+  "exam": "JEE MAIN",
+  "year": 2005,
+  "paper": "AIEEE 2005",
+  "difficulty": "easy",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Which of the following is fully fluorinated polymer?",
+  "options": [
+   "Neoprene",
+   "Teflon",
+   "Thiokol",
+   "PVC"
+  ],
+  "answer": 1,
+  "solution": "Teflon is polymer of $$C{F_2} = C{F_2}.$$"
+ },
+ {
+  "id": "1lgegx3jn",
+  "exam": "JEE ADVANCED",
+  "year": 2005,
+  "paper": "IIT-JEE 2005 Mains",
+  "difficulty": "",
+  "topic": "classification-preparations-and-properties-of-polymers",
+  "type": "numerical",
+  "marks": 3,
+  "neg": 0,
+  "question": "Monomer A of a polymer on ozonolysis yields two moles of HCHO and one mole of CH$$_3$$COCHO.\n\n(A) Deduce the structure of A.\n\n(B) Write the structure of \"all $$cis$$\" forms of polymer of compound A.",
+  "options": [],
+  "answer": "<img src=\"https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1mh9kec77/1cc5949f-d9e0-406f-bbfe-4968a35d3026/e8384930-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kec78.png?format=png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1mh9kec77/1cc5949f-d9e0-406f-bbfe-4968a35d3026/e8384930-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kec78.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;max-height:40vh;vertical-align:baseline\" alt=\"IIT-JEE 2005 Mains Chemistry - Polymers Question 3 English Answer\">",
+  "solution": "(A) The monomer A on ozonolysis yields two \nmolecules of HCHO and a molecule of \nCH$$_3$$COCHO. During ozonolysis, the double \nor triple bonds in the molecule are replaced by \ncarbonyl groups.\n\nTherefore, if we remove the oxygen atoms \nfrom 2 molecules of HCHO and a molecule of \nCH$$_3$$COCHO and replaced them with double \nbond, we can deduce the structure of monomer \nA.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mh9kap13/674810f0-e344-48f6-91e6-2419b3b0b340/82e4cd60-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kap14.png)\n\nThe structure of monomer A we got is the \nstructure of isoprene. Therefore, monomer A \nis isoprene.\n\n(B) The isoprene is a monomer for natural rubber.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mh9kbx7u/97d10b9f-7023-4c4b-8410-a31a6ac1166c/a50734a0-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kbx7v.png)\n\nTo write the “all $$cis$$” form of the polymer of \nmonomer A that is isoprene, we need to write \nthe structure of polymer such that the identical \ngroups present across double bonds should lie \nin the same plane.\n\nThe “all $$cis$$” for of the polymer is shown below.\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mh9kcs0f/3c5dc191-d5f1-487a-aa65-0b6e48ea7db4/bcd0d5f0-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kcs0g.png)\n\nFinal Answer\n\n![](https://app-content.cdn.examgoal.net/image/jaoe38c1mh9kec77/1cc5949f-d9e0-406f-bbfe-4968a35d3026/e8384930-b36f-11f0-b034-2711d08df967/file-jaoe38c1mh9kec78.png)\n\nHints:\n\nThe ozonolysis eliminates the double or triple \nbond from the molecule and replace it with \ncarbonyl groups. The removal of oxygen \natoms and replacing it with double bonds will \ngive the structure of monomer A."
+ },
+ {
+  "id": "7vtBlxotvksJ3qLS",
+  "exam": "JEE MAIN",
+  "year": 2003,
+  "paper": "AIEEE 2003",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Nylon threads are made of",
+  "options": [
+   "polyester polymer",
+   "polyamide polymer",
+   "polyethylene polymer",
+   "polyvinyl polymer"
+  ],
+  "answer": 1,
+  "solution": "Nylon is a polyamide polymer.\n![](https://imagex.cdn.examgoal.net/1qpqahkk8bfbv66/7940383b-4b66-4efe-8c81-68ffba6e083c/2168bae0-70d8-11ea-aedc-f1c8d8e0194b/file-1qpqahkk8bfbv67-500w.png)"
+ },
+ {
+  "id": "vhJVbf2rlZLlPeos",
+  "exam": "JEE MAIN",
+  "year": 2002,
+  "paper": "AIEEE 2002",
+  "difficulty": "easy",
+  "topic": "uses-of-polymers",
+  "type": "mcq",
+  "marks": 4,
+  "neg": 1,
+  "question": "Polymer formation from monomers starts by",
+  "options": [
+   "condensation reaction between monomers",
+   "coordinate reaction between monomers",
+   "conversion of monomer to monomer ions by protons",
+   "hydrolysis of monomers"
+  ],
+  "answer": 0,
+  "solution": "Polymerisation starts either by condensation or addition reactions between monomers. Condensation polymers are formed by the combination of monomers with the elimination of simple molecules. Where as the addition polymers are formed by the addition together of the molecules of the monomer or monomers to form a large molecule without elimination of anything."
+ }
+]

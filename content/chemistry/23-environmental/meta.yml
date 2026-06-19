@@ -1,0 +1,6 @@
+title: "Environmental Chemistry"
+subject: chemistry
+prereqs: ["chem-01-mole-concept"]
+links: ["chem-01-mole-concept", "chem-21-metallurgy", "chem-18-p-block-15-18", "chem-20-coordination", "chem-07-ionic-equilibrium", "chem-04-bonding", "chem-10-kinetics"]
+est_minutes: 50
+difficulty: easy

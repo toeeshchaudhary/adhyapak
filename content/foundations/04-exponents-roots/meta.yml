@@ -1,0 +1,6 @@
+title: "Exponents & Roots"
+subject: foundations
+prereqs: ["found-01-arithmetic"]
+links: ["found-05-logarithms", "phy-01-units-errors", "chem-01-mole-concept"]
+est_minutes: 45
+difficulty: easy

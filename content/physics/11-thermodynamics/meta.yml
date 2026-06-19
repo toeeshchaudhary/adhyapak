@@ -1,0 +1,6 @@
+title: "Thermodynamics"
+subject: physics
+prereqs: ["phy-10-thermal-properties"]
+links: ["phy-10-thermal-properties", "phy-04-work-energy-power", "phy-02-kinematics", "phy-12-kinetic-theory", "found-05-logarithms", "math-15-integrals", "phy-03-laws-of-motion", "phy-09-fluids", "chem-05-thermodynamics"]
+est_minutes: 70
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Differentiation & Applications"
+subject: maths
+prereqs: ["math-13-limits-continuity"]
+links: ["math-13-limits-continuity", "math-06-binomial", "math-08-trigonometry", "found-05-logarithms", "math-09-inverse-trig", "math-11-circles", "math-12-conics", "math-10-straight-lines", "phy-02-kinematics", "chem-10-kinetics", "phy-01-units-errors"]
+est_minutes: 75
+difficulty: hard

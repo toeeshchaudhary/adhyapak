@@ -1,0 +1,6 @@
+title: "Capacitance"
+subject: physics
+prereqs: ["phy-15-electrostatics"]
+links: ["phy-15-electrostatics", "phy-17-current-electricity", "phy-13-shm", "phy-20-emi"]
+est_minutes: 65
+difficulty: medium

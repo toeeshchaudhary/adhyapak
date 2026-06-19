@@ -1,0 +1,6 @@
+title: "Probability"
+subject: maths
+prereqs: ["math-05-permutations-combinations"]
+links: ["math-05-permutations-combinations", "math-01-sets-relations-functions", "math-06-binomial", "math-21-statistics"]
+est_minutes: 70
+difficulty: hard

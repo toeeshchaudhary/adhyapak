@@ -1,0 +1,6 @@
+title: "Electrochemistry"
+subject: chemistry
+prereqs: ["chem-08-redox", "chem-05-thermodynamics"]
+links: ["chem-08-redox", "chem-05-thermodynamics", "chem-06-equilibrium", "chem-07-ionic-equilibrium", "chem-01-mole-concept", "chem-21-metallurgy"]
+est_minutes: 75
+difficulty: hard

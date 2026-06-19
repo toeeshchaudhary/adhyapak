@@ -1,0 +1,6 @@
+title: "Electromagnetic Induction"
+subject: physics
+prereqs: ["phy-18-moving-charges-magnetism"]
+links: ["phy-18-moving-charges-magnetism", "phy-15-electrostatics", "phy-16-capacitance", "phy-17-current-electricity", "phy-21-ac", "phy-22-em-waves"]
+est_minutes: 70
+difficulty: medium

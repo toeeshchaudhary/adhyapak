@@ -1,0 +1,6 @@
+title: "Complex Numbers"
+subject: maths
+prereqs: ["found-07-quadratics-intuition"]
+links: ["found-01-arithmetic", "found-06-basic-algebra", "found-07-quadratics-intuition", "found-09-intro-coordinate", "found-10-intro-trig", "math-03-quadratic-equations", "math-06-binomial", "math-08-trigonometry", "math-11-circles", "math-12-conics"]
+est_minutes: 75
+difficulty: medium

@@ -1,0 +1,6 @@
+title: "Solid State"
+subject: chemistry
+prereqs: ["chem-04-bonding"]
+links: ["chem-04-bonding", "found-03-ratio-percent", "found-08-geometry-mensuration", "chem-01-mole-concept", "phy-28-semiconductors", "phy-19-magnetism-matter", "phy-17-current-electricity", "phy-10-thermal-properties"]
+est_minutes: 65
+difficulty: medium

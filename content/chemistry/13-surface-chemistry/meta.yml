@@ -1,0 +1,6 @@
+title: "Surface Chemistry"
+subject: chemistry
+prereqs: ["chem-02-states-of-matter"]
+links: ["chem-02-states-of-matter", "chem-05-thermodynamics", "chem-10-kinetics", "chem-06-equilibrium", "found-05-logarithms", "chem-30-biomolecules"]
+est_minutes: 55
+difficulty: medium

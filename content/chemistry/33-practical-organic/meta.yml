@@ -1,0 +1,6 @@
+title: "Practical Organic Chemistry"
+subject: chemistry
+prereqs: ["chem-24-goc"]
+links: ["chem-24-goc", "chem-22-qualitative-analysis", "chem-20-coordination", "chem-27-alcohols-phenols-ethers", "chem-28-aldehydes-ketones-acids", "chem-29-amines", "chem-01-mole-concept"]
+est_minutes: 60
+difficulty: medium

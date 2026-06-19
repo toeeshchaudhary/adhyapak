@@ -1,0 +1,6 @@
+title: "Current Electricity"
+subject: physics
+prereqs: ["phy-16-capacitance"]
+links: ["phy-16-capacitance", "phy-15-electrostatics", "phy-12-kinetic-theory", "phy-28-semiconductors", "phy-21-ac", "phy-29-practical-physics", "phy-18-moving-charges-magnetism", "chem-10-kinetics"]
+est_minutes: 70
+difficulty: medium

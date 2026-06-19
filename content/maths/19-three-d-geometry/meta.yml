@@ -1,0 +1,6 @@
+title: "3D Geometry"
+subject: maths
+prereqs: ["math-18-vectors"]
+links: ["math-18-vectors", "found-09-intro-coordinate", "math-07-matrices-determinants", "math-11-circles", "math-10-straight-lines"]
+est_minutes: 70
+difficulty: hard

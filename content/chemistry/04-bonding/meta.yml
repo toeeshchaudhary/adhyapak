@@ -1,0 +1,6 @@
+title: "Chemical Bonding & Molecular Structure"
+subject: chemistry
+prereqs: ["chem-03-atomic-structure"]
+links: ["chem-03-atomic-structure", "chem-24-goc", "chem-05-thermodynamics", "chem-11-solid-state", "chem-25-hydrocarbons", "chem-20-coordination", "chem-30-biomolecules"]
+est_minutes: 75
+difficulty: hard

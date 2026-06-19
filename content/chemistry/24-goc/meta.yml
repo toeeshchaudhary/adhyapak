@@ -1,0 +1,6 @@
+title: "Basic Principles of Organic Chemistry (GOC)"
+subject: chemistry
+prereqs: ["chem-04-bonding"]
+links: ["chem-04-bonding", "chem-07-ionic-equilibrium", "chem-01-mole-concept", "chem-33-practical-organic"]
+est_minutes: 75
+difficulty: hard

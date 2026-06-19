@@ -1,0 +1,6 @@
+title: "Polymers"
+subject: chemistry
+prereqs: ["chem-25-hydrocarbons"]
+links: ["chem-25-hydrocarbons", "chem-30-biomolecules", "chem-28-aldehydes-ketones-acids", "chem-29-amines", "chem-23-environmental"]
+est_minutes: 55
+difficulty: easy

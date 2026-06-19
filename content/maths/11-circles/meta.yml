@@ -1,0 +1,6 @@
+title: "Circles"
+subject: maths
+prereqs: ["math-10-straight-lines"]
+links: ["math-10-straight-lines", "math-09-intro-coordinate", "found-08-geometry-mensuration", "math-08-trigonometry"]
+est_minutes: 60
+difficulty: medium
