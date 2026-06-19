@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Launch adhyapak: start the local server if it isn't running, then open the browser.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+PORT="${ADHYAPAK_PORT:-8000}"
+URL="http://localhost:$PORT"
+
+if ! curl -s -o /dev/null "http://localhost:$PORT/api/manifest" 2>/dev/null; then
+  echo "starting adhyapak server on $PORT…"
+  (cd "$ROOT" && PORT="$PORT" nohup node server/index.js >/tmp/adhyapak.log 2>&1 &)
+  for i in $(seq 1 20); do curl -s -o /dev/null "$URL/api/manifest" && break; sleep 0.2; done
+fi
+
+echo "adhyapak → $URL"
+if command -v xdg-open >/dev/null; then xdg-open "$URL" >/dev/null 2>&1 &
+elif command -v firefox  >/dev/null; then firefox  "$URL" >/dev/null 2>&1 &
+fi

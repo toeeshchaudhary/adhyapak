@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# personal learning data (regenerated on first run)
+progress/*.json
+progress/*.jsonl
+progress/*.bak
+progress/STATS.md
+
+# source material — copyrighted NCERT books / syllabus PDFs, supply your own
+source/*
+!source/.gitkeep
+
+# os / editor
+.DS_Store
+*.swp
