@@ -1,0 +1,1105 @@
+{
+ "found-05-logarithms": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "logarithm"
+  }
+ ],
+ "phy-01-units-errors": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "units-and-measurements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "units-and-measurements"
+  }
+ ],
+ "phy-02-kinematics": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "motion-in-a-straight-line"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "motion-in-a-plane"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "circular-motion"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "motion-in-a-straight-line"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "motion-in-a-plane"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "circular-motion"
+  }
+ ],
+ "phy-03-laws-of-motion": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "laws-of-motion"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "laws-of-motion"
+  }
+ ],
+ "phy-04-work-energy-power": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "work-power-and-energy"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "work-power-and-energy"
+  }
+ ],
+ "phy-05-com-momentum-collisions": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "center-of-mass"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "center-of-mass"
+  }
+ ],
+ "phy-06-rotation": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "rotational-motion"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "rotational-motion"
+  }
+ ],
+ "phy-07-gravitation": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "gravitation"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "gravitation"
+  }
+ ],
+ "phy-08-elasticity": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "properties-of-matter"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "properties-of-matter"
+  }
+ ],
+ "phy-09-fluids": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "properties-of-matter"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "properties-of-matter"
+  }
+ ],
+ "phy-10-thermal-properties": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  }
+ ],
+ "phy-11-thermodynamics": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  }
+ ],
+ "phy-12-kinetic-theory": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "heat-and-thermodynamics"
+  }
+ ],
+ "phy-13-shm": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "simple-harmonic-motion"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "simple-harmonic-motion"
+  }
+ ],
+ "phy-14-waves": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "waves"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "waves"
+  }
+ ],
+ "phy-15-electrostatics": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "electrostatics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "electrostatics"
+  }
+ ],
+ "phy-16-capacitance": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "capacitor"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "capacitor"
+  }
+ ],
+ "phy-17-current-electricity": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "current-electricity"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "current-electricity"
+  }
+ ],
+ "phy-18-moving-charges-magnetism": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "magnetics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "magnetics"
+  }
+ ],
+ "phy-19-magnetism-matter": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "magnetic-properties-of-matter"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "magnetic-properties-of-matter"
+  }
+ ],
+ "phy-20-emi": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "electromagnetic-induction"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "electromagnetic-induction"
+  }
+ ],
+ "phy-21-ac": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "alternating-current"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "alternating-current"
+  }
+ ],
+ "phy-22-em-waves": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "electromagnetic-waves"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "electromagnetic-waves"
+  }
+ ],
+ "phy-23-ray-optics": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "geometrical-optics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "geometrical-optics"
+  }
+ ],
+ "phy-24-wave-optics": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "wave-optics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "wave-optics"
+  }
+ ],
+ "phy-25-dual-nature": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "dual-nature-of-radiation"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "dual-nature-of-radiation"
+  }
+ ],
+ "phy-26-atoms": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "atoms-and-nuclei"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "atoms-and-nuclei"
+  }
+ ],
+ "phy-27-nuclei": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "atoms-and-nuclei"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "atoms-and-nuclei"
+  }
+ ],
+ "phy-28-semiconductors": [
+  {
+   "exam": "jee-main",
+   "subject": "physics",
+   "slug": "electronic-devices"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "physics",
+   "slug": "electronic-devices"
+  }
+ ],
+ "chem-01-mole-concept": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "some-basic-concepts-of-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "some-basic-concepts-of-chemistry"
+  }
+ ],
+ "chem-02-states-of-matter": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "gaseous-state"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "gaseous-state"
+  }
+ ],
+ "chem-03-atomic-structure": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "structure-of-atom"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "structure-of-atom"
+  }
+ ],
+ "chem-04-bonding": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "chemical-bonding-and-molecular-structure"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "chemical-bonding-and-molecular-structure"
+  }
+ ],
+ "chem-05-thermodynamics": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "thermodynamics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "thermodynamics"
+  }
+ ],
+ "chem-06-equilibrium": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "chemical-equilibrium"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "chemical-equilibrium"
+  }
+ ],
+ "chem-07-ionic-equilibrium": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "ionic-equilibrium"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "ionic-equilibrium"
+  }
+ ],
+ "chem-08-redox": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "redox-reactions"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "redox-reactions"
+  }
+ ],
+ "chem-09-electrochemistry": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "electrochemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "electrochemistry"
+  }
+ ],
+ "chem-10-kinetics": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "chemical-kinetics-and-nuclear-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "chemical-kinetics-and-nuclear-chemistry"
+  }
+ ],
+ "chem-11-solid-state": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "solid-state"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "solid-state"
+  }
+ ],
+ "chem-12-solutions": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "solutions"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "solutions"
+  }
+ ],
+ "chem-13-surface-chemistry": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "surface-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "surface-chemistry"
+  }
+ ],
+ "chem-14-periodicity": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "periodic-table-and-periodicity"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "periodic-table-and-periodicity"
+  }
+ ],
+ "chem-15-hydrogen": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "hydrogen"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "hydrogen"
+  }
+ ],
+ "chem-16-s-block": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "s-block-elements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "s-block-elements"
+  }
+ ],
+ "chem-17-p-block-13-14": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "p-block-elements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "p-block-elements"
+  }
+ ],
+ "chem-18-p-block-15-18": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "p-block-elements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "p-block-elements"
+  }
+ ],
+ "chem-19-d-f-block": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "d-and-f-block-elements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "d-and-f-block-elements"
+  }
+ ],
+ "chem-20-coordination": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "coordination-compounds"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "coordination-compounds"
+  }
+ ],
+ "chem-21-metallurgy": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "isolation-of-elements"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "isolation-of-elements"
+  }
+ ],
+ "chem-22-qualitative-analysis": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "salt-analysis"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "salt-analysis"
+  }
+ ],
+ "chem-23-environmental": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "environmental-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "environmental-chemistry"
+  }
+ ],
+ "chem-24-goc": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "basics-of-organic-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "basics-of-organic-chemistry"
+  }
+ ],
+ "chem-25-hydrocarbons": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "hydrocarbons"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "hydrocarbons"
+  }
+ ],
+ "chem-26-haloalkanes-haloarenes": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "haloalkanes-and-haloarenes"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "haloalkanes-and-haloarenes"
+  }
+ ],
+ "chem-27-alcohols-phenols-ethers": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "alcohols-phenols-and-ethers"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "alcohols-phenols-and-ethers"
+  }
+ ],
+ "chem-28-aldehydes-ketones-acids": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "aldehydes-ketones-and-carboxylic-acids"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "aldehydes-ketones-and-carboxylic-acids"
+  }
+ ],
+ "chem-29-amines": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "compounds-containing-nitrogen"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "compounds-containing-nitrogen"
+  }
+ ],
+ "chem-30-biomolecules": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "biomolecules"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "biomolecules"
+  }
+ ],
+ "chem-31-polymers": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "polymers"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "polymers"
+  }
+ ],
+ "chem-32-everyday-life": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "chemistry-in-everyday-life"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "chemistry-in-everyday-life"
+  }
+ ],
+ "chem-33-practical-organic": [
+  {
+   "exam": "jee-main",
+   "subject": "chemistry",
+   "slug": "practical-organic-chemistry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "chemistry",
+   "slug": "practical-organic-chemistry"
+  }
+ ],
+ "math-01-sets-relations-functions": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "sets-and-relations"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "functions"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "sets-and-relations"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "functions"
+  }
+ ],
+ "math-02-complex-numbers": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "complex-numbers"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "complex-numbers"
+  }
+ ],
+ "math-03-quadratic-equations": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "quadratic-equation-and-inequalities"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "quadratic-equation-and-inequalities"
+  }
+ ],
+ "math-04-sequences-series": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "sequences-and-series"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "sequences-and-series"
+  }
+ ],
+ "math-05-permutations-combinations": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "permutations-and-combinations"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "permutations-and-combinations"
+  }
+ ],
+ "math-06-binomial": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "binomial-theorem"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "binomial-theorem"
+  }
+ ],
+ "math-07-matrices-determinants": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "matrices-and-determinants"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "matrices-and-determinants"
+  }
+ ],
+ "math-08-trigonometry": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "trigonometric-ratio-and-identites"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "trigonometric-functions-and-equations"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "properties-of-triangle"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "height-and-distance"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "trigonometric-ratio-and-identites"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "trigonometric-functions-and-equations"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "properties-of-triangle"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "height-and-distance"
+  }
+ ],
+ "math-09-inverse-trig": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "inverse-trigonometric-functions"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "inverse-trigonometric-functions"
+  }
+ ],
+ "math-10-straight-lines": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "straight-lines-and-pair-of-straight-lines"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "straight-lines-and-pair-of-straight-lines"
+  }
+ ],
+ "math-11-circles": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "circle"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "circle"
+  }
+ ],
+ "math-12-conics": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "parabola"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "ellipse"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "hyperbola"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "parabola"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "ellipse"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "hyperbola"
+  }
+ ],
+ "math-13-limits-continuity": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "limits-continuity-and-differentiability"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "limits-continuity-and-differentiability"
+  }
+ ],
+ "math-14-differentiation-aod": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "differentiation"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "application-of-derivatives"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "differentiation"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "application-of-derivatives"
+  }
+ ],
+ "math-15-integrals": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "indefinite-integrals"
+  },
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "definite-integration"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "indefinite-integrals"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "definite-integration"
+  }
+ ],
+ "math-16-area-under-curves": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "area-under-the-curves"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "area-under-the-curves"
+  }
+ ],
+ "math-17-differential-equations": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "differential-equations"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "differential-equations"
+  }
+ ],
+ "math-18-vectors": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "vector-algebra"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "vector-algebra"
+  }
+ ],
+ "math-19-three-d-geometry": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "3d-geometry"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "3d-geometry"
+  }
+ ],
+ "math-20-probability": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "probability"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "probability"
+  }
+ ],
+ "math-21-statistics": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "statistics"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "statistics"
+  }
+ ],
+ "math-22-mathematical-reasoning": [
+  {
+   "exam": "jee-main",
+   "subject": "mathematics",
+   "slug": "mathematical-reasoning"
+  },
+  {
+   "exam": "jee-advanced",
+   "subject": "mathematics",
+   "slug": "mathematical-reasoning"
+  }
+ ]
+}

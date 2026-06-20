@@ -1,0 +1,4268 @@
+{
+  "meta": {
+    "nodes": 94,
+    "edges": 720
+  },
+  "nodes": [
+    {
+      "id": "found-01-arithmetic",
+      "label": "Numbers & Arithmetic",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 1
+    },
+    {
+      "id": "found-02-fractions-decimals",
+      "label": "Fractions & Decimals",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 2
+    },
+    {
+      "id": "found-03-ratio-percent",
+      "label": "Ratio, Proportion & Percentage",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 3
+    },
+    {
+      "id": "found-04-exponents-roots",
+      "label": "Exponents & Roots",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 4
+    },
+    {
+      "id": "found-05-logarithms",
+      "label": "Logarithms",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 5
+    },
+    {
+      "id": "found-06-basic-algebra",
+      "label": "Basic Algebra (Expressions & Linear Equations)",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 6
+    },
+    {
+      "id": "found-07-quadratics-intuition",
+      "label": "Quadratics — Intuition",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 7
+    },
+    {
+      "id": "found-08-geometry-mensuration",
+      "label": "Basic Geometry & Mensuration",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 8
+    },
+    {
+      "id": "found-09-intro-coordinate",
+      "label": "Intro Coordinate Geometry",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 9
+    },
+    {
+      "id": "found-10-intro-trig",
+      "label": "Intro Trigonometry",
+      "subject": "foundations",
+      "status": "taught",
+      "order": 10
+    },
+    {
+      "id": "phy-01-units-errors",
+      "label": "Units, Dimensions & Errors",
+      "subject": "physics",
+      "status": "taught",
+      "order": 1
+    },
+    {
+      "id": "phy-02-kinematics",
+      "label": "Kinematics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 2
+    },
+    {
+      "id": "phy-03-laws-of-motion",
+      "label": "Laws of Motion & Friction",
+      "subject": "physics",
+      "status": "taught",
+      "order": 3
+    },
+    {
+      "id": "phy-04-work-energy-power",
+      "label": "Work, Energy & Power",
+      "subject": "physics",
+      "status": "taught",
+      "order": 4
+    },
+    {
+      "id": "phy-05-com-momentum-collisions",
+      "label": "Centre of Mass, Momentum & Collisions",
+      "subject": "physics",
+      "status": "taught",
+      "order": 5
+    },
+    {
+      "id": "phy-06-rotation",
+      "label": "Rotational Motion",
+      "subject": "physics",
+      "status": "taught",
+      "order": 6
+    },
+    {
+      "id": "phy-07-gravitation",
+      "label": "Gravitation",
+      "subject": "physics",
+      "status": "taught",
+      "order": 7
+    },
+    {
+      "id": "phy-08-elasticity",
+      "label": "Mechanical Properties of Solids",
+      "subject": "physics",
+      "status": "taught",
+      "order": 8
+    },
+    {
+      "id": "phy-09-fluids",
+      "label": "Mechanical Properties of Fluids",
+      "subject": "physics",
+      "status": "taught",
+      "order": 9
+    },
+    {
+      "id": "phy-10-thermal-properties",
+      "label": "Thermal Properties of Matter",
+      "subject": "physics",
+      "status": "taught",
+      "order": 10
+    },
+    {
+      "id": "phy-11-thermodynamics",
+      "label": "Thermodynamics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 11
+    },
+    {
+      "id": "phy-12-kinetic-theory",
+      "label": "Kinetic Theory of Gases",
+      "subject": "physics",
+      "status": "taught",
+      "order": 12
+    },
+    {
+      "id": "phy-13-shm",
+      "label": "Oscillations (SHM)",
+      "subject": "physics",
+      "status": "taught",
+      "order": 13
+    },
+    {
+      "id": "phy-14-waves",
+      "label": "Waves",
+      "subject": "physics",
+      "status": "taught",
+      "order": 14
+    },
+    {
+      "id": "phy-15-electrostatics",
+      "label": "Electrostatics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 15
+    },
+    {
+      "id": "phy-16-capacitance",
+      "label": "Capacitance",
+      "subject": "physics",
+      "status": "taught",
+      "order": 16
+    },
+    {
+      "id": "phy-17-current-electricity",
+      "label": "Current Electricity",
+      "subject": "physics",
+      "status": "taught",
+      "order": 17
+    },
+    {
+      "id": "phy-18-moving-charges-magnetism",
+      "label": "Moving Charges & Magnetism",
+      "subject": "physics",
+      "status": "taught",
+      "order": 18
+    },
+    {
+      "id": "phy-19-magnetism-matter",
+      "label": "Magnetism & Matter",
+      "subject": "physics",
+      "status": "taught",
+      "order": 19
+    },
+    {
+      "id": "phy-20-emi",
+      "label": "Electromagnetic Induction",
+      "subject": "physics",
+      "status": "taught",
+      "order": 20
+    },
+    {
+      "id": "phy-21-ac",
+      "label": "Alternating Current",
+      "subject": "physics",
+      "status": "taught",
+      "order": 21
+    },
+    {
+      "id": "phy-22-em-waves",
+      "label": "Electromagnetic Waves",
+      "subject": "physics",
+      "status": "taught",
+      "order": 22
+    },
+    {
+      "id": "phy-23-ray-optics",
+      "label": "Ray Optics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 23
+    },
+    {
+      "id": "phy-24-wave-optics",
+      "label": "Wave Optics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 24
+    },
+    {
+      "id": "phy-25-dual-nature",
+      "label": "Dual Nature of Radiation & Matter",
+      "subject": "physics",
+      "status": "taught",
+      "order": 25
+    },
+    {
+      "id": "phy-26-atoms",
+      "label": "Atoms",
+      "subject": "physics",
+      "status": "taught",
+      "order": 26
+    },
+    {
+      "id": "phy-27-nuclei",
+      "label": "Nuclei",
+      "subject": "physics",
+      "status": "taught",
+      "order": 27
+    },
+    {
+      "id": "phy-28-semiconductors",
+      "label": "Semiconductor Electronics",
+      "subject": "physics",
+      "status": "taught",
+      "order": 28
+    },
+    {
+      "id": "phy-29-practical-physics",
+      "label": "Practical Physics & Experimental Skills",
+      "subject": "physics",
+      "status": "taught",
+      "order": 29
+    },
+    {
+      "id": "chem-01-mole-concept",
+      "label": "Some Basic Concepts (Mole Concept)",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 1
+    },
+    {
+      "id": "chem-02-states-of-matter",
+      "label": "States of Matter: Gases & Liquids",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 2
+    },
+    {
+      "id": "chem-03-atomic-structure",
+      "label": "Atomic Structure",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 3
+    },
+    {
+      "id": "chem-04-bonding",
+      "label": "Chemical Bonding & Molecular Structure",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 4
+    },
+    {
+      "id": "chem-05-thermodynamics",
+      "label": "Chemical Thermodynamics",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 5
+    },
+    {
+      "id": "chem-06-equilibrium",
+      "label": "Chemical Equilibrium",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 6
+    },
+    {
+      "id": "chem-07-ionic-equilibrium",
+      "label": "Ionic Equilibrium",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 7
+    },
+    {
+      "id": "chem-08-redox",
+      "label": "Redox Reactions",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 8
+    },
+    {
+      "id": "chem-09-electrochemistry",
+      "label": "Electrochemistry",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 9
+    },
+    {
+      "id": "chem-10-kinetics",
+      "label": "Chemical Kinetics",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 10
+    },
+    {
+      "id": "chem-11-solid-state",
+      "label": "Solid State",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 11
+    },
+    {
+      "id": "chem-12-solutions",
+      "label": "Solutions",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 12
+    },
+    {
+      "id": "chem-13-surface-chemistry",
+      "label": "Surface Chemistry",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 13
+    },
+    {
+      "id": "chem-14-periodicity",
+      "label": "Classification of Elements & Periodicity",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 14
+    },
+    {
+      "id": "chem-15-hydrogen",
+      "label": "Hydrogen",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 15
+    },
+    {
+      "id": "chem-16-s-block",
+      "label": "s-Block Elements",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 16
+    },
+    {
+      "id": "chem-17-p-block-13-14",
+      "label": "p-Block Elements (Groups 13–14)",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 17
+    },
+    {
+      "id": "chem-18-p-block-15-18",
+      "label": "p-Block Elements (Groups 15–18)",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 18
+    },
+    {
+      "id": "chem-19-d-f-block",
+      "label": "d- & f-Block Elements",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 19
+    },
+    {
+      "id": "chem-20-coordination",
+      "label": "Coordination Compounds",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 20
+    },
+    {
+      "id": "chem-21-metallurgy",
+      "label": "Isolation of Metals (Metallurgy)",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 21
+    },
+    {
+      "id": "chem-22-qualitative-analysis",
+      "label": "Principles of Qualitative Analysis",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 22
+    },
+    {
+      "id": "chem-23-environmental",
+      "label": "Environmental Chemistry",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 23
+    },
+    {
+      "id": "chem-24-goc",
+      "label": "Basic Principles of Organic Chemistry (GOC)",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 24
+    },
+    {
+      "id": "chem-25-hydrocarbons",
+      "label": "Hydrocarbons",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 25
+    },
+    {
+      "id": "chem-26-haloalkanes-haloarenes",
+      "label": "Haloalkanes & Haloarenes",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 26
+    },
+    {
+      "id": "chem-27-alcohols-phenols-ethers",
+      "label": "Alcohols, Phenols & Ethers",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 27
+    },
+    {
+      "id": "chem-28-aldehydes-ketones-acids",
+      "label": "Aldehydes, Ketones & Carboxylic Acids",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 28
+    },
+    {
+      "id": "chem-29-amines",
+      "label": "Amines",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 29
+    },
+    {
+      "id": "chem-30-biomolecules",
+      "label": "Biomolecules",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 30
+    },
+    {
+      "id": "chem-31-polymers",
+      "label": "Polymers",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 31
+    },
+    {
+      "id": "chem-32-everyday-life",
+      "label": "Chemistry in Everyday Life",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 32
+    },
+    {
+      "id": "chem-33-practical-organic",
+      "label": "Practical Organic Chemistry",
+      "subject": "chemistry",
+      "status": "taught",
+      "order": 33
+    },
+    {
+      "id": "math-01-sets-relations-functions",
+      "label": "Sets, Relations & Functions",
+      "subject": "maths",
+      "status": "taught",
+      "order": 1
+    },
+    {
+      "id": "math-02-complex-numbers",
+      "label": "Complex Numbers",
+      "subject": "maths",
+      "status": "taught",
+      "order": 2
+    },
+    {
+      "id": "math-03-quadratic-equations",
+      "label": "Quadratic Equations",
+      "subject": "maths",
+      "status": "taught",
+      "order": 3
+    },
+    {
+      "id": "math-04-sequences-series",
+      "label": "Sequences & Series",
+      "subject": "maths",
+      "status": "taught",
+      "order": 4
+    },
+    {
+      "id": "math-05-permutations-combinations",
+      "label": "Permutations & Combinations",
+      "subject": "maths",
+      "status": "taught",
+      "order": 5
+    },
+    {
+      "id": "math-06-binomial",
+      "label": "Binomial Theorem",
+      "subject": "maths",
+      "status": "taught",
+      "order": 6
+    },
+    {
+      "id": "math-07-matrices-determinants",
+      "label": "Matrices & Determinants",
+      "subject": "maths",
+      "status": "taught",
+      "order": 7
+    },
+    {
+      "id": "math-08-trigonometry",
+      "label": "Trigonometry",
+      "subject": "maths",
+      "status": "taught",
+      "order": 8
+    },
+    {
+      "id": "math-09-inverse-trig",
+      "label": "Inverse Trigonometric Functions",
+      "subject": "maths",
+      "status": "taught",
+      "order": 9
+    },
+    {
+      "id": "math-10-straight-lines",
+      "label": "Straight Lines",
+      "subject": "maths",
+      "status": "taught",
+      "order": 10
+    },
+    {
+      "id": "math-11-circles",
+      "label": "Circles",
+      "subject": "maths",
+      "status": "taught",
+      "order": 11
+    },
+    {
+      "id": "math-12-conics",
+      "label": "Conic Sections",
+      "subject": "maths",
+      "status": "taught",
+      "order": 12
+    },
+    {
+      "id": "math-13-limits-continuity",
+      "label": "Limits, Continuity & Differentiability",
+      "subject": "maths",
+      "status": "taught",
+      "order": 13
+    },
+    {
+      "id": "math-14-differentiation-aod",
+      "label": "Differentiation & Applications",
+      "subject": "maths",
+      "status": "taught",
+      "order": 14
+    },
+    {
+      "id": "math-15-integrals",
+      "label": "Integrals",
+      "subject": "maths",
+      "status": "taught",
+      "order": 15
+    },
+    {
+      "id": "math-16-area-under-curves",
+      "label": "Area Under Curves",
+      "subject": "maths",
+      "status": "taught",
+      "order": 16
+    },
+    {
+      "id": "math-17-differential-equations",
+      "label": "Differential Equations",
+      "subject": "maths",
+      "status": "taught",
+      "order": 17
+    },
+    {
+      "id": "math-18-vectors",
+      "label": "Vectors",
+      "subject": "maths",
+      "status": "taught",
+      "order": 18
+    },
+    {
+      "id": "math-19-three-d-geometry",
+      "label": "3D Geometry",
+      "subject": "maths",
+      "status": "taught",
+      "order": 19
+    },
+    {
+      "id": "math-20-probability",
+      "label": "Probability",
+      "subject": "maths",
+      "status": "taught",
+      "order": 20
+    },
+    {
+      "id": "math-21-statistics",
+      "label": "Statistics",
+      "subject": "maths",
+      "status": "taught",
+      "order": 21
+    },
+    {
+      "id": "math-22-mathematical-reasoning",
+      "label": "Mathematical Reasoning",
+      "subject": "maths",
+      "status": "taught",
+      "order": 22
+    }
+  ],
+  "edges": [
+    {
+      "source": "found-01-arithmetic",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "found-01-arithmetic",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "found-01-arithmetic",
+      "target": "found-02-fractions-decimals",
+      "type": "prereq"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "found-03-ratio-percent",
+      "type": "prereq"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "chem-12-solutions",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "math-21-statistics",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "found-02-fractions-decimals",
+      "type": "link"
+    },
+    {
+      "source": "found-01-arithmetic",
+      "target": "found-04-exponents-roots",
+      "type": "prereq"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "found-05-logarithms",
+      "type": "prereq"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "math-04-sequences-series",
+      "type": "link"
+    },
+    {
+      "source": "found-02-fractions-decimals",
+      "target": "found-06-basic-algebra",
+      "type": "prereq"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "found-02-fractions-decimals",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "found-07-quadratics-intuition",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "found-07-quadratics-intuition",
+      "type": "prereq"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "found-08-geometry-mensuration",
+      "type": "prereq"
+    },
+    {
+      "source": "found-08-geometry-mensuration",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "found-08-geometry-mensuration",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "found-08-geometry-mensuration",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "found-09-intro-coordinate",
+      "type": "prereq"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "found-08-geometry-mensuration",
+      "type": "link"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "found-08-geometry-mensuration",
+      "target": "found-10-intro-trig",
+      "type": "prereq"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "found-08-geometry-mensuration",
+      "type": "link"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "found-05-logarithms",
+      "target": "phy-01-units-errors",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-29-practical-physics",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "phy-02-kinematics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "phy-03-laws-of-motion",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-04-work-energy-power",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "found-08-geometry-mensuration",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "math-04-sequences-series",
+      "type": "link"
+    },
+    {
+      "source": "phy-05-com-momentum-collisions",
+      "target": "phy-06-rotation",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-06-rotation",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "phy-06-rotation",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-06-rotation",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-06-rotation",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-07-gravitation",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "math-06-binomial",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "phy-07-gravitation",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-03-laws-of-motion",
+      "target": "phy-08-elasticity",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-08-elasticity",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-09-fluids",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-09-fluids",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-09-fluids",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-09-fluids",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "phy-09-fluids",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-10-thermal-properties",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "math-17-differential-equations",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "phy-10-thermal-properties",
+      "target": "phy-11-thermodynamics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-10-thermal-properties",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-11-thermodynamics",
+      "target": "phy-12-kinetic-theory",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "phy-10-thermal-properties",
+      "type": "link"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-12-kinetic-theory",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-13-shm",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-24-wave-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-14-waves",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-24-wave-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-29-practical-physics",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "phy-04-work-energy-power",
+      "target": "phy-15-electrostatics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-15-electrostatics",
+      "target": "phy-16-capacitance",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-16-capacitance",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-16-capacitance",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-16-capacitance",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-16-capacitance",
+      "target": "phy-20-emi",
+      "type": "link"
+    },
+    {
+      "source": "phy-16-capacitance",
+      "target": "phy-17-current-electricity",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-28-semiconductors",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-29-practical-physics",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "phy-17-current-electricity",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-19-magnetism-matter",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-19-magnetism-matter",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-20-emi",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-19-magnetism-matter",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-18-moving-charges-magnetism",
+      "target": "phy-20-emi",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-20-emi",
+      "target": "phy-21-ac",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-13-shm",
+      "target": "phy-21-ac",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-20-emi",
+      "type": "link"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-19-magnetism-matter",
+      "type": "link"
+    },
+    {
+      "source": "phy-21-ac",
+      "target": "phy-22-em-waves",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-20-emi",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-23-ray-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-24-wave-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-27-nuclei",
+      "type": "link"
+    },
+    {
+      "source": "phy-02-kinematics",
+      "target": "phy-23-ray-optics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-23-ray-optics",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "phy-23-ray-optics",
+      "target": "phy-24-wave-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-14-waves",
+      "target": "phy-24-wave-optics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-23-ray-optics",
+      "target": "phy-24-wave-optics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-24-wave-optics",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-24-wave-optics",
+      "target": "phy-23-ray-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-24-wave-optics",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-22-em-waves",
+      "target": "phy-25-dual-nature",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-25-dual-nature",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-25-dual-nature",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "phy-25-dual-nature",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-25-dual-nature",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "phy-25-dual-nature",
+      "target": "phy-26-atoms",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-25-dual-nature",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "chem-03-atomic-structure",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-27-nuclei",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-25-dual-nature",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "math-17-differential-equations",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-16-capacitance",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "phy-27-nuclei",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "phy-26-atoms",
+      "target": "phy-28-semiconductors",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-28-semiconductors",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "phy-28-semiconductors",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-28-semiconductors",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "phy-28-semiconductors",
+      "target": "phy-25-dual-nature",
+      "type": "link"
+    },
+    {
+      "source": "phy-28-semiconductors",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "phy-01-units-errors",
+      "target": "phy-29-practical-physics",
+      "type": "prereq"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-08-elasticity",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-10-thermal-properties",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-23-ray-optics",
+      "type": "link"
+    },
+    {
+      "source": "phy-29-practical-physics",
+      "target": "phy-28-semiconductors",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "chem-01-mole-concept",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-12-solutions",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-02-states-of-matter",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "phy-09-fluids",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-11-solid-state",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-12-solutions",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-03-atomic-structure",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-24-wave-optics",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-22-em-waves",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-25-dual-nature",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "phy-15-electrostatics",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-19-d-f-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-04-bonding",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-03-atomic-structure",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-11-solid-state",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-30-biomolecules",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-05-thermodynamics",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "phy-11-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-06-equilibrium",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-12-solutions",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "found-07-quadratics-intuition",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "chem-22-qualitative-analysis",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-08-redox",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-12-solutions",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-22-qualitative-analysis",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-08-redox",
+      "target": "chem-09-electrochemistry",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-05-thermodynamics",
+      "target": "chem-09-electrochemistry",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-21-metallurgy",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-06-equilibrium",
+      "target": "chem-10-kinetics",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "math-13-limits-continuity",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "math-17-differential-equations",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "phy-27-nuclei",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "chem-10-kinetics",
+      "target": "chem-13-surface-chemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-11-solid-state",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "found-08-geometry-mensuration",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "phy-28-semiconductors",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "phy-19-magnetism-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "phy-17-current-electricity",
+      "type": "link"
+    },
+    {
+      "source": "chem-11-solid-state",
+      "target": "phy-10-thermal-properties",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-12-solutions",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-12-solutions",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-02-states-of-matter",
+      "target": "chem-13-surface-chemistry",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "chem-02-states-of-matter",
+      "type": "link"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-13-surface-chemistry",
+      "target": "chem-30-biomolecules",
+      "type": "link"
+    },
+    {
+      "source": "chem-03-atomic-structure",
+      "target": "chem-14-periodicity",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-03-atomic-structure",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-15-hydrogen",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-16-s-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-17-p-block-13-14",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-18-p-block-15-18",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-19-d-f-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-15-hydrogen",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "phy-27-nuclei",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-21-metallurgy",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-16-s-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-11-solid-state",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-15-hydrogen",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-16-s-block",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "phy-25-dual-nature",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-15-hydrogen",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-16-s-block",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-17-p-block-13-14",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-22-qualitative-analysis",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-13-surface-chemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-21-metallurgy",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-17-p-block-13-14",
+      "target": "chem-18-p-block-15-18",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-17-p-block-13-14",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-18-p-block-15-18",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-14-periodicity",
+      "target": "chem-19-d-f-block",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-14-periodicity",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-13-surface-chemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-06-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-19-d-f-block",
+      "target": "chem-20-coordination",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-20-coordination",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-19-d-f-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-20-coordination",
+      "target": "chem-21-metallurgy",
+      "type": "link"
+    },
+    {
+      "source": "chem-09-electrochemistry",
+      "target": "chem-21-metallurgy",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "chem-16-s-block",
+      "type": "link"
+    },
+    {
+      "source": "chem-21-metallurgy",
+      "target": "phy-28-semiconductors",
+      "type": "link"
+    },
+    {
+      "source": "chem-07-ionic-equilibrium",
+      "target": "chem-22-qualitative-analysis",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-22-qualitative-analysis",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-22-qualitative-analysis",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-22-qualitative-analysis",
+      "target": "phy-26-atoms",
+      "type": "link"
+    },
+    {
+      "source": "chem-22-qualitative-analysis",
+      "target": "chem-03-atomic-structure",
+      "type": "link"
+    },
+    {
+      "source": "chem-22-qualitative-analysis",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-01-mole-concept",
+      "target": "chem-23-environmental",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-21-metallurgy",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-18-p-block-15-18",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-23-environmental",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-04-bonding",
+      "target": "chem-24-goc",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-33-practical-organic",
+      "type": "link"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-25-hydrocarbons",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-05-thermodynamics",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-15-hydrogen",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-31-polymers",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-26-haloalkanes-haloarenes",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-26-haloalkanes-haloarenes",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-29-amines",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-26-haloalkanes-haloarenes",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-26-haloalkanes-haloarenes",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-04-bonding",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-27-alcohols-phenols-ethers",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-29-amines",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-09-electrochemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-29-amines",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-29-amines",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-29-amines",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-29-amines",
+      "target": "chem-26-haloalkanes-haloarenes",
+      "type": "link"
+    },
+    {
+      "source": "chem-29-amines",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "link"
+    },
+    {
+      "source": "chem-29-amines",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-28-aldehydes-ketones-acids",
+      "target": "chem-30-biomolecules",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-29-amines",
+      "type": "link"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-25-hydrocarbons",
+      "target": "chem-31-polymers",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-31-polymers",
+      "target": "chem-25-hydrocarbons",
+      "type": "link"
+    },
+    {
+      "source": "chem-31-polymers",
+      "target": "chem-30-biomolecules",
+      "type": "link"
+    },
+    {
+      "source": "chem-31-polymers",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-31-polymers",
+      "target": "chem-29-amines",
+      "type": "link"
+    },
+    {
+      "source": "chem-31-polymers",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-30-biomolecules",
+      "target": "chem-32-everyday-life",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-30-biomolecules",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-07-ionic-equilibrium",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-08-redox",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-13-surface-chemistry",
+      "type": "link"
+    },
+    {
+      "source": "chem-32-everyday-life",
+      "target": "chem-23-environmental",
+      "type": "link"
+    },
+    {
+      "source": "chem-24-goc",
+      "target": "chem-33-practical-organic",
+      "type": "prereq"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-24-goc",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-22-qualitative-analysis",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-20-coordination",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-27-alcohols-phenols-ethers",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-28-aldehydes-ketones-acids",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-29-amines",
+      "type": "link"
+    },
+    {
+      "source": "chem-33-practical-organic",
+      "target": "chem-01-mole-concept",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "math-01-sets-relations-functions",
+      "type": "prereq"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-20-probability",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-13-limits-continuity",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "math-02-complex-numbers",
+      "type": "prereq"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "found-07-quadratics-intuition",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "math-06-binomial",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-02-complex-numbers",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "found-07-quadratics-intuition",
+      "target": "math-03-quadratic-equations",
+      "type": "prereq"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "found-07-quadratics-intuition",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "math-02-complex-numbers",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "math-04-sequences-series",
+      "type": "link"
+    },
+    {
+      "source": "math-03-quadratic-equations",
+      "target": "math-07-matrices-determinants",
+      "type": "link"
+    },
+    {
+      "source": "found-04-exponents-roots",
+      "target": "math-04-sequences-series",
+      "type": "prereq"
+    },
+    {
+      "source": "math-04-sequences-series",
+      "target": "found-04-exponents-roots",
+      "type": "link"
+    },
+    {
+      "source": "math-04-sequences-series",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "math-04-sequences-series",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "math-04-sequences-series",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "found-01-arithmetic",
+      "target": "math-05-permutations-combinations",
+      "type": "prereq"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-20-probability",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-06-binomial",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-04-sequences-series",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-06-binomial",
+      "type": "prereq"
+    },
+    {
+      "source": "math-06-binomial",
+      "target": "math-05-permutations-combinations",
+      "type": "link"
+    },
+    {
+      "source": "math-06-binomial",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "math-06-binomial",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "math-06-binomial",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "math-06-binomial",
+      "target": "math-04-sequences-series",
+      "type": "link"
+    },
+    {
+      "source": "found-06-basic-algebra",
+      "target": "math-07-matrices-determinants",
+      "type": "prereq"
+    },
+    {
+      "source": "math-07-matrices-determinants",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "math-07-matrices-determinants",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "math-07-matrices-determinants",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-07-matrices-determinants",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "math-08-trigonometry",
+      "type": "prereq"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "phy-14-waves",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "phy-21-ac",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "math-02-complex-numbers",
+      "type": "link"
+    },
+    {
+      "source": "math-08-trigonometry",
+      "target": "math-09-inverse-trig",
+      "type": "prereq"
+    },
+    {
+      "source": "math-09-inverse-trig",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-09-inverse-trig",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "math-09-inverse-trig",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-09-inverse-trig",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "math-09-inverse-trig",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "found-09-intro-coordinate",
+      "target": "math-10-straight-lines",
+      "type": "prereq"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "phy-23-ray-optics",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "found-06-basic-algebra",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "math-07-matrices-determinants",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "math-03-quadratic-equations",
+      "type": "link"
+    },
+    {
+      "source": "math-10-straight-lines",
+      "target": "math-11-circles",
+      "type": "prereq"
+    },
+    {
+      "source": "math-11-circles",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-11-circles",
+      "target": "found-08-geometry-mensuration",
+      "type": "link"
+    },
+    {
+      "source": "math-11-circles",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-11-circles",
+      "target": "math-12-conics",
+      "type": "prereq"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "phy-23-ray-optics",
+      "type": "link"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "phy-07-gravitation",
+      "type": "link"
+    },
+    {
+      "source": "math-12-conics",
+      "target": "phy-12-kinetic-theory",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-13-limits-continuity",
+      "type": "prereq"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "math-13-limits-continuity",
+      "target": "math-14-differentiation-aod",
+      "type": "prereq"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-13-limits-continuity",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-06-binomial",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "chem-10-kinetics",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "phy-01-units-errors",
+      "type": "link"
+    },
+    {
+      "source": "math-14-differentiation-aod",
+      "target": "math-15-integrals",
+      "type": "prereq"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "found-05-logarithms",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-08-trigonometry",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-13-limits-continuity",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-16-area-under-curves",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-17-differential-equations",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "phy-05-com-momentum-collisions",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-16-area-under-curves",
+      "type": "prereq"
+    },
+    {
+      "source": "math-16-area-under-curves",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "math-16-area-under-curves",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-16-area-under-curves",
+      "target": "math-12-conics",
+      "type": "link"
+    },
+    {
+      "source": "math-15-integrals",
+      "target": "math-17-differential-equations",
+      "type": "prereq"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "math-15-integrals",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "phy-13-shm",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "math-09-inverse-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "phy-27-nuclei",
+      "type": "link"
+    },
+    {
+      "source": "math-17-differential-equations",
+      "target": "math-14-differentiation-aod",
+      "type": "link"
+    },
+    {
+      "source": "found-10-intro-trig",
+      "target": "math-18-vectors",
+      "type": "prereq"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "found-10-intro-trig",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "math-19-three-d-geometry",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "phy-02-kinematics",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "phy-03-laws-of-motion",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "found-01-arithmetic",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "phy-04-work-energy-power",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "math-07-matrices-determinants",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "phy-06-rotation",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "phy-18-moving-charges-magnetism",
+      "type": "link"
+    },
+    {
+      "source": "math-18-vectors",
+      "target": "math-19-three-d-geometry",
+      "type": "prereq"
+    },
+    {
+      "source": "math-19-three-d-geometry",
+      "target": "math-18-vectors",
+      "type": "link"
+    },
+    {
+      "source": "math-19-three-d-geometry",
+      "target": "found-09-intro-coordinate",
+      "type": "link"
+    },
+    {
+      "source": "math-19-three-d-geometry",
+      "target": "math-07-matrices-determinants",
+      "type": "link"
+    },
+    {
+      "source": "math-19-three-d-geometry",
+      "target": "math-11-circles",
+      "type": "link"
+    },
+    {
+      "source": "math-19-three-d-geometry",
+      "target": "math-10-straight-lines",
+      "type": "link"
+    },
+    {
+      "source": "math-05-permutations-combinations",
+      "target": "math-20-probability",
+      "type": "prereq"
+    },
+    {
+      "source": "math-20-probability",
+      "target": "math-05-permutations-combinations",
+      "type": "link"
+    },
+    {
+      "source": "math-20-probability",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    },
+    {
+      "source": "math-20-probability",
+      "target": "math-21-statistics",
+      "type": "link"
+    },
+    {
+      "source": "math-20-probability",
+      "target": "math-06-binomial",
+      "type": "link"
+    },
+    {
+      "source": "found-03-ratio-percent",
+      "target": "math-21-statistics",
+      "type": "prereq"
+    },
+    {
+      "source": "math-21-statistics",
+      "target": "found-03-ratio-percent",
+      "type": "link"
+    },
+    {
+      "source": "math-21-statistics",
+      "target": "math-20-probability",
+      "type": "link"
+    },
+    {
+      "source": "math-01-sets-relations-functions",
+      "target": "math-22-mathematical-reasoning",
+      "type": "prereq"
+    },
+    {
+      "source": "math-22-mathematical-reasoning",
+      "target": "math-01-sets-relations-functions",
+      "type": "link"
+    }
+  ]
+}
