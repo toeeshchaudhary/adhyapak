@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adhyapak</title>
+<link rel="stylesheet" href="/vendor/katex.min.css">
+<link rel="stylesheet" href="/vendor/uPlot.min.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="rail">
+    <div class="brand" title="adhyapak">अ</div>
+    <a data-route="dashboard" class="navlink" title="Dashboard (d)"><span class="k">d</span><span class="t">home</span></a>
+    <a data-route="today" class="navlink" title="Today (t)"><span class="k">t</span><span class="t">today</span></a>
+    <a data-route="lessons" class="navlink" title="Lessons (l)"><span class="k">l</span><span class="t">learn</span></a>
+    <a data-route="practice" class="navlink" title="Practice (q)"><span class="k">q</span><span class="t">drill</span></a>
+    <a data-route="cards" class="navlink" title="Flashcards (f)"><span class="k">f</span><span class="t">cards</span></a>
+    <a data-route="map" class="navlink" title="Concept Map (m)"><span class="k">m</span><span class="t">map</span></a>
+    <a data-route="coverage" class="navlink" title="Coverage (c)"><span class="k">c</span><span class="t">syllabus</span></a>
+    <a data-route="achievements" class="navlink" title="Achievements (a)"><span class="k">a</span><span class="t">badges</span></a>
+    <div class="rail-spacer"></div>
+    <div id="rail-stats"></div>
+  </nav>
+  <main id="view"><div class="loading">loading…</div></main>
+</div>
+<div id="toast"></div>
+<div id="juice"></div>
+
+<script src="/vendor/marked.min.js"></script>
+<script src="/vendor/katex.min.js"></script>
+<script src="/vendor/auto-render.min.js"></script>
+<script src="/vendor/uPlot.iife.min.js"></script>
+<script src="/vendor/cytoscape.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
