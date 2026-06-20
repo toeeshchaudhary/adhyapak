@@ -1,0 +1,60 @@
+================================================================
+ ADHYAPAK — i3 / polybar integration   (READY TO INSTALL)
+================================================================
+Everything below is built and waiting in  ~/Documents/adhyapak/integration/.
+Nothing has been applied to your ~/.config — you run the installer yourself.
+
+----------------------------------------------------------------
+ONE COMMAND TO WIRE IT UP
+----------------------------------------------------------------
+    ~/Documents/adhyapak/integration/install.sh
+then press  Mod+Shift+r  (restart i3).
+
+It is idempotent and makes timestamped backups:
+  ~/.config/i3/config.bak.adhyapak.<ts>
+  ~/.config/polybar/config.ini.bak.adhyapak.<ts>
+
+To undo completely:
+    ~/Documents/adhyapak/integration/uninstall.sh
+
+----------------------------------------------------------------
+WHAT IT ADDS
+----------------------------------------------------------------
+1) i3 keybind        Mod+Shift+a  → launches adhyapak (starts server + opens browser)
+2) Study reminder    a tiny loop (reminder-loop.sh) started via exec_always.
+                     Every ~90 min during 10:00–23:00, IF you haven't hit today's
+                     XP goal, dunst pops: "📚 study time — N XP to go. Mod+Shift+a."
+                     Self-throttles to once / 3h. Never nags once the goal is met.
+3) polybar module    a gold  "📚 L<level>  <streak>🔥  <goal%>"  on modules-right.
+                     Click it to open adhyapak. Refreshes every 30s, numbers match
+                     the dashboard exactly (it calls the app's own stat code).
+
+----------------------------------------------------------------
+THE PIECES (if you'd rather wire them by hand)
+----------------------------------------------------------------
+integration/statusbar.sh      polybar module output
+integration/reminder.sh       one nudge check (notify-send if behind on goal)
+integration/reminder-loop.sh  runs reminder.sh every 90 min, single-instance (flock)
+integration/install.sh        backs up + edits i3 & polybar
+integration/uninstall.sh      reverts both
+
+i3 lines it appends:
+    bindsym $mod+Shift+a exec --no-startup-id ~/Documents/adhyapak/bin/adhyapak
+    exec_always --no-startup-id ~/Documents/adhyapak/integration/reminder-loop.sh
+
+polybar: prepends "adhyapak sep " to modules-right and appends:
+    [module/adhyapak]
+    type = custom/script
+    exec = ~/Documents/adhyapak/integration/statusbar.sh
+    interval = 30
+    label = %output%
+    click-left = ~/Documents/adhyapak/bin/adhyapak
+    format-foreground = ${colors.gold}
+
+----------------------------------------------------------------
+TUNING
+----------------------------------------------------------------
+- Daily goal: edit  daily_goal_xp  in ~/Documents/adhyapak/progress/profile.json
+- Nag frequency / quiet hours: edit the sleep + hour checks in reminder*.sh
+- Want a systemd user timer instead of the i3 loop? Ask and I'll add the unit files.
+================================================================
